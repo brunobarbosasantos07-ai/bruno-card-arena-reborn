@@ -1,7 +1,7 @@
 {
-  "version": "0.24.42",
-  "baseCode": "0.24.41",
-  "status": "Ranked 5x5 com oito patentes, Top 10 e Cups a cada 40 minutos",
+  "version": "0.24.43",
+  "baseCode": "0.24.42",
+  "status": "Três inscrições por Cup e três duelos por Dungeon, renovação às 09h",
   "published": false,
   "newFeatures": [
     "Picks & Bans 5x5",
@@ -140,7 +140,8 @@
     "V0.24.39: 56 potenciais finais revisados conforme lista aprovada; anúncio Jujutsu Kaisen com arte, R$ 299,99, Pix, exibição única por conta/aparelho, sem checkout ou cobrança.",
     "V0.24.40: La-Liga sem redução de classe/nível; Arenas da Ascensão sem teto de classe; Guerra dos Universos sem limite por universo. Picks & Bans, requisitos de inscrição, premiação e progressão preservados.",
     "Dificuldade gradual por campeonato, teto de nível exclusivo da IA, sem redução das cartas do jogador, limites de escudo e cura, mitigação proporcional e 70 verificações simuladas de atributos e dano.",
-    "Ranked com PR, rebaixamento, rivais por patente, cartas e bônus únicos por promoção, Gold e XP, 2 diamantes por vitória até 15/dia, Top 10 local e global opt-in, emblemas recortados da imagem enviada. Cups temáticas sem trava diária, intervalo individual de 40 minutos por inscrição. 33 verificações simuladas de pontos, recompensas e intervalo aprovadas."
+    "Ranked com PR, rebaixamento, rivais por patente, cartas e bônus únicos por promoção, Gold e XP, 2 diamantes por vitória até 15/dia, Top 10 local e global opt-in, emblemas recortados da imagem enviada. Cups temáticas sem trava diária, intervalo individual de 40 minutos por inscrição. 33 verificações simuladas de pontos, recompensas e intervalo aprovadas.",
+    "Cups: três inscrições diárias por torneio, sem teto global, intervalo de 40 minutos e taxa única de 10 diamantes. Dungeons: sete destinos acessíveis com cinco titulares, três duelos independentes por destino, prêmio de material e Gold somente em 3V, XP em todos os duelos, IA ajustada ao time. 51 verificações simuladas aprovadas."
   ],
   "knownLimits": [
     "Sem multiplayer ou ranking global",
