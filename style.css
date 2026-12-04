@@ -863,3 +863,78 @@ img[src*="/yugioh/"][src$="_v02339.webp"]{object-fit:contain!important;object-po
 /* V0.24.10 — prévia e comprovante XP */
 .profile2410-preview{display:flex;align-items:center;gap:16px;margin:12px 0 18px;padding:12px;border:1px solid #494568;border-radius:12px;background:#11162d}.profile2410-preview img{width:92px;height:122px;object-fit:cover;border-radius:8px;border:1px solid #c29d5a;flex:none}.profile2410-preview div{display:grid;gap:6px;min-width:0}.profile2410-preview small{color:#d6b46c;font-size:.72rem}.profile2410-preview strong{color:#f7d791}.profile2410-preview span{font-size:.85rem;color:#b8c8e6}.journey2410-xp p{margin:.35em 0}.journey2410-xp strong{color:#9df0c9}
 @media(max-width:600px){.profile2410-preview img{width:74px;height:99px}.profile2342-controls label{flex-basis:100%}}
+
+/* V0.24.12 — responsive mobile layout; no game or save logic changes. */
+@media(max-width:900px){
+ html{scroll-padding-top:12px;-webkit-text-size-adjust:100%}
+ body{min-width:0}
+ #app{width:100%;min-width:0;min-height:100svh;padding-bottom:env(safe-area-inset-bottom,0px)}
+ .app-layout,.app-layout.layout-home{width:100%;min-width:0;padding-left:max(8px,env(safe-area-inset-left,0px));padding-right:max(8px,env(safe-area-inset-right,0px))}
+ .main-content,.main-content>*,.top-inner>*{min-width:0;max-width:100%}
+ .top-inner{flex-wrap:wrap;gap:8px;padding:10px max(10px,env(safe-area-inset-right,0px)) 10px max(10px,env(safe-area-inset-left,0px))}
+ .top-inner .brand{flex:1 1 180px;min-width:0}
+ .top-inner .wallet{flex:1 1 auto;justify-content:flex-end;flex-wrap:wrap;margin-left:0;gap:5px}
+ .wallet span{min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+ .global-nav.nav2336{grid-template-columns:repeat(4,minmax(0,1fr));padding:6px max(6px,env(safe-area-inset-right,0px)) 6px max(6px,env(safe-area-inset-left,0px));gap:4px}
+ .nav2336 .nav-button{min-height:46px;height:auto;flex-direction:column;gap:3px;white-space:normal;line-height:1.15;padding:6px 3px;font-size:11px;text-align:center}
+ .nav2336 .nav-button b{overflow-wrap:anywhere}
+ .nav2336-dropdown{width:min(650px,calc(100vw - 20px));right:10px;max-height:60vh;max-height:60dvh;overflow-y:auto;overscroll-behavior:contain}
+ .nav2336-item{min-height:44px;white-space:normal;overflow-wrap:anywhere}
+ .screen-title{flex-wrap:wrap;min-height:0}
+ .screen-title h1{font-size:clamp(25px,7vw,38px);overflow-wrap:anywhere}
+ .screen-title p{font-size:13px;line-height:1.5}
+ .modal-shade{padding:10px;overflow-y:auto;overscroll-behavior:contain}
+ .modal-window{max-width:100%;min-width:0;max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px);overflow-y:auto;padding:16px;overflow-wrap:anywhere}
+ .modal-close{min-height:44px;min-width:44px}
+ .kame2322-overlay{padding:8px 8px max(8px,env(safe-area-inset-bottom,0px))}
+ .kame2322-dialog{max-width:100%;height:min(740px,88dvh)}
+ .auth-panel input,.auth-panel select,.profile2342-controls select,.catalog-controls2340 input,.catalog-controls2340 select,.kame2322-form input{font-size:16px;max-width:100%;min-width:0}
+ .solid-btn,.auth-submit,#bruno-cloud button,#bruno-offline button{min-height:44px;max-width:100%;white-space:normal;overflow-wrap:anywhere;touch-action:manipulation}
+ .combat-grid{grid-template-columns:minmax(0,1fr);gap:7px}
+ .combat-team{grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;min-width:0}
+ .combat-unit{min-width:0;padding:3px}
+ .combat-img{width:100%;height:auto;aspect-ratio:3/4}
+ .combat-img img{width:100%;height:100%;object-fit:contain!important}
+ .combat-identity{min-width:0}
+ .combat-identity strong{white-space:normal;overflow-wrap:anywhere;line-height:1.2;font-size:10px}
+ .combat-identity small,.hp-label{overflow-wrap:anywhere;line-height:1.2}
+ .combat-headline>*{min-width:0;overflow-wrap:anywhere}
+ .combat-feed{grid-template-columns:minmax(0,1fr)}
+ .champ242-scroll,.liga-champ242-road,.evo-strip,.hero-selector,.recycle245-table{max-width:100%;overflow-x:auto;overscroll-behavior-x:contain;touch-action:pan-x pan-y}
+ .champ242-board,.g243 .champ242-board{margin-left:0}
+ .reward-reveal2337{bottom:max(12px,env(safe-area-inset-bottom,0px));max-height:55dvh}
+ #bruno-cloud{margin:6px max(8px,env(safe-area-inset-right,0px)) 6px max(8px,env(safe-area-inset-left,0px));padding:9px}
+ #bruno-cloud summary,#bruno-offline summary{overflow-wrap:anywhere;line-height:1.5;min-height:28px}
+}
+@media(max-width:600px){
+ .auth-page,.heroes-main,.lobby-dashboard,.lobby2336-progress,.liga-two-col,.liga-hero,.journey-box-hall,.boxes-hero,.guild-foundation,.safety-banner,.starter-box-scene,.market24,.mode-grid2343{grid-template-columns:minmax(0,1fr)}
+ .auth-panel{width:100%;min-width:0}
+ .lobby-hero{padding-left:12px;padding-right:12px}
+ .lobby-box-feature{grid-template-columns:minmax(70px,.65fr) minmax(0,1fr)}
+ .lobby2336-progress>div{grid-template-columns:minmax(0,1fr)}
+ .lobby2336-progress .lobby-btn{grid-column:1;grid-row:auto;justify-self:start}
+ .p235-hero{grid-template-columns:minmax(0,1fr)}
+ .profile2342-controls label{min-width:0;flex-basis:100%}
+ .catalog-grid,.catalog-grid2340,.founders-grid,.shop-hero24,.inv211-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .catalog-grid>*,.catalog-grid2340>*,.founders-grid>*,.shop-hero24>*,.inv211-grid>*{min-width:0;overflow-wrap:anywhere}
+ .c20-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .c20-grid>*{min-width:0}
+ .combat-identity strong{font-size:9px}
+ .combat-identity small,.hp-label{font-size:8px!important}
+ .champ242-head,.profile2410-preview{gap:9px}
+ .champ242-head>*,.profile2410-preview>*{min-width:0}
+ .onboard-sticky{flex-wrap:wrap;padding-bottom:max(10px,env(safe-area-inset-bottom,0px))}
+}
+@media(max-width:360px){
+ .global-nav.nav2336{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .nav2336-dropdown{grid-template-columns:minmax(0,1fr)}
+ .top-inner .wallet{justify-content:flex-start}
+ .lobby-box-feature{grid-template-columns:minmax(0,1fr)}
+ .combat-team{gap:2px}
+ .combat-unit{padding:2px}
+}
+@media(orientation:landscape) and (max-height:480px) and (pointer:coarse){
+ .modal-window{max-height:calc(100dvh - 16px)}
+ .nav2336-dropdown{max-height:50dvh}
+ .auth-hero{min-height:0}
+}
