@@ -1,7 +1,7 @@
 /* Indicador real de instalação e atualização. Nenhum acesso aos dados de conta. */
 (()=>{
  'use strict';
- const VERSION='0.24.27', ASSET_CACHE='bruno-reborn-mobile-assets-v1';
+ const VERSION='0.24.28', ASSET_CACHE='bruno-reborn-mobile-assets-v1';
  const rows=window.BRUNO_OFFLINE_ASSETS, root=new URL('./',location.href);
  const panel=document.getElementById('bruno-offline');
  const status=panel.querySelector('[data-status]'), detail=panel.querySelector('[data-detail]'), progress=panel.querySelector('progress'), download=panel.querySelector('[data-download]'), update=panel.querySelector('[data-update]'), check=panel.querySelector('[data-check]');
@@ -29,7 +29,7 @@
  finally{busy=false;check.disabled=false;download.disabled=false;await refresh();}}
  download.addEventListener('click',start);
  update.addEventListener('click',()=>{if(!reg?.waiting||busy||applying)return;if(!confirm('Aplicar atualização agora? Faça isso fora de uma batalha, após salvar ou exportar seu progresso.'))return;applying=true;update.disabled=true;reg.waiting.postMessage({type:'BRUNO_ACTIVATE'});set('Aplicando atualização','O jogo será reaberto no mesmo endereço.');});
- check.addEventListener('click',async()=>{if(busy||applying)return;try{if(navigator.onLine)await reg?.update();}catch{}await refresh();});
+ check.addEventListener('click',async()=>{if(busy||applying)return;try{if(navigator.onLine){await reg?.update();const r=await fetch(new URL('VERSAO.json?check='+Date.now(),root),{cache:'no-store'});if(r.ok){const remote=await r.json();if(remote.version&&remote.version!==VERSION&&!reg?.waiting){set('Versão nova encontrada','Site: V'+remote.version+' · aplicativo: V'+VERSION+'. Reabra conectado e verifique novamente.');return;}}}}catch{}await refresh();});
  if(!('serviceWorker'in navigator)||!window.isSecureContext||!('caches'in window)){set('Offline precisa de HTTPS','A versão por IP do computador continua disponível, mas a instalação offline exige o endereço HTTPS (ou localhost no PC).');download.hidden=true;check.hidden=true;return;}
  navigator.serviceWorker.addEventListener('controllerchange',()=>{if(applying){location.reload();return;}refresh();});
  (async()=>{const current=await navigator.serviceWorker.getRegistration(root.href);if(current&&current.active?.scriptURL===new URL('service-worker.js',root).href&&current.updateViaCache==='none')return current;if(current&&!navigator.onLine)return current;return navigator.serviceWorker.register('./service-worker.js',{updateViaCache:'none'});})().then(r=>{reg=r;const watch=w=>w?.addEventListener('statechange',()=>{if(['installed','activated','redundant'].includes(w.state))refresh();});r.addEventListener('updatefound',()=>watch(r.installing));watch(r.installing);refresh();if(navigator.onLine)r.update().catch(()=>{});}).catch(()=>{set('Falha na instalação','Confira a conexão, o espaço livre e se o endereço usa HTTPS. Reabra para tentar de novo.');});
