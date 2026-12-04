@@ -1164,3 +1164,21 @@ img[src*="/k-tamayo_"][src$="_v02415.svg"]{
 @media(max-width:800px){.ranking-page2438 .ranking-grid2438{grid-template-columns:minmax(0,1fr)}.ranking-page2438 .rank-place2438{padding:10px 7px}.ranking-page2438 .rank-identity2438 img,.ranking-page2438 .rank-shield2438{width:35px;height:35px;flex-basis:35px}}
 @media(prefers-reduced-motion:reduce){.rank-position-1,.rank-position-1::before{animation:none!important}}
 .visual-lite2337 .rank-position-1,.visual-lite2337 .rank-position-1::before{animation:none!important}
+
+
+/* V0.24.39 · Anúncio de lançamento */
+.promo2439-overlay{position:fixed;inset:0;z-index:99999;display:flex;align-items:center;justify-content:center;padding:max(12px,env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) max(12px,env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left));background:rgba(3,5,17,.88);backdrop-filter:blur(5px);box-sizing:border-box}
+.promo2439-panel{position:relative;width:min(100%,460px);max-height:100%;overflow-y:auto;overscroll-behavior:contain;box-sizing:border-box;text-align:center;color:#fff4da;background:radial-gradient(ellipse at top,#412377,#100e25 55%,#360f29);border:2px solid #edbc64;border-radius:18px;box-shadow:0 0 30px #a244ed70,inset 0 0 18px #ec7a4530;scrollbar-width:thin}
+.promo2439-close{position:absolute;right:8px;top:8px;z-index:2;display:grid;place-items:center;min-width:44px;min-height:44px;border-radius:10px;border:1px solid #e6bd77;background:#0d1025;color:#ffe1a2;font-size:24px;cursor:pointer}
+.promo2439-tag{padding:12px 50px 10px;background:linear-gradient(90deg,#32113e,#711d42,#32113e);font-weight:900;letter-spacing:.18em;color:#ffe3a5;text-shadow:0 0 8px #fc8d66}
+.promo2439-art{display:block;width:100%;height:auto;aspect-ratio:260/119;object-fit:cover;border-bottom:1px solid #b58b56}
+.promo2439-body{padding:12px 14px 16px}
+.promo2439-teaser{font-weight:800;letter-spacing:.09em;font-size:clamp(10px,3vw,14px);line-height:1.45;color:#e7d6ff;margin:0 0 6px}
+.promo2439-body h2{font-size:clamp(27px,8vw,43px);font-weight:1000;font-style:italic;line-height:1.05;margin:8px 0;color:#ffe5a0;text-shadow:0 2px 0 #ba6424,0 0 14px #ff6d3588;overflow-wrap:anywhere}
+.promo2439-invite{font-size:clamp(13px,3.7vw,17px);font-weight:700;margin:8px 0}
+.promo2439-price{margin:10px auto;padding:7px;border:1px solid #ffc871;border-radius:10px;background:linear-gradient(115deg,#351329,#831943,#39142b);display:grid;gap:2px}
+.promo2439-price small{font-size:10px;letter-spacing:.18em;color:#ffda9f}
+.promo2439-price strong{font-size:clamp(28px,9vw,46px);line-height:1.1;color:#ffdb78;font-variant-numeric:tabular-nums;text-shadow:0 0 10px #f58c3e}
+.promo2439-pix{color:#7be7d5;font-weight:800;margin:8px 0}.promo2439-info{font-size:11px;line-height:1.4;color:#c6c1d8;margin:6px 0}
+.promo2439-continue{width:100%;min-height:44px;border:1px solid #ffe19b;border-radius:9px;background:linear-gradient(100deg,#c38a2e,#ffe1a0,#d69a39);color:#281704;font-weight:900;padding:10px;cursor:pointer}
+@media(max-height:590px){.promo2439-overlay{align-items:flex-start}.promo2439-art{max-height:160px;object-fit:contain}.promo2439-body{padding:7px 10px 10px}.promo2439-teaser{font-size:10px}}
