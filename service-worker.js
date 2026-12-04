@@ -1,6 +1,6 @@
-/* Bruno Reborn 0.24.22: shell atômico, recursos por hash, sem tocar nos saves. */
+/* Bruno Reborn 0.24.23: shell atômico, recursos por hash, sem tocar nos saves. */
 'use strict';
-const VERSION='0.24.22';
+const VERSION='0.24.23';
 const SHELL='bruno-reborn-mobile-shell-'+VERSION;
 const ASSET_CACHE='bruno-reborn-mobile-assets-v1';
 const root=new URL('./',self.location.href);
@@ -13,6 +13,7 @@ const hex=buf=>Array.from(new Uint8Array(buf),n=>n.toString(16).padStart(2,'0'))
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const cache=await caches.open(SHELL);
  await cache.addAll(core.map(p=>new Request(abs(p),{cache:'reload'})));
+ const page=await cache.match(abs('./'));if(!page||!(await page.text()).includes('app.js?v='+VERSION))throw Error('Publicação do novo shell ainda incompleta');
  if(!self.registration.active)await self.skipWaiting();
 })()));
 self.addEventListener('activate',event=>event.waitUntil((async()=>{
