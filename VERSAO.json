@@ -1,7 +1,7 @@
 {
-  "version": "0.24.45",
-  "baseCode": "0.24.44",
-  "status": "Ranked competitiva revisada, emblemas vetoriais HD e promoção animada",
+  "version": "0.24.46",
+  "baseCode": "0.24.45",
+  "status": "Ranked: oito novos escudos aprovados, individualizados, com cache offline",
   "published": false,
   "newFeatures": [
     "Picks & Bans 5x5",
