@@ -1,6 +1,6 @@
 /* BRUNO CARD ARENA REBORN V0.16.2 — Elenco ativo apenas com 8 artes de evolução exclusivas. */
 'use strict';
-const VERSION='0.24.27';
+const VERSION='0.24.28';
 const GUILD_EMBLEMS2427=Object.freeze([["mascara-lunar","Máscara Lunar"],["dualidade-sombria","Dualidade Sombria"],["trono-sombras","Trono das Sombras"],["olho-destino","Olho do Destino"],["dragao-dourado","Dragão Dourado"],["lobo-floresta","Lobo da Floresta"],["dragao-esferas","Dragão das Esferas"],["olho-arcano","Olho Arcano"],["duelos-eternos","Duelos Eternos"],["cristal-lunar","Cristal Lunar"],["vortice-azul","Vórtice Azul"],["lua-dourada","Lua Dourada"],["eclipse-duplo","Eclipse Duplo"],["espada-abismo","Espada do Abismo"],["olho-carmesim","Olho Carmesim"],["folha-carmesim","Folha Carmesim"],["dragao-imperial","Dragão Imperial"],["mascara-carmesim","Máscara Carmesim"],["sakura-lunar","Sakura Lunar"],["rei-sombras","Rei das Sombras"]].map(x=>Object.freeze(x)));
 // Dia de jogo: 09:00 de Brasília (UTC-03), equivalente a 12:00 UTC.
 function dailyKey2422(now=Date.now()){return new Date(Number(now)-43200000).toISOString().slice(0,10);}
