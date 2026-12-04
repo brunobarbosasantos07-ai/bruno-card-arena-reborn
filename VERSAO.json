@@ -1,7 +1,7 @@
 {
-  "version": "0.24.40",
-  "baseCode": "0.24.39",
-  "status": "Todas as classes e níveis liberados nos campeonatos",
+  "version": "0.24.41",
+  "baseCode": "0.24.40",
+  "status": "Campeonatos equilibrados: IA sem inflação e dano efetivo",
   "published": false,
   "newFeatures": [
     "Picks & Bans 5x5",
@@ -138,7 +138,8 @@
     "V0.24.37: inicialização após todas as declarações, compatibilidade Safari, proteção contra falha de nuvem e entrada alternativa reparar.html sem alterar saves.",
     "V0.24.38: 149 personagens/1.192 artes oficiais compartilhadas pelo catálogo e combate; 168 referências substituídas retiradas do cache; Top 10 players e clãs reais com inscrição permanente, snapshot horário, rota Cloudflare corrigida e destaque de fogo.",
     "V0.24.39: 56 potenciais finais revisados conforme lista aprovada; anúncio Jujutsu Kaisen com arte, R$ 299,99, Pix, exibição única por conta/aparelho, sem checkout ou cobrança.",
-    "V0.24.40: La-Liga sem redução de classe/nível; Arenas da Ascensão sem teto de classe; Guerra dos Universos sem limite por universo. Picks & Bans, requisitos de inscrição, premiação e progressão preservados."
+    "V0.24.40: La-Liga sem redução de classe/nível; Arenas da Ascensão sem teto de classe; Guerra dos Universos sem limite por universo. Picks & Bans, requisitos de inscrição, premiação e progressão preservados.",
+    "Dificuldade gradual por campeonato, teto de nível exclusivo da IA, sem redução das cartas do jogador, limites de escudo e cura, mitigação proporcional e 70 verificações simuladas de atributos e dano."
   ],
   "knownLimits": [
     "Sem multiplayer ou ranking global",
