@@ -1,7 +1,7 @@
 {
-  "version": "0.24.26",
-  "baseCode": "0.24.25",
-  "status": "Republicação da liberação diária às 09h de Brasília",
+  "version": "0.24.27",
+  "baseCode": "0.24.26",
+  "status": "20 emblemas de guilda personalizáveis",
   "published": false,
   "newFeatures": [
     "Picks & Bans 5x5",
@@ -124,7 +124,8 @@
     "Reativação única dos limites diários em 04/12/2026, renovação diária/mensal/quinzenal às 09h de Brasília, preservação de inscrições ativas e etapas já concluídas. 11 verificações de data e migração aprovadas.",
     "Três formações de cinco cartas por perfil, seleção de time ativo antes das batalhas, edição de reservas e preservação do esquadrão antigo, XP individual dos combatentes e compatibilidade com saves existentes. 20 testes de lógica aprovados.",
     "Liberação única em 04/12 independente dos marcadores das versões anteriores, recuperação de três entradas das Dungeons e demais limites diários, preservação de progresso, contador do ciclo atual e próximo; 20 verificações simuladas aprovadas.",
-    "Republicação da correção de 04/12, persistência por perfil e validação do código do jogo antes de ativar o cache; 10 verificações simuladas aprovadas."
+    "Republicação da correção de 04/12, persistência por perfil e validação do código do jogo antes de ativar o cache; 10 verificações simuladas aprovadas.",
+    "20 brasões originais recortados individualmente em WebP 256×256; escolha gratuita com prévia e confirmação, persistência no save, exibição antes do nome no cabeçalho e perfil e emblemas coloridos de IA no chaveamento e draft. Recursos offline incluídos."
   ],
   "knownLimits": [
     "Sem multiplayer ou ranking global",
