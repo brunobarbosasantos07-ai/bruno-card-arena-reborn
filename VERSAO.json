@@ -1,7 +1,7 @@
 {
-  "version": "0.24.34",
-  "baseCode": "0.24.33",
-  "status": "XP integral das cartas e reserva de experiência",
+  "version": "0.24.35",
+  "baseCode": "0.24.34",
+  "status": "Economia premium, formação automática, IA competitiva, notificações e ranking global",
   "published": false,
   "newFeatures": [
     "Picks & Bans 5x5",
@@ -132,7 +132,8 @@
     "V0.24.31: grade externa sem largura intrínseca, placar e escudos ajustados no mobile, rolagem lateral restrita ao chaveamento.",
     "Remoção do Atlas de evoluções da aba Heróis; coleção, ficha individual, oito formas, catálogo e ajuste mobile dos campeonatos preservados.",
     "V0.24.33: proteção de largura compartilhada entre chaves suíças e legadas, Guerra dos Universos e três Arenas da Ascensão.",
-    "XP excedente por personagem preservado no teto da classe; uso automático após evolução, recibo da Jornada com XP guardado, saldo visível em Heróis, recuperação única de perdas comprovadas nos últimos 20 registros da Jornada. 16 testes simulados de XP e migração aprovados."
+    "XP excedente por personagem preservado no teto da classe; uso automático após evolução, recibo da Jornada com XP guardado, saldo visível em Heróis, recuperação única de perdas comprovadas nos últimos 20 registros da Jornada. 16 testes simulados de XP e migração aprovados.",
+    "V0.24.35: recrutamento premium em diamantes; boxes de classes altas e mercado reajustados; reformular guilda e equipar 5 melhores; força dos rivais por fase; notificações com arte; ranking de contas cloud opt-in online."
   ],
   "knownLimits": [
     "Sem multiplayer ou ranking global",
