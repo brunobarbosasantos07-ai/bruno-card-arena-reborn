@@ -1,7 +1,7 @@
 {
-  "version": "0.24.16",
-  "baseCode": "0.24.15",
-  "status": "Tamayo preenchida na moldura e XP integral nas derrotas",
+  "version": "0.24.17",
+  "baseCode": "0.24.16",
+  "status": "Compra de essências com comprovantes",
   "published": false,
   "newFeatures": [
     "Picks & Bans 5x5",
@@ -114,7 +114,8 @@
     "Restituição automática e única de Gold registrado como zero ou parcial na Torre; recuperação de vitórias registradas em outros modos quando identificáveis; recibos de chefes e prêmios de Cups corrigidos.",
     "Auditoria funcional: acesso à Primeira Nêmesis, medalha Tokyo Ghoul com arte existente, comparação de poder real de duplicatas, rollback de compras recusadas ou com falha, cadastro protegido contra gravação incompleta e clique duplo, retorno seguro ao entrar, recibos e avisos de recompensa coerentes, bloqueio de compra de XP indisponível. 31 telas renderizadas e 9 verificações específicas aprovadas em ambiente simulado.",
     "Tamayo: oito artes originais reenquadradas, sem faixas laterais desfocadas; manifesto offline atualizado.",
-    "Tamayo: preenchimento responsivo da moldura com as oito artes existentes, sem deformar. Derrotas e empates: zero Gold, XP base integral por titular e perfil; prêmios especiais de colocação continuam distintos. Recuperação de Gold histórico apenas em vitórias."
+    "Tamayo: preenchimento responsivo da moldura com as oito artes existentes, sem deformar. Derrotas e empates: zero Gold, XP base integral por titular e perfil; prêmios especiais de colocação continuam distintos. Recuperação de Gold histórico apenas em vitórias.",
+    "Compras de essências universais com crédito integral e débito atômico, limite verificado antes da cobrança, pacotes de 15/75/150/300 e histórico de compras. Saldo de essências visível na loja, inventário e comparação de saves na nuvem. Compras anteriores sem comprovante não são creditadas automaticamente."
   ],
   "knownLimits": [
     "Sem multiplayer ou ranking global",

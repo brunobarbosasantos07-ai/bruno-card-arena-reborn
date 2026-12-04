@@ -10,7 +10,7 @@ const normalizeKey=s=>String(s||'').trim().toLowerCase().replace(/[\s-]/g,'');
 const readMeta=user=>{try{const m=JSON.parse(localStorage.getItem(PREFIX+user)||'null');return m&&/^[a-f0-9]{64}$/.test(m.token)?m:null}catch{return null}};
 const setMeta=(user,m)=>localStorage.setItem(PREFIX+user,JSON.stringify(m));
 const hash=async p=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(JSON.stringify(p)))),x=>x.toString(16).padStart(2,'0')).join('');
-const summary=p=>`NV ${p.playerLevel} · ${Object.values(p.heroes||{}).filter(x=>x?.owned).length} cartas diferentes · ${p.gold} Gold`;
+const summary=p=>`NV ${p.playerLevel} · ${Object.values(p.heroes||{}).filter(x=>x?.owned).length} cartas diferentes · ${p.gold} Gold · ${Number(p.economy24?.essence)||0} essências universais`;
 function show(s,d){lastStatus=s;message=d||'';status.textContent=s;detail.textContent=message;}
 function button(text,fn){const b=document.createElement('button');b.type='button';b.textContent=text;b.disabled=running;b.addEventListener('click',()=>run(fn));buttons.append(b);}
 function draw(){const u=bridge.user(),m=u&&readMeta(u);buttons.replaceChildren();if(!supported){show('Use o site oficial','Abra bruno-card-arena-reborn.pages.dev nos dois aparelhos. O servidor local continua independente.');return;}
