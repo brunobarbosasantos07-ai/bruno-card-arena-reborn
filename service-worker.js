@@ -1,6 +1,6 @@
-/* Bruno Reborn 0.24.37: shell atômico, recursos por hash, sem tocar nos saves. */
+/* Bruno Reborn 0.24.38: shell atômico, recursos por hash, sem tocar nos saves. */
 'use strict';
-const VERSION='0.24.37';
+const VERSION='0.24.38';
 const SHELL='bruno-reborn-mobile-shell-'+VERSION;
 const ASSET_CACHE='bruno-reborn-mobile-assets-v1';
 const root=new URL('./',self.location.href);
@@ -21,6 +21,8 @@ self.addEventListener('install',event=>event.waitUntil((async()=>{
 self.addEventListener('activate',event=>event.waitUntil((async()=>{
  // A versão anterior permanece até que esta esteja instalada e ativada.
  await self.clients.claim();
+ // Remover somente entradas de retratos substituídos do cache de recursos, sem tocar no armazenamento de contas.
+ try{const c=await caches.open(ASSET_CACHE);const allowed=new Set(BRUNO_OFFLINE_ASSETS.map(([path,hash])=>abs(path)+'?bruno_sha256='+hash));for(const r of await c.keys()){const u=new URL(r.url);if(u.origin===root.origin&&u.pathname.startsWith(root.pathname+'assets/')&&u.searchParams.has('bruno_sha256')&&!allowed.has(r.url))await c.delete(r);}}catch{}
  const keys=await caches.keys();
  await Promise.all(keys.filter(k=>k!==SHELL&&(k.startsWith('bruno-reborn-mobile-shell-')||k.startsWith('bruno-reborn-anime-')||k.startsWith('bruno-reborn-heroes-'))).map(k=>caches.delete(k)));
 })()));

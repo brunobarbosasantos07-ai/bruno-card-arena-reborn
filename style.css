@@ -1139,3 +1139,28 @@ img[src*="/k-tamayo_"][src$="_v02415.svg"]{
 .global-ranking2435 li>span{display:inline-block;vertical-align:middle;max-width:67%;overflow-wrap:anywhere}.global-ranking2435 li>b{float:right;color:#f4d797;max-width:33%;font-size:10px}
 .global-ranking2435 li img{width:21px;height:21px;object-fit:contain;vertical-align:middle;margin-right:4px}.global-ranking2435 li small{display:block;font-size:9px}.global-ranking2435 li::after{content:"";display:block;clear:both}
 .global-ranking2435 .solid-btn{font-size:11px;width:100%;min-height:36px;padding:7px;white-space:normal}
+
+
+/* V0.24.38 · Hall of champions */
+.ranking-page2438{padding:clamp(10px,2vw,22px);overflow:hidden}
+.ranking-grid2438{display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}
+.ranking-page2438 .ranking-grid2438{grid-template-columns:repeat(2,minmax(0,1fr))}
+.global-ranking2435 .rank-list2438{list-style:none;padding:0;display:grid;gap:7px;margin:7px 0 14px}
+.global-ranking2435 .rank-place2438{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:7px;min-width:0;padding:9px 6px;border:1px solid #52698765;background:#111b30;border-radius:10px;position:relative;isolation:isolate}
+.global-ranking2435 .rank-place2438::after{display:none}
+.global-ranking2435 .rank-place2438>span,.global-ranking2435 .rank-place2438>b{display:block;max-width:none;min-width:0;float:none}
+.global-ranking2435 .rank-place2438 .rank-identity2438{display:flex;gap:6px;align-items:center}
+.rank-identity2438>span:last-child{min-width:0;overflow-wrap:anywhere}
+.global-ranking2435 .rank-identity2438 img,.rank-shield2438{width:28px;height:28px;flex:0 0 28px;object-fit:contain;margin:0;display:grid;place-items:center;color:#d4b577}
+.ranking-page2438 .rank-identity2438 img,.ranking-page2438 .rank-shield2438{width:42px;height:42px;flex-basis:42px}
+.rank-number2438{font-size:12px;font-weight:900;color:#bac9e0;white-space:nowrap}
+.global-ranking2435 .rank-position-1{border-color:#ffd184;background:linear-gradient(115deg,#3d1c17,#22192a 55%,#392016);box-shadow:0 0 11px #ff8b3444,inset 0 0 12px #ff9e3340;animation:rankFire2438 2.3s ease-in-out infinite}
+.global-ranking2435 .rank-position-1::before{content:"";position:absolute;inset:-2px;border-radius:11px;border:1px solid #ffae52;box-shadow:0 -3px 10px #ff742a88;pointer-events:none;z-index:-1;animation:rankFlame2438 1.8s ease-in-out infinite}
+.global-ranking2435 .rank-position-1 .rank-number2438{color:#ffe38a}
+.global-ranking2435 .rank-position-2{border-color:#a8b9d0;background:linear-gradient(100deg,#29364c,#141d30)}
+.global-ranking2435 .rank-position-3{border-color:#b67e52;background:linear-gradient(100deg,#3b2927,#141d30)}
+@keyframes rankFire2438{0%,100%{box-shadow:0 0 7px #ff8b3455,inset 0 0 8px #ff9e3322}50%{box-shadow:0 0 17px #ff7b3677,inset 0 0 14px #ff9e3344}}
+@keyframes rankFlame2438{0%,100%{opacity:.45;transform:translateY(0)}50%{opacity:.9;transform:translateY(-1px)}}
+@media(max-width:800px){.ranking-page2438 .ranking-grid2438{grid-template-columns:minmax(0,1fr)}.ranking-page2438 .rank-place2438{padding:10px 7px}.ranking-page2438 .rank-identity2438 img,.ranking-page2438 .rank-shield2438{width:35px;height:35px;flex-basis:35px}}
+@media(prefers-reduced-motion:reduce){.rank-position-1,.rank-position-1::before{animation:none!important}}
+.visual-lite2337 .rank-position-1,.visual-lite2337 .rank-position-1::before{animation:none!important}
