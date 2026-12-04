@@ -1,7 +1,7 @@
 {
-  "version": "0.24.33",
-  "baseCode": "0.24.32",
-  "status": "Responsividade universal dos campeonatos e eventos especiais",
+  "version": "0.24.34",
+  "baseCode": "0.24.33",
+  "status": "XP integral das cartas e reserva de experiência",
   "published": false,
   "newFeatures": [
     "Picks & Bans 5x5",
@@ -131,7 +131,8 @@
     "V0.24.30: 3V classifica / 3D elimina; La-Liga 8, Cups e circuito 16, Major 24; final MD3; Seletiva 2.500 Gold; chaveamento visual e retorno pós-duelo.",
     "V0.24.31: grade externa sem largura intrínseca, placar e escudos ajustados no mobile, rolagem lateral restrita ao chaveamento.",
     "Remoção do Atlas de evoluções da aba Heróis; coleção, ficha individual, oito formas, catálogo e ajuste mobile dos campeonatos preservados.",
-    "V0.24.33: proteção de largura compartilhada entre chaves suíças e legadas, Guerra dos Universos e três Arenas da Ascensão."
+    "V0.24.33: proteção de largura compartilhada entre chaves suíças e legadas, Guerra dos Universos e três Arenas da Ascensão.",
+    "XP excedente por personagem preservado no teto da classe; uso automático após evolução, recibo da Jornada com XP guardado, saldo visível em Heróis, recuperação única de perdas comprovadas nos últimos 20 registros da Jornada. 16 testes simulados de XP e migração aprovados."
   ],
   "knownLimits": [
     "Sem multiplayer ou ranking global",
