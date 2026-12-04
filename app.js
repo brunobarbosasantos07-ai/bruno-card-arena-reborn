@@ -608,7 +608,7 @@ function startRanked2442(){
  const rival=aiTeams2319()[randomIndex(aiTeams2319().length)],pool=rival.roster.map(id=>HERO_BY_ID[id]).filter(Boolean),chosen=[];
  for(const role of ['tanque','atacante','assassino','arqueiro','healer']){const options=pool.filter(h=>ROLE_ID(h.role)===role&&!chosen.includes(h));const h=options.length?options[randomIndex(options.length)]:pool.find(h=>!chosen.includes(h));if(h)chosen.push(h);}
  if(chosen.length!==5)return notify('Rival indisponível.');
- const median=median20(allies.map(u=>u.level)),medianStage=median20(allies.map(u=>u.stage));
+ const median=median20(allies.map(u=>u.level)),medianStage=allies.map(u=>u.stage).sort((a,b)=>a-b)[Math.floor(allies.length/2)]??0;
  const rivalStage=Math.max(i,Math.min(7,Math.round(medianStage)-(i<2?2:i<4?1:0)));
  const min=STAGES[rivalStage].min,max=STAGES[rivalStage].max,lv=Math.min(max,Math.max(min,Math.round(median*(.88+i*.015))));
  const scale=[.90,.98,1.02,1.05,1.07,1.08,1.09,1.09][i],foes=chosen.map(h=>scaledUnit20(h,rivalStage,lv,scale));
