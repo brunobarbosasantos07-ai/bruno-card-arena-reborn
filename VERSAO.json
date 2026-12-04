@@ -1,7 +1,7 @@
 {
-  "version": "0.24.19",
-  "baseCode": "0.24.18",
-  "status": "Compensação individual e recibos de saldo",
+  "version": "0.24.20",
+  "baseCode": "0.24.19",
+  "status": "Jornada Nêmesis: botão de vitórias funcional",
   "published": false,
   "newFeatures": [
     "Picks & Bans 5x5",
@@ -117,7 +117,8 @@
     "Tamayo: preenchimento responsivo da moldura com as oito artes existentes, sem deformar. Derrotas e empates: zero Gold, XP base integral por titular e perfil; prêmios especiais de colocação continuam distintos. Recuperação de Gold histórico apenas em vitórias.",
     "Compras de essências universais com crédito integral e débito atômico, limite verificado antes da cobrança, pacotes de 15/75/150/300 e histórico de compras. Saldo de essências visível na loja, inventário e comparação de saves na nuvem. Compras anteriores sem comprovante não são creditadas automaticamente.",
     "Jornada da Primeira Nêmesis reiniciada uma vez; escolha definitiva de carta elegível a partir do nível 100; sete etapas diárias com três novas vitórias e guilda fundada. Saldo universal visível, diagnóstico de essências e saldos em backups locais sem restaurar.",
-    "Compensação individual de suporte vinculada ao perfil identificado pelo backup; cada recurso creditado uma vez por save. Histórico Gold distingue saldo atual de registro anterior, com antes/depois nos novos créditos. Contas vinculadas verificam a nuvem antes da compensação. Sem alteração direta do D1."
+    "Compensação individual de suporte vinculada ao perfil identificado pelo backup; cada recurso creditado uma vez por save. Histórico Gold distingue saldo atual de registro anterior, com antes/depois nos novos créditos. Contas vinculadas verificam a nuvem antes da compensação. Sem alteração direta do D1.",
+    "Jornada da Primeira Nêmesis: botão de conquistar vitórias abre a campanha, contador 0–3 de vitórias salvas, atalho de retorno nos resultados e conclusão disponível após três vitórias, respeitando requisitos diários. Não reinicia jornada existente."
   ],
   "knownLimits": [
     "Sem multiplayer ou ranking global",
