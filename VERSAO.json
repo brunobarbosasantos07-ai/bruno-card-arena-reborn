@@ -1,7 +1,7 @@
 {
-  "version": "0.24.50",
-  "baseCode": "0.24.49",
-  "status": "Sete artes de materiais de evolução em alta definição",
+  "version": "0.24.51",
+  "baseCode": "0.24.50",
+  "status": "Dungeons equilibradas e Ranked limitada à patente",
   "published": false,
   "newFeatures": [
     "Picks & Bans 5x5",
@@ -147,7 +147,8 @@
     "Escudos de guilda por 50 diamantes, desbloqueio permanente por perfil, seleção recolhível, brasão atualmente equipado preservado sem cobrança e Top 10 Ranked local/global no menu Ranking com patentes e PR.",
     "Dungeons como fonte exclusiva dos sete materiais de evolução; recompensas antigas de outros modos convertidas em essências (10 por material), estoque existente mantido; Ranked com ganhos preservados, perdas maiores e +3 PR de penalidade se nenhum inimigo cair durante a partida.",
     "Sete Dungeons com cinco rivais da classe correspondente ao material (Elite a Nêmesis), níveis inicial, médio e máximo nos três duelos, sem redução de atributos por comparação com o jogador. Entradas, recompensas e regras das demais modalidades mantidas.",
-    "Sete artes aprovadas de materiais de evolução, recortadas individualmente e exportadas em 512×512, com nomes exibidos pela interface, novos hashes de cache offline e ícones proporcionais maiores."
+    "Sete artes aprovadas de materiais de evolução, recortadas individualmente e exportadas em 512×512, com nomes exibidos pela interface, novos hashes de cache offline e ícones proporcionais maiores.",
+    "Dungeons mantêm cinco inimigos da classe do material, com níveis inicial, 25% e 50% da faixa e redução de ATK/DEF/HP de 22%, 18% e 14%; velocidade reduzida em 10%, 7% e 4%. Ranked usa exclusivamente classe da patente atual e nível dentro da faixa, sem bônus de atributos por esquadrão. Pontos PR, entradas, recompensas e cartas do jogador preservados."
   ],
   "knownLimits": [
     "Sem multiplayer ou ranking global",
