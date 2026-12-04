@@ -1,0 +1,1066 @@
+[
+  {
+    "id": "renji",
+    "name": "Renji Abarai",
+    "role": "Atacante",
+    "universe": "Bleach",
+    "event": false,
+    "potential": 61
+  },
+  {
+    "id": "sanji",
+    "name": "Sanji",
+    "role": "Atacante",
+    "universe": "One Piece",
+    "event": false,
+    "potential": 72
+  },
+  {
+    "id": "neji",
+    "name": "Neji Hyūga",
+    "role": "Assassino",
+    "universe": "Naruto",
+    "event": false,
+    "potential": 40
+  },
+  {
+    "id": "sango",
+    "name": "Sango",
+    "role": "Assassina",
+    "universe": "InuYasha",
+    "event": false,
+    "potential": 36
+  },
+  {
+    "id": "nami",
+    "name": "Nami",
+    "role": "Suporte",
+    "universe": "One Piece",
+    "event": false,
+    "potential": 30
+  },
+  {
+    "id": "kagome",
+    "name": "Kagome Higurashi",
+    "role": "Suporte",
+    "universe": "InuYasha",
+    "event": false,
+    "potential": 48
+  },
+  {
+    "id": "hinata",
+    "name": "Hinata Hyūga",
+    "role": "Healer",
+    "universe": "Naruto",
+    "event": false,
+    "potential": 39
+  },
+  {
+    "id": "miroku",
+    "name": "Miroku",
+    "role": "Healer",
+    "universe": "InuYasha",
+    "event": false,
+    "potential": 43
+  },
+  {
+    "id": "asta",
+    "name": "Asta",
+    "role": "Tanque",
+    "universe": "Black Clover",
+    "event": false,
+    "potential": 88
+  },
+  {
+    "id": "noelle",
+    "name": "Noelle Silva",
+    "role": "Tanque",
+    "universe": "Black Clover",
+    "event": false,
+    "potential": 74
+  },
+  {
+    "id": "ichigo",
+    "name": "Ichigo Kurosaki",
+    "role": "Atacante",
+    "universe": "Bleach",
+    "event": false,
+    "potential": 95
+  },
+  {
+    "id": "mitsuri",
+    "name": "Mitsuri Kanroji",
+    "role": "Atacante",
+    "universe": "Demon Slayer",
+    "event": false,
+    "potential": 59
+  },
+  {
+    "id": "itachi",
+    "name": "Itachi Uchiha",
+    "role": "Assassino",
+    "universe": "Naruto",
+    "event": false,
+    "potential": 80
+  },
+  {
+    "id": "jinwoo",
+    "name": "Sung Jinwoo",
+    "role": "Assassino",
+    "universe": "Solo Leveling",
+    "event": false,
+    "potential": 98
+  },
+  {
+    "id": "uryu",
+    "name": "Uryū Ishida",
+    "role": "Suporte",
+    "universe": "Bleach",
+    "event": false,
+    "potential": 82
+  },
+  {
+    "id": "kikyo",
+    "name": "Kikyō",
+    "role": "Suporte",
+    "universe": "InuYasha",
+    "event": false,
+    "potential": 65
+  },
+  {
+    "id": "orihime",
+    "name": "Orihime Inoue",
+    "role": "Healer",
+    "universe": "Bleach",
+    "event": false,
+    "potential": 78
+  },
+  {
+    "id": "shinobu",
+    "name": "Shinobu Kocho",
+    "role": "Healer",
+    "universe": "Demon Slayer",
+    "event": false,
+    "potential": 51
+  },
+  {
+    "id": "gyomei",
+    "name": "Gyomei Himejima",
+    "role": "Tanque",
+    "universe": "Demon Slayer",
+    "event": false,
+    "potential": 70
+  },
+  {
+    "id": "kaido",
+    "name": "Kaido",
+    "role": "Tanque",
+    "universe": "One Piece",
+    "event": false,
+    "potential": 85
+  },
+  {
+    "id": "n-naruto-uzumaki",
+    "name": "Naruto Uzumaki",
+    "role": "Atacante",
+    "universe": "Naruto Clássico",
+    "event": false,
+    "potential": 89
+  },
+  {
+    "id": "n-sasuke-uchiha",
+    "name": "Sasuke Uchiha",
+    "role": "Assassino",
+    "universe": "Naruto Clássico",
+    "event": false,
+    "potential": 88
+  },
+  {
+    "id": "n-sakura-haruno",
+    "name": "Sakura Haruno",
+    "role": "Healer",
+    "universe": "Naruto Clássico",
+    "event": false,
+    "potential": 62
+  },
+  {
+    "id": "n-gaara",
+    "name": "Gaara",
+    "role": "Tanque",
+    "universe": "Naruto Clássico",
+    "event": false,
+    "potential": 65
+  },
+  {
+    "id": "n-jiraiya",
+    "name": "Jiraiya",
+    "role": "Atacante",
+    "universe": "Naruto Clássico",
+    "event": false,
+    "potential": 69
+  },
+  {
+    "id": "n-tsunade",
+    "name": "Tsunade",
+    "role": "Healer",
+    "universe": "Naruto Clássico",
+    "event": false,
+    "potential": 68
+  },
+  {
+    "id": "n-orochimaru",
+    "name": "Orochimaru",
+    "role": "Assassino",
+    "universe": "Naruto Clássico",
+    "event": false,
+    "potential": 72
+  },
+  {
+    "id": "n-kakashi-hatake",
+    "name": "Kakashi Hatake",
+    "role": "Assassino",
+    "universe": "Naruto Clássico",
+    "event": false,
+    "potential": 76
+  },
+  {
+    "id": "d-son-goku",
+    "name": "Son Goku",
+    "role": "Atacante",
+    "universe": "Dragon Ball",
+    "event": false,
+    "potential": 92
+  },
+  {
+    "id": "d-vegeta",
+    "name": "Vegeta",
+    "role": "Atacante",
+    "universe": "Dragon Ball",
+    "event": false,
+    "potential": 91
+  },
+  {
+    "id": "d-son-gohan",
+    "name": "Son Gohan",
+    "role": "Atacante",
+    "universe": "Dragon Ball",
+    "event": false,
+    "potential": 90
+  },
+  {
+    "id": "d-c18",
+    "name": "C18",
+    "role": "Atacante",
+    "universe": "Dragon Ball",
+    "event": false,
+    "potential": 60
+  },
+  {
+    "id": "d-c17",
+    "name": "C17",
+    "role": "Tanque",
+    "universe": "Dragon Ball",
+    "event": false,
+    "potential": 72
+  },
+  {
+    "id": "d-trunks",
+    "name": "Trunks",
+    "role": "Atacante",
+    "universe": "Dragon Ball",
+    "event": false,
+    "potential": 71
+  },
+  {
+    "id": "d-cell",
+    "name": "Cell",
+    "role": "Tanque",
+    "universe": "Dragon Ball",
+    "event": false,
+    "potential": 76
+  },
+  {
+    "id": "d-majin-boo",
+    "name": "Majin Boo",
+    "role": "Tanque",
+    "universe": "Dragon Ball",
+    "event": false,
+    "potential": 80
+  },
+  {
+    "id": "k-tanjiro-kamado",
+    "name": "Tanjiro Kamado",
+    "role": "Atacante",
+    "universe": "Demon Slayer",
+    "event": false,
+    "potential": 64
+  },
+  {
+    "id": "k-zenitsu-agatsuma",
+    "name": "Zenitsu Agatsuma",
+    "role": "Assassino",
+    "universe": "Demon Slayer",
+    "event": false,
+    "potential": 53
+  },
+  {
+    "id": "k-inosuke-hashibira",
+    "name": "Inosuke Hashibira",
+    "role": "Assassino",
+    "universe": "Demon Slayer",
+    "event": false,
+    "potential": 50
+  },
+  {
+    "id": "k-nezuko-kamado",
+    "name": "Nezuko Kamado",
+    "role": "Suporte",
+    "universe": "Demon Slayer",
+    "event": false,
+    "potential": 55
+  },
+  {
+    "id": "k-giyu-tomioka",
+    "name": "Giyu Tomioka",
+    "role": "Tanque",
+    "universe": "Demon Slayer",
+    "event": false,
+    "potential": 62
+  },
+  {
+    "id": "k-muichiro-tokito",
+    "name": "Muichiro Tokito",
+    "role": "Assassino",
+    "universe": "Demon Slayer",
+    "event": false,
+    "potential": 63
+  },
+  {
+    "id": "k-tengen-uzui",
+    "name": "Tengen Uzui",
+    "role": "Suporte",
+    "universe": "Demon Slayer",
+    "event": false,
+    "potential": 54
+  },
+  {
+    "id": "k-kyojuro-rengoku",
+    "name": "Kyojuro Rengoku",
+    "role": "Atacante",
+    "universe": "Demon Slayer",
+    "event": false,
+    "potential": 61
+  },
+  {
+    "id": "k-sanemi-shinazugawa",
+    "name": "Sanemi Shinazugawa",
+    "role": "Atacante",
+    "universe": "Demon Slayer",
+    "event": false,
+    "potential": 67
+  },
+  {
+    "id": "k-obanai-iguro",
+    "name": "Obanai Iguro",
+    "role": "Assassino",
+    "universe": "Demon Slayer",
+    "event": false,
+    "potential": 66
+  },
+  {
+    "id": "bc-yuno",
+    "name": "Yuno",
+    "role": "Suporte",
+    "universe": "Black Clover",
+    "event": false,
+    "potential": 87
+  },
+  {
+    "id": "bc-yami-sukehiro",
+    "name": "Yami Sukehiro",
+    "role": "Atacante",
+    "universe": "Black Clover",
+    "event": false,
+    "potential": 79
+  },
+  {
+    "id": "bc-liebe",
+    "name": "Liebe",
+    "role": "Assassino",
+    "universe": "Black Clover",
+    "event": false,
+    "potential": 75
+  },
+  {
+    "id": "op-monkey-d-luffy",
+    "name": "Monkey D. Luffy",
+    "role": "Atacante",
+    "universe": "One Piece",
+    "event": false,
+    "potential": 87
+  },
+  {
+    "id": "op-roronoa-zoro",
+    "name": "Roronoa Zoro",
+    "role": "Atacante",
+    "universe": "One Piece",
+    "event": false,
+    "potential": 78
+  },
+  {
+    "id": "op-portgas-d-ace",
+    "name": "Portgas D. Ace",
+    "role": "Atacante",
+    "universe": "One Piece",
+    "event": false,
+    "potential": 69
+  },
+  {
+    "id": "op-shanks",
+    "name": "Shanks",
+    "role": "Atacante",
+    "universe": "One Piece",
+    "event": false,
+    "potential": 86
+  },
+  {
+    "id": "iy-inuyasha",
+    "name": "Inuyasha",
+    "role": "Atacante",
+    "universe": "InuYasha",
+    "event": false,
+    "potential": 72
+  },
+  {
+    "id": "iy-sesshomaru",
+    "name": "Sesshomaru",
+    "role": "Atacante",
+    "universe": "InuYasha",
+    "event": false,
+    "potential": 81
+  },
+  {
+    "id": "iy-koga",
+    "name": "Koga",
+    "role": "Assassino",
+    "universe": "InuYasha",
+    "event": false,
+    "potential": 49
+  },
+  {
+    "id": "iy-naraku",
+    "name": "Naraku",
+    "role": "Tanque",
+    "universe": "InuYasha",
+    "event": false,
+    "potential": 78
+  },
+  {
+    "id": "d-broly",
+    "name": "Broly",
+    "role": "Atacante",
+    "universe": "Dragon Ball",
+    "event": false,
+    "potential": 89
+  },
+  {
+    "id": "n-shikamaru",
+    "name": "Shikamaru",
+    "role": "Suporte",
+    "universe": "Naruto Clássico",
+    "event": false,
+    "potential": 49
+  },
+  {
+    "id": "d-freeza",
+    "name": "Freeza",
+    "role": "Suporte",
+    "universe": "Dragon Ball",
+    "event": false,
+    "potential": 93
+  },
+  {
+    "id": "d-bills",
+    "name": "Bills",
+    "role": "Atacante",
+    "universe": "Dragon Ball",
+    "event": false,
+    "potential": 99
+  },
+  {
+    "id": "sl-choi-jong-in",
+    "name": "Choi Jong-In",
+    "role": "Suporte",
+    "universe": "Solo Leveling",
+    "event": false,
+    "potential": 63
+  },
+  {
+    "id": "sl-baek-yoonho",
+    "name": "Baek Yoonho",
+    "role": "Atacante",
+    "universe": "Solo Leveling",
+    "event": false,
+    "potential": 61
+  },
+  {
+    "id": "sl-beru",
+    "name": "Beru",
+    "role": "Assassino",
+    "universe": "Solo Leveling",
+    "event": false,
+    "potential": 81
+  },
+  {
+    "id": "sl-igris",
+    "name": "Igris",
+    "role": "Tanque",
+    "universe": "Solo Leveling",
+    "event": false,
+    "potential": 76
+  },
+  {
+    "id": "sl-cha-hae-in",
+    "name": "Cha Hae-In",
+    "role": "Assassino",
+    "universe": "Solo Leveling",
+    "event": false,
+    "potential": 65
+  },
+  {
+    "id": "n-tobi",
+    "name": "Tobi",
+    "role": "Assassino",
+    "universe": "Naruto Clássico",
+    "event": false,
+    "potential": 73
+  },
+  {
+    "id": "n-konan",
+    "name": "Konan",
+    "role": "Suporte",
+    "universe": "Naruto Clássico",
+    "event": false,
+    "potential": 57
+  },
+  {
+    "id": "n-pain",
+    "name": "Pain",
+    "role": "Suporte",
+    "universe": "Naruto Clássico",
+    "event": false,
+    "potential": 79
+  },
+  {
+    "id": "n-kakuzu",
+    "name": "Kakuzu",
+    "role": "Tanque",
+    "universe": "Naruto Clássico",
+    "event": false,
+    "potential": 58
+  },
+  {
+    "id": "n-sasori",
+    "name": "Sasori",
+    "role": "Assassino",
+    "universe": "Naruto Clássico",
+    "event": false,
+    "potential": 59
+  },
+  {
+    "id": "n-kisame",
+    "name": "Kisame",
+    "role": "Tanque",
+    "universe": "Naruto Clássico",
+    "event": false,
+    "potential": 67
+  },
+  {
+    "id": "n-deidara",
+    "name": "Deidara",
+    "role": "Suporte",
+    "universe": "Naruto Clássico",
+    "event": false,
+    "potential": 60
+  },
+  {
+    "id": "tg-ken-kaneki",
+    "name": "Ken Kaneki",
+    "role": "Assassino",
+    "universe": "Tokyo Ghoul",
+    "event": false,
+    "potential": 72
+  },
+  {
+    "id": "d-bardock",
+    "name": "Bardock",
+    "role": "Atacante",
+    "universe": "Dragon Ball",
+    "event": false,
+    "potential": 52
+  },
+  {
+    "id": "n-kabuto",
+    "name": "Kabuto",
+    "role": "Healer",
+    "universe": "Naruto Clássico",
+    "event": false,
+    "potential": 74
+  },
+  {
+    "id": "n-hashirama",
+    "name": "Hashirama",
+    "role": "Tanque",
+    "universe": "Naruto Clássico",
+    "event": false,
+    "potential": 85
+  },
+  {
+    "id": "d-goten",
+    "name": "Goten",
+    "role": "Atacante",
+    "universe": "Dragon Ball",
+    "event": false,
+    "potential": 46
+  },
+  {
+    "id": "n-tobirama",
+    "name": "Tobirama",
+    "role": "Assassino",
+    "universe": "Naruto Clássico",
+    "event": false,
+    "potential": 77
+  },
+  {
+    "id": "bl-rukia",
+    "name": "Rukia Kuchiki",
+    "role": "Suporte",
+    "universe": "Bleach",
+    "event": false,
+    "potential": 68
+  },
+  {
+    "id": "bl-byakuya",
+    "name": "Byakuya Kuchiki",
+    "role": "Assassino",
+    "universe": "Bleach",
+    "event": false,
+    "potential": 77
+  },
+  {
+    "id": "bl-aizen",
+    "name": "Sōsuke Aizen",
+    "role": "Suporte",
+    "universe": "Bleach",
+    "event": false,
+    "potential": 96
+  },
+  {
+    "id": "bl-ulquiorra",
+    "name": "Ulquiorra Cifer",
+    "role": "Atacante",
+    "universe": "Bleach",
+    "event": false,
+    "potential": 73
+  },
+  {
+    "id": "bl-kenpachi",
+    "name": "Kenpachi Zaraki",
+    "role": "Atacante",
+    "universe": "Bleach",
+    "event": false,
+    "potential": 84
+  },
+  {
+    "id": "bl-toshiro",
+    "name": "Tōshirō Hitsugaya",
+    "role": "Tanque",
+    "universe": "Bleach",
+    "event": false,
+    "potential": 76
+  },
+  {
+    "id": "bl-grimmjow",
+    "name": "Grimmjow Jaegerjaquez",
+    "role": "Assassino",
+    "universe": "Bleach",
+    "event": false,
+    "potential": 64
+  },
+  {
+    "id": "k-enmu",
+    "name": "Enmu",
+    "role": "Suporte",
+    "universe": "Demon Slayer",
+    "event": false,
+    "potential": 37
+  },
+  {
+    "id": "y-zorc",
+    "name": "Zorc Necrophades",
+    "role": "Suporte",
+    "universe": "Yu-Gi-Oh!",
+    "event": false,
+    "potential": 84
+  },
+  {
+    "id": "tg-eto",
+    "name": "Eto Yoshimura",
+    "role": "Tanque",
+    "universe": "Tokyo Ghoul",
+    "event": false,
+    "potential": 70
+  },
+  {
+    "id": "iy-magatsuhi",
+    "name": "Magatsuhi",
+    "role": "Assassino",
+    "universe": "InuYasha",
+    "event": false,
+    "potential": 61
+  },
+  {
+    "id": "bc-dante",
+    "name": "Dante Zogratis",
+    "role": "Tanque",
+    "universe": "Black Clover",
+    "event": false,
+    "potential": 81
+  },
+  {
+    "id": "bl-jugram",
+    "name": "Jugram Haschwalth",
+    "role": "Tanque",
+    "universe": "Bleach",
+    "event": false,
+    "potential": 83
+  },
+  {
+    "id": "sl-antares",
+    "name": "Antares",
+    "role": "Atacante",
+    "universe": "Solo Leveling",
+    "event": false,
+    "potential": 94
+  },
+  {
+    "id": "n-rock-lee",
+    "name": "Rock Lee",
+    "role": "Atacante",
+    "universe": "Naruto Clássico",
+    "event": false,
+    "potential": 54
+  },
+  {
+    "id": "n-kiba-inuzuka",
+    "name": "Kiba Inuzuka",
+    "role": "Tanque",
+    "universe": "Naruto Clássico",
+    "event": false,
+    "potential": 25
+  },
+  {
+    "id": "n-tenten",
+    "name": "Tenten",
+    "role": "Assassino",
+    "universe": "Naruto Clássico",
+    "event": false,
+    "potential": 15
+  },
+  {
+    "id": "n-maito-gai",
+    "name": "Maito Gai",
+    "role": "Tanque",
+    "universe": "Naruto Clássico",
+    "event": false,
+    "potential": 82
+  },
+  {
+    "id": "n-shisui-uchiha",
+    "name": "Shisui Uchiha",
+    "role": "Assassino",
+    "universe": "Naruto Clássico",
+    "event": false,
+    "potential": 75
+  },
+  {
+    "id": "d-tapion",
+    "name": "Tapion",
+    "role": "Tanque",
+    "universe": "Dragon Ball",
+    "event": false,
+    "potential": 49
+  },
+  {
+    "id": "d-goku-black",
+    "name": "Goku Black",
+    "role": "Assassino",
+    "universe": "Dragon Ball",
+    "event": false,
+    "potential": 94
+  },
+  {
+    "id": "d-piccolo",
+    "name": "Piccolo",
+    "role": "Tanque",
+    "universe": "Dragon Ball",
+    "event": false,
+    "potential": 81
+  },
+  {
+    "id": "d-vegetto",
+    "name": "Vegetto",
+    "role": "Atacante",
+    "universe": "Dragon Ball",
+    "event": false,
+    "potential": 97
+  },
+  {
+    "id": "d-whis",
+    "name": "Whis",
+    "role": "Healer",
+    "universe": "Dragon Ball",
+    "event": false,
+    "potential": 100
+  },
+  {
+    "id": "d-jiren",
+    "name": "Jiren",
+    "role": "Tanque",
+    "universe": "Dragon Ball",
+    "event": false,
+    "potential": 93
+  },
+  {
+    "id": "d-gogeta",
+    "name": "Gogeta",
+    "role": "Atacante",
+    "universe": "Dragon Ball",
+    "event": false,
+    "potential": 97
+  },
+  {
+    "id": "d-kibito",
+    "name": "Kibito",
+    "role": "Healer",
+    "universe": "Dragon Ball",
+    "event": false,
+    "potential": 48
+  },
+  {
+    "id": "d-kaioshin-leste",
+    "name": "Kaioshin do Leste",
+    "role": "Suporte",
+    "universe": "Dragon Ball",
+    "event": false,
+    "potential": 66
+  },
+  {
+    "id": "d-mestre-kame",
+    "name": "Mestre Kame",
+    "role": "Suporte",
+    "universe": "Dragon Ball",
+    "event": false,
+    "potential": 44
+  },
+  {
+    "id": "d-chiaotzu",
+    "name": "Chaos (Chiaotzu)",
+    "role": "Suporte",
+    "universe": "Dragon Ball",
+    "event": false,
+    "potential": 25
+  },
+  {
+    "id": "k-tamayo",
+    "name": "Tamayo",
+    "role": "Healer",
+    "universe": "Demon Slayer",
+    "event": false,
+    "potential": 47
+  },
+  {
+    "id": "k-yushiro",
+    "name": "Yushiro",
+    "role": "Healer",
+    "universe": "Demon Slayer",
+    "event": false,
+    "potential": 42
+  },
+  {
+    "id": "y-mago-negro",
+    "name": "Mago Negro",
+    "role": "Suporte",
+    "universe": "Yu-Gi-Oh!",
+    "event": true,
+    "potential": 70
+  },
+  {
+    "id": "y-mago-cronicas",
+    "name": "Mago das Crônicas",
+    "role": "Suporte",
+    "universe": "Yu-Gi-Oh!",
+    "event": true,
+    "potential": 74
+  },
+  {
+    "id": "y-maga-negra",
+    "name": "Maga Negra",
+    "role": "Suporte",
+    "universe": "Yu-Gi-Oh!",
+    "event": true,
+    "potential": 61
+  },
+  {
+    "id": "y-mago-destruicao",
+    "name": "Mago Negro da Destruição",
+    "role": "Suporte",
+    "universe": "Yu-Gi-Oh!",
+    "event": true,
+    "potential": 83
+  },
+  {
+    "id": "y-paladino-negro",
+    "name": "Mago Paladino Negro",
+    "role": "Atacante",
+    "universe": "Yu-Gi-Oh!",
+    "event": true,
+    "potential": 86
+  },
+  {
+    "id": "y-mago-quinteto",
+    "name": "Mago do Quinteto",
+    "role": "Suporte",
+    "universe": "Yu-Gi-Oh!",
+    "event": true,
+    "potential": 92
+  },
+  {
+    "id": "n-madara",
+    "name": "Madara",
+    "role": "Tanque",
+    "universe": "Naruto Clássico",
+    "event": true,
+    "potential": 94
+  },
+  {
+    "id": "n-obito",
+    "name": "Obito",
+    "role": "Assassino",
+    "universe": "Naruto Clássico",
+    "event": true,
+    "potential": 90
+  },
+  {
+    "id": "n-minato",
+    "name": "Minato",
+    "role": "Assassino",
+    "universe": "Naruto Clássico",
+    "event": true,
+    "potential": 85
+  },
+  {
+    "id": "n-nagato",
+    "name": "Nagato",
+    "role": "Tanque",
+    "universe": "Naruto Clássico",
+    "event": true,
+    "potential": 86
+  },
+  {
+    "id": "k-muzan",
+    "name": "Muzan Kibutsuji",
+    "role": "Tanque",
+    "universe": "Demon Slayer",
+    "event": true,
+    "potential": 83
+  },
+  {
+    "id": "k-kokushibo",
+    "name": "Kokushibo",
+    "role": "Assassino",
+    "universe": "Demon Slayer",
+    "event": true,
+    "potential": 79
+  },
+  {
+    "id": "k-doma",
+    "name": "Doma",
+    "role": "Suporte",
+    "universe": "Demon Slayer",
+    "event": true,
+    "potential": 76
+  },
+  {
+    "id": "k-akaza",
+    "name": "Akaza",
+    "role": "Atacante",
+    "universe": "Demon Slayer",
+    "event": true,
+    "potential": 73
+  },
+  {
+    "id": "k-hantengu",
+    "name": "Hantengu",
+    "role": "Suporte",
+    "universe": "Demon Slayer",
+    "event": true,
+    "potential": 69
+  },
+  {
+    "id": "k-gyokko",
+    "name": "Gyokko",
+    "role": "Suporte",
+    "universe": "Demon Slayer",
+    "event": true,
+    "potential": 61
+  },
+  {
+    "id": "k-gyutaro-daki",
+    "name": "Gyutaro e Daki",
+    "role": "Assassino",
+    "universe": "Demon Slayer",
+    "event": true,
+    "potential": 60
+  },
+  {
+    "id": "bl-yhwach",
+    "name": "Yhwach",
+    "role": "Suporte",
+    "universe": "Bleach",
+    "event": true,
+    "potential": 99
+  },
+  {
+    "id": "bl-kisuke",
+    "name": "Kisuke Urahara",
+    "role": "Tanque",
+    "universe": "Bleach",
+    "event": false,
+    "potential": 88
+  },
+  {
+    "id": "bl-yoruichi",
+    "name": "Yoruichi Shihōin",
+    "role": "Assassino",
+    "universe": "Bleach",
+    "event": false,
+    "potential": 86
+  },
+  {
+    "id": "bl-yamamoto",
+    "name": "Genryūsai Yamamoto",
+    "role": "Atacante",
+    "universe": "Bleach",
+    "event": false,
+    "potential": 94
+  },
+  {
+    "id": "bl-unohana",
+    "name": "Retsu Unohana",
+    "role": "Healer",
+    "universe": "Bleach",
+    "event": false,
+    "potential": 89
+  }
+]

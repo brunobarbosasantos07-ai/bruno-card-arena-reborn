@@ -1,0 +1,4 @@
+Lote interno V24 — acabamento de combate. Não publicar isoladamente.
+Base: lote áudio de combate. app.js contém o renderizador e áudio. Não carregar fontes de referência separadamente.
+Críticos marcados por alvo real, quebra de escudo numérico, KO por golpe e reapresentação visual do último impacto. Resultado com rodadas, sobreviventes e indicação de empate, sem alterar premiação. Buffs básicos por função (2 ações) para quem não tem assinatura; 15 definições prioritárias mantidas. Barba Branca ainda pendente de integração.
+27 testes JS (12 economia, 8 buffs, 4 áudio, 3 acabamento). Prévia HTML roteirizada com recompensas ilustrativas. iPhone físico e simulação de balanceamento em escala pendentes. Regras de economia novas e consolidação de todos os lotes ainda pendentes.

@@ -1,0 +1,104 @@
+{
+  "personagem": "Sanji",
+  "acao": "substituir oito artes existentes; preservar atributos e saves",
+  "origem": "Campeonatos (planejamento V24)",
+  "artes": [
+    {
+      "classe": "comum",
+      "quadro": 1,
+      "dimensoes": [
+        384,
+        512
+      ],
+      "arquivos": [
+        "assets/v617/v3815_sanji_comum.webp",
+        "assets/heroes/sanji_comum.webp"
+      ]
+    },
+    {
+      "classe": "elite",
+      "quadro": 2,
+      "dimensoes": [
+        384,
+        512
+      ],
+      "arquivos": [
+        "assets/v617/v3815_sanji_rara.webp",
+        "assets/heroes/sanji_elite.webp"
+      ]
+    },
+    {
+      "classe": "master",
+      "quadro": 3,
+      "dimensoes": [
+        384,
+        512
+      ],
+      "arquivos": [
+        "assets/v617/v3815_sanji_epica.webp",
+        "assets/heroes/sanji_master.webp"
+      ]
+    },
+    {
+      "classe": "paladino",
+      "quadro": 4,
+      "dimensoes": [
+        384,
+        512
+      ],
+      "arquivos": [
+        "assets/v617/v3815_sanji_gold.webp",
+        "assets/heroes/sanji_paladino.webp"
+      ]
+    },
+    {
+      "classe": "adamantite",
+      "quadro": 5,
+      "dimensoes": [
+        384,
+        512
+      ],
+      "arquivos": [
+        "assets/v617/v3815_sanji_master.webp",
+        "assets/heroes/sanji_adamantite.webp"
+      ]
+    },
+    {
+      "classe": "legend",
+      "quadro": 6,
+      "dimensoes": [
+        384,
+        512
+      ],
+      "arquivos": [
+        "assets/v617/v3815_sanji_legend.webp",
+        "assets/heroes/sanji_legend.webp"
+      ]
+    },
+    {
+      "classe": "chaos",
+      "quadro": 7,
+      "dimensoes": [
+        384,
+        512
+      ],
+      "arquivos": [
+        "assets/v617/v3815_sanji_chaos.webp",
+        "assets/heroes/sanji_chaos.webp"
+      ]
+    },
+    {
+      "classe": "nemesis",
+      "quadro": 8,
+      "dimensoes": [
+        384,
+        512
+      ],
+      "arquivos": [
+        "assets/v617/v3815_sanji_nemesis.webp",
+        "assets/heroes/sanji_nemesis.webp"
+      ]
+    }
+  ],
+  "nota": "Atualizar manifesto offline na integracao final."
+}

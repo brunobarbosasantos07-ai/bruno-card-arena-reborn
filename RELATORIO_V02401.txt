@@ -1,0 +1,16 @@
+V0.24.01 — testes e mudanças
+149 personagens; 1192 artes de evolução; 2160 recursos offline; 79 personagens elegíveis nas seis boxes.
+Kaguya: ID histórico n-kaguya preservado, PO 99 (95 + bônus de chefe 4), suporte, 150 fragmentos, exclusiva fora da loja, também em Akatsuki Cup e Major. Ino: n-ino-yamanaka, PO 37, suporte, elegível nas seis boxes e recrutamento. As artes foram recortadas das montagens na ordem original sem moldura, com WebP de alta qualidade.
+Avatar: cabeçalho usa profileImage2342 para catálogo ou galeria. Próxima batalha: campanha respeita desbloqueio, torre, PvP, dungeons, chefes e competições com percurso ativo; se a competição terminou, não há próxima luta. Picks & Bans permanece obrigatório. A ação exige salvamento bem-sucedido; campanha reverte recompensa em falha de armazenamento.
+
+Resultados executados:
+- test_v02401.js: 17 verificações PASS, incluindo economia, 10 Cups, Major, catálogo, compatibilidade e integridade das 1192 artes.
+- test_v02401_worker.js: PASS, 2160 hashes verificados, shell versionado, cache e atualização offline simulados.
+- test_buffs24.js: 8 PASS.
+- test_audio24.js: 4 PASS.
+- test_polish24.js: 3 PASS.
+- test_v02401_changes.js: 9 PASS, incluindo migração de cinco perfis sintéticos produzidos pela V0.24.00, preservação de cartas, saldos, inventário/cópias, imagens, guilda, sessão; aquisição das novas personagens; avatar; continuidade; bloqueio em falha de gravação.
+Total: 42 verificações PASS (contagem de linhas PASS).
+- test_v02401_browser.py: inconclusivo, ERR_BLOCKED_BY_ADMINISTRATOR antes de carregar a aplicação. Não testado em iPhone físico.
+Para reproduzir migração, extraia V0.24.00 em outro diretório e defina BRUNO_OLD_ROOT para aquele diretório antes de executar o teste de mudanças.
+A chave local do save e da autenticação não mudou. A versão da PWA mudou para 0.24.01 para atualização do cache. Não houve publicação, sincronização online ou acesso aos saves reais dos jogadores. Exporte backups em cada aparelho antes de atualizar.

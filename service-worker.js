@@ -1,0 +1,52 @@
+/* Bruno Reborn 0.24.11: shell atômico, recursos por hash, sem tocar nos saves. */
+'use strict';
+const VERSION='0.24.11';
+const SHELL='bruno-reborn-mobile-shell-'+VERSION;
+const ASSET_CACHE='bruno-reborn-mobile-assets-v1';
+const root=new URL('./',self.location.href);
+const abs=p=>new URL(p,root).href;
+importScripts('./offline-assets.js?v='+VERSION);
+const assets=new Map(BRUNO_OFFLINE_ASSETS.map(([path,hash,size])=>[new URL(path,root).pathname,{path,hash,size}]));
+const core=['./','manifest.webmanifest',...['style.css','v617-catalog.js','roster-balance.js','box-matrix.js','security.js','app.js','cloud.js','offline-assets.js','offline.js','offline.css'].map(p=>p+'?v='+VERSION)];
+const assetKey=a=>abs(a.path)+'?bruno_sha256='+a.hash;
+const hex=buf=>Array.from(new Uint8Array(buf),n=>n.toString(16).padStart(2,'0')).join('');
+self.addEventListener('install',event=>event.waitUntil((async()=>{
+ const cache=await caches.open(SHELL);
+ await cache.addAll(core.map(p=>new Request(abs(p),{cache:'reload'})));
+ if(!self.registration.active)await self.skipWaiting();
+})()));
+self.addEventListener('activate',event=>event.waitUntil((async()=>{
+ // A versão anterior permanece até que esta esteja instalada e ativada.
+ await self.clients.claim();
+ const keys=await caches.keys();
+ await Promise.all(keys.filter(k=>k!==SHELL&&(k.startsWith('bruno-reborn-mobile-shell-')||k.startsWith('bruno-reborn-anime-')||k.startsWith('bruno-reborn-heroes-'))).map(k=>caches.delete(k)));
+})()));
+self.addEventListener('message',e=>{
+ if(e.data?.type==='BRUNO_ACTIVATE')e.waitUntil(self.skipWaiting());
+ if(e.data?.type==='BRUNO_VERSION')e.ports[0]?.postMessage({version:VERSION});
+});
+// Apenas extensoes conhecidas, e sempre com tamanho e SHA-256 verificados.
+const imageTypes={webp:'image/webp',png:'image/png',svg:'image/svg+xml'};
+async function getAsset(req,a){
+ const key=assetKey(a);let c=null;
+ try{c=await caches.open(ASSET_CACHE);const hit=await c.match(key);if(hit)return hit;}catch(e){/* Cache indisponivel nao impede jogar online. */}
+ try{
+  const res=await fetch(new Request(abs(a.path),{cache:'no-cache',credentials:'same-origin'}));
+  const expected=imageTypes[a.path.split('.').pop().toLowerCase()];
+  if(!res.ok||!expected)throw Error('Recurso indisponível');
+  const buf=await res.arrayBuffer();
+  if(buf.byteLength!==a.size||hex(await crypto.subtle.digest('SHA-256',buf))!==a.hash)throw Error('Versão do recurso divergente');
+  // O hash autentica o arquivo do manifesto; corrija MIME incorreto do servidor local.
+  const verified=new Response(buf,{status:200,headers:{'Content-Type':expected}});
+  try{if(c)await c.put(key,verified.clone());}catch(e){/* Quota cheia: exibir online, offline continua incompleto. */}
+  return verified;
+ }catch(e){return new Response('Recurso offline indisponível. Conecte-se e complete a instalação.',{status:503,headers:{'Content-Type':'text/plain;charset=utf-8'}});}
+}
+self.addEventListener('fetch',e=>{
+ const req=e.request,u=new URL(req.url);if(req.method!=='GET'||u.origin!==root.origin||!u.pathname.startsWith(root.pathname))return;
+ if(req.mode==='navigate'&&(u.pathname===root.pathname||u.pathname===new URL('index.html',root).pathname)){
+  e.respondWith((async()=>{const c=await caches.open(SHELL);return await c.match(abs('./'))||fetch(req);})());return;
+ }
+ const a=assets.get(u.pathname);if(a){e.respondWith(getAsset(req,a));return;}
+ if(core.some(p=>abs(p)===u.href)){e.respondWith((async()=>{const c=await caches.open(SHELL);return await c.match(req)||fetch(req);})());}
+});

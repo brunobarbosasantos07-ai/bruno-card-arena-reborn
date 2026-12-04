@@ -1,0 +1,10 @@
+V0.24.10 — relatório de verificação
+Base: ZIP V0.24.09 Cloud Piloto.
+
+PASS: 15 verificações da Jornada já existentes (8 fases, repetição, teto, derrota/empate, falha de save, participantes, Kame, outros modos).
+PASS: exemplo NV57, 1411 XP +2880 = NV58, 1462 XP; valores persistidos no save e apresentados no comprovante.
+PASS: seleção e prévia mantidas em redesenho; sincronização adiada enquanto edição está pendente; ações de foto e fundo independentes, gravadas no save; falha de gravação mantém foto anterior; outra aba não sobrescreve o save mais recente.
+PASS: regressão do elenco, economia, torneios, menus e 1192 artes.
+PASS: 2161 arquivos offline com hashes verificados; shell versionado; cache e MIME; API de nuvem com SQLite e dois clientes simulados, conflito e troca de vínculo.
+PASS: migração real do motor anterior com cinco perfis sintéticos, chaves de save, níveis, XP, imagens, contas, inventário e torneios preservados.
+LIMITAÇÃO: Chromium retornou ERR_BLOCKED_BY_ADMINISTRATOR no endereço de teste; não houve teste visual de clique em navegador real, nem validação de iPhone/Cloudflare de produção. Não foi possível determinar, a partir dos prints, se o XP real da conta do usuário deixou de entrar; o crédito do motor foi reproduzido e confirmado em testes. Sem ressarcimento automático de batalhas anteriores; tetos e valores econômicos preservados.

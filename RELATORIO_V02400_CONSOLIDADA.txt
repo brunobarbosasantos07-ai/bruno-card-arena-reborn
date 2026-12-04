@@ -1,0 +1,13 @@
+BRUNO CARD ARENA REBORN — V0.24.00 CONSOLIDADA
+
+147 personagens ativos, 1176 artes de evolução, 2144 recursos offline.
+78 personagens no conjunto comum das seis boxes; 22 de eventos, 26 de campeonatos gerais, 19 da Cup de Yu-Gi-Oh e 2 da Cup de Tokyo Ghoul.
+Brook e Barba Branca integrados; artes de Luffy, Zoro, Shanks, Sanji e Kaido substituídas conforme os lotes aprovados. Novos personagens sem oito artes não foram ativados.
+Seis boxes multiverso com artes próprias, três cartas diferentes por abertura após a etapa inicial, peso por PO, nível aleatório, preço e desbloqueio por classe. Legend usa diamantes. Chaos e Nêmesis apenas por evolução para novas aquisições.
+Loja, recrutamento rotativo, essência universal, cópias, fusão, comércio NPC, perfil, Kame, Duelos e Campanha mantidos e ajustados. Fragmentos de evento universais, compra no NV30, premiação por vitória sem limite mensal/diário. Cups temáticas premiam o próprio universo; Major permite qualquer personagem ativo. Jornada da Primeira Nêmesis removida. Ghoul Cup tem dois personagens próprios no elenco e adversários complementados por outros universos. Diamantes diários: primeira vitória PvP, em vez da missão diária anteriormente proposta. Vales legados de Chaos/Nêmesis convertidos em Legend; cartas já possuídas preservadas. Materiais de Ascensão permanecem separados de fragmentos de evento.
+Combate: efeitos elementais, buffs mecânicos, habilidades de assinatura, sons, críticos, quebra de escudo e finalização. Ranking local Top 5 por PCG; sem compartilhamento entre dispositivos.
+
+VALIDAÇÃO
+node --check app.js; compilação Python do publicador.
+8 verificações de buffs; 4 de áudio; 3 de acabamento; 17 de integração/arte/cache; 1 do service worker: 33 verificações automatizadas. Testes em VM simulam a interface e não equivalem à execução em Safari real. O navegador deste ambiente bloqueou acesso ao servidor local e ao endereço de teste, portanto a validação visual completa e a instalação em iPhone físico permanecem pendentes. Não foram executadas todas as suítes históricas, que contêm regras superadas.
+Não inclui servidor, autenticação remota, ranking global, Trade real ou PvP por convite online. Não foram criados retratos inéditos de todos os NPCs. Não há promessa de compatibilidade perfeita sem teste de backup e execução no aparelho.

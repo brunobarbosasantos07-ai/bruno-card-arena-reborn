@@ -1,0 +1,4 @@
+V0.24.11 — preserve o domínio oficial e o binding BRUNO_DB.
+Backup SQL independente antes de publicar. Não execute cloud-schema.sql sobre o banco atual.
+Publicação por GitHub: build node build-pages.cjs, saída dist, functions na raiz.
+Teste em preview sem dados de produção antes de publicar.

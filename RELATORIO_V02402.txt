@@ -1,0 +1,34 @@
+BRUNO CARD ARENA REBORN — V0.24.02 CHAMPIONSHIP EDITION
+Base: V0.24.01 completa. Atualização visual e troféu; sem alteração do motor de combate, recompensas, personagens ou chaves de save.
+- 18 competições mata-mata (4 circuito, 10 Cups, Guerra e 3 Arenas) usam o painel conectado quando houver inscrição; La-Liga tem percurso de grupos e mata-mata fiel ao save. Desafio de chefes não é chave de guildas.
+- Brasões por guilda IA, brasão da própria guilda, percurso dourado, destaque de vitórias, derrotas em cinza, transição visual e pódio com prêmios de referência. Troféus originais mantidos byte por byte; novo Duel Monsters Cup em assets/trophies/duel.png, inclusive na galeria.
+- Consulta de inscritos estáveis no circuito principal e escalações fixas na La-Liga. Modos com sorteio de equipe ao iniciar não mostram escalação futura inventada: exibem os adversários reais quando carregados, ou explicação. A La-Liga não registra todos os resultados das IAs, portanto não exibe pódio completo fictício. Arenas usam materiais existentes. Placar por sets não é armazenado, portanto exibe vitória/derrota.
+- 149 personagens, 1192 artes, 2161 recursos offline. Cache shell atualizado para 0.24.02; chaves de conta, sessão e progresso mantidas.
+- Testes: regressão V24.01, sete verificações de chaveamento, migração com cinco perfis sintéticos e chaves em andamento, hashes dos recursos, service worker simulado, renderização Chromium do painel real em desktop e 390px com rolagem interna. Capturas com torneio de exemplo; resultados não são reais. Não testado em iPhone físico nem publicado.
+- Antes de publicar: exportar backup de cada conta, manter endereço de produção e não desinstalar/limpar dados do Safari. Saves locais não têm garantia absoluta contra falha do aparelho. Não há nuvem nesta versão.
+PASS 149 personagens, Brook PO 56 e Barba Branca PO 94
+PASS 79 elegíveis, nenhum de evento, competição, Yu-Gi-Oh ou Ghoul
+PASS 20 competições, seis boxes, menus compactos
+PASS seis classes, três IDs únicos, níveis, saldo e moeda
+PASS nível de perfil e saldo bloqueiam compra e não debitam
+PASS duplicata em box mantém cópia independente e essência
+PASS recrutamento rotativo, cinco ofertas, troca e compra única
+PASS essência 15 por 250 e PvP premiado
+PASS fragmentos antigos migram 1:1 uma única vez
+PASS vitórias repetidas geram fragmentos sem teto de mês
+PASS fragmento universal resgata qualquer exclusivo, não comuns
+PASS pódio de todas as dez Cups: classe e universo corretos
+PASS Major todos os personagens, Seletiva só competitivos, classes <= Legend
+PASS vouchers Chaos/Nêmesis antigos migram para Legend sem remover cartas obtidas
+PASS todos os menus renderizam no VM e Kame dá regras atuais
+PASS todos os personagens 8 artes existentes e únicas
+PASS 1192 artes da matriz, caminhos e SHA-256 distintos por personagem
+PASS chave inicial com oito guildas, sete confrontos e bronze pendente
+PASS trajetória de campeão e pódio correto sem mudar a chave
+PASS derrota nas quartas não mostra caminho dourado nem pódio falso
+PASS semifinal perdida e bronze vencido têm colocação correta
+PASS todos os formatos de oito guildas usam identidade e prêmio próprio
+PASS La-Liga mantém três grupos, semi e final, sem inventar chave completa
+PASS nome de guilda escapado; troféu novo e antigos preservados
+PASS migração real do motor V0.24.01: cinco perfis sintéticos, todas as cartas anteriores, saldos, cópias, guildas, imagens e sessão preservados
+PASS 2161 arquivos com hashes válidos; 180424903 bytes; shell e JS versionado offline; cache por hash; falha 503 para recurso ausente; atualização aguardando confirmação; cache alheio preservado.

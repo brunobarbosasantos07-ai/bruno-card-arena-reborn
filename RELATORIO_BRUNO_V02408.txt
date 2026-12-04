@@ -1,0 +1,9 @@
+V0.24.08 — correção de imagens / Cloud piloto
+ZIP base: V0.24.07.
+- 2.161 arquivos de imagem validados por tamanho e SHA-256.
+- Servidor local: 7 requisições HTTP verificadas, incluindo Box, Kame e arte do lobby; MIME explícito.
+- Service Worker: imagem íntegra com MIME genérico aceita; falha de gravação no cache não impede imagem online; conteúdo corrompido rejeitado; modo offline e instalação de atualização testados por simulação.
+- Regressão de menus, boxes, competições, 149 personagens e 1.192 artes: aprovada no VM.
+- Migração de cinco perfis fictícios: aprovada; chave de armazenamento inalterada.
+- API e dois clientes simulados: testes de sincronização e conflito aprovados.
+- Não foi reproduzida a causa exata no notebook do usuário; não testado em Windows/iPhone físicos nem Cloudflare real.

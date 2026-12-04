@@ -1,0 +1,71 @@
+{
+  "status": "artes selecionadas; integração ao elenco e regras finais de drop pendentes",
+  "id_proposto": "op-whitebeard",
+  "nome": "Edward Newgate (Barba Branca)",
+  "universo": "One Piece",
+  "funcao_proposta": "Atacante",
+  "po_proposto": 94,
+  "origem_planejada": "Fragmentos; também Grand Line Cup e Major, conforme regras aprovadas",
+  "artes": [
+    {
+      "classe": "comum",
+      "arquivo": "assets/onepiece/op-whitebeard_comum_v02400.webp",
+      "sha256": "9726728ccf374baf63f6a081f2d1caf75f64a497a4df1d10443e3615fdeebff0",
+      "fonte": "montagem_1",
+      "quadro": 1
+    },
+    {
+      "classe": "elite",
+      "arquivo": "assets/onepiece/op-whitebeard_elite_v02400.webp",
+      "sha256": "7d7b7b35be752d4676ddd2bdf2bdcc3cb4ad509ed4f523da7546c2f3f5017d39",
+      "fonte": "montagem_2",
+      "quadro": 2
+    },
+    {
+      "classe": "master",
+      "arquivo": "assets/onepiece/op-whitebeard_master_v02400.webp",
+      "sha256": "a3d330553a0dbda3b8e165989e8d65b8f9456d8e30357574ef383378c8c230c8",
+      "fonte": "montagem_1",
+      "quadro": 3
+    },
+    {
+      "classe": "paladino",
+      "arquivo": "assets/onepiece/op-whitebeard_paladino_v02400.webp",
+      "sha256": "ee33762831c17edc605eaf4437b0ce2e5d4cd9d6d6301ab93e3bce2aa2aad404",
+      "fonte": "montagem_1",
+      "quadro": 4
+    },
+    {
+      "classe": "adamantite",
+      "arquivo": "assets/onepiece/op-whitebeard_adamantite_v02400.webp",
+      "sha256": "a047ae5c5bf40a4527693965f7796c6cc3d4334685c4e8b0bd720d4bf8505d5c",
+      "fonte": "montagem_2",
+      "quadro": 4
+    },
+    {
+      "classe": "legend",
+      "arquivo": "assets/onepiece/op-whitebeard_legend_v02400.webp",
+      "sha256": "ff9ecb321c7e4537e92c073c984907c6588a3491c58ff7cc7fb6b7ead4d5734a",
+      "fonte": "montagem_1",
+      "quadro": 8
+    },
+    {
+      "classe": "chaos",
+      "arquivo": "assets/onepiece/op-whitebeard_chaos_v02400.webp",
+      "sha256": "6ecfed72fc76dac0c7792ef38b18ccdb1731bfac362a5ce5ec8d75f0e75d6c1c",
+      "fonte": "montagem_2",
+      "quadro": 5
+    },
+    {
+      "classe": "nemesis",
+      "arquivo": "assets/onepiece/op-whitebeard_nemesis_v02400.webp",
+      "sha256": "0b474de239403f408bf53119b24c8b4bda5b760b91c96d34481ac6ef7ac0522b",
+      "fonte": "montagem_1",
+      "quadro": 6
+    }
+  ],
+  "dimensoes": [
+    384,
+    512
+  ]
+}

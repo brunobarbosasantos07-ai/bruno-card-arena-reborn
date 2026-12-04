@@ -1,0 +1,9 @@
+V0.24.09 — troca de vinculação (Cloud piloto)
+Base: ZIP V0.24.08. API, schema, regras do jogo e artes preservados.
+Testes executados:
+- node tests/test_v02409_cloud.mjs: API SQLite local e dois clientes simulados; alteração de vínculo com duas chaves independentes, prévia, cancelamento, chave inválida/inexistente/de outra conta, bloqueio em batalha, falha local, checkpoint, preservação das duas nuvens e sincronização bidirecional após troca. PASS.
+- node tests/test_v02409_worker.js: 2.161 recursos verificados por tamanho e SHA-256; shell offline versionado, cache, atualização. PASS.
+- node tests/test_v02409_regression.js: 149 personagens, 1.192 artes, boxes, torneios, menus e Kame. PASS.
+- BRUNO_OLD_ROOT=<pasta da V0.24.08> node tests/test_v02409_migration.js: cinco perfis sintéticos e bridge com checkpoint, quota, isolamento e recuperação. PASS.
+- node tests/test_v02406_journey.js: 15 verificações Gold/XP e demais modos. PASS.
+Limites: testes de VM/SQLite local, sem execução física no iPhone/Windows e sem publicação real na Cloudflare. O progresso remoto precisa existir antes de alterar o vínculo. A troca só aceita a mesma conta pelo nome normalizado; não há fusão de progressos. Guarde as chaves em segurança e faça backup antes de migrar.

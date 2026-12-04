@@ -1,0 +1,56 @@
+const fs=require('fs'), vm=require('vm'), path=require('path'), assert=require('assert');
+const root=path.resolve(__dirname,'..');
+const cat=JSON.parse(fs.readFileSync(root+'/CATALOGO_V617.json','utf8'));
+const bal=JSON.parse(fs.readFileSync(root+'/BALANCEAMENTO_116_PERSONAGENS.json','utf8'));
+const storage={}, session={};const app={innerHTML:'',addEventListener:()=>{}};
+const ctx={
+ window:{BRUNO_V617_CATALOG:cat,BRUNO_ROSTER_BALANCE:bal,BrunoSafety:{checkpoint:()=>({ok:true}),status:()=>({count:0}),list:()=>[],makeExport:()=>({}),markExport:()=>{}},scrollTo:()=>{},addEventListener:()=>{}},
+ location:{protocol:'http:',hostname:'127.0.0.1'},
+ document:{getElementById:id=>id==='app'?app:null,querySelector:()=>null,querySelectorAll:()=>[]},
+ localStorage:{getItem:k=>storage[k]??null,setItem:(k,v)=>{storage[k]=String(v)},removeItem:k=>delete storage[k]},
+ sessionStorage:{getItem:k=>session[k]??null,setItem:(k,v)=>{session[k]=String(v)},removeItem:k=>delete session[k]},
+ console,setTimeout:()=>1,clearTimeout:()=>{},confirm:()=>true,alert:()=>{},crypto:require('crypto').webcrypto,TextEncoder,TextDecoder
+};
+const old={name:'Veterano',completedIntro:true,playerLevel:42,playerXp:155,
+ gold:575,gems:3,wins:6,losses:2,arenaWins:4,heroes:{},
+ squad:['n-naruto-uzumaki','n-sasuke-uchiha','renji','nami','miroku'],
+ guild:{name:'Fênix',founded:true,level:5,xp:189,wins:20,dailyDate:'',dailyWins:0,roster:['n-naruto-uzumaki','n-sasuke-uchiha','renji','nami','miroku','sanji','sango','kagome','asta','noelle']},
+ essence:{'n-naruto-uzumaki':22,renji:8},journeyBoxes:0,journeyHistory:[],missions:[],battleLog:[],recruits:{},items:{lenda:0,caos:0,nemesis:0},arenaBonusDay:'',arenaBonusWins:0,starterBox:null,liga:{paid:[],run:{results:[{won:true,at:'2026-11-28'}],status:'active'}}};
+for(const [id,stage,lv] of [['n-naruto-uzumaki',5,140],['n-sasuke-uchiha',7,200],['renji',7,200],['nami',3,75],['miroku',7,200],['sanji',0,5],['sango',0,5],['kagome',0,5],['asta',0,5],['noelle',0,5]])old.heroes[id]={stage,level:lv,xp:0,owned:true};
+storage['bruno_reborn_v0161_evolucoes_guilda_save']=JSON.stringify({version:'0.16.1',profiles:{veterano:old}});
+vm.createContext(ctx);
+vm.runInContext(fs.readFileSync(root+'/box-matrix.js','utf8'),ctx,{timeout:10000});
+vm.runInContext(fs.readFileSync(root+'/app.js','utf8'),ctx,{timeout:10000});
+const run=s=>vm.runInContext(s,ctx,{timeout:10000});
+const sum=run('({v:VERSION,hero:HEROES.length,active:ACTIVE_HEROES.length,boss:BOSS_NPCS.length,full:COMPLETE_ARCHIVE_IDS.size,paused:PAUSED_ARCHIVE_IDS.size,mat:BOX_MATRIX.characters.length,arts:ACTIVE_ARCHIVE_ARTS.size,starter:STARTERS.length})');
+assert.strictEqual(sum.v,'0.20.0');assert.strictEqual(sum.hero,76);assert.strictEqual(sum.active,76);assert.strictEqual(sum.boss,16);assert.strictEqual(sum.full,92);assert.strictEqual(sum.paused,24);assert.strictEqual(sum.mat,92);assert.strictEqual(sum.starter,10);assert.strictEqual(sum.arts,736);
+assert(run('HEROES.every(h=>COMPLETE_ARCHIVE_IDS.has(h.archiveId))'));
+assert(run('BOX_MATRIX.characters.every(c=>c.formas.length===8&&c.formas.every(f=>f.status==="exclusiva"&&f.arte))'));
+assert(!run('HERO_BY_ID["n-naruto-uzumaki"]'));assert(!run('BOSS_BY_ID["n-kaguya"]'));
+assert(!run('archiveCatalogView().includes("data-id=\\"n-naruto-uzumaki\\"")'));
+assert(!run('matrixBoxesView().includes("n-naruto-uzumaki")'));
+assert(run('archiveCatalogView().includes("92 personagens")'));
+assert(run('matrixBoxesView().includes("736")'));
+run('logged="veterano"');
+const migrated=run('(()=>{const pr=p();return {level:pr.playerLevel,gold:pr.gold,guildLevel:pr.guild.level,guildXP:pr.guild.xp,oldNaruto:pr.heroes["n-naruto-uzumaki"],oldSasuke:pr.heroes["n-sasuke-uchiha"],essence:pr.essence["n-naruto-uzumaki"],squad:pr.squad,guildRoster:pr.guild.roster,parkedSquad:pr.pausedSquadV0162,parkedGuild:pr.pausedGuildRosterV0162,intro:pr.completedIntro,liga:pr.liga.run.results.length,show:myHeroesOverview().includes("miroku_nemesis.webp"),squadNo:!squadView().includes("data-id=\\"n-naruto-uzumaki\\"")};})()');
+assert.strictEqual(migrated.level,42);assert.strictEqual(migrated.gold,575);assert.strictEqual(migrated.guildLevel,5);assert.strictEqual(migrated.guildXP,189);
+assert.strictEqual(migrated.oldNaruto.level,140);assert.strictEqual(migrated.oldNaruto.stage,5);assert.strictEqual(migrated.oldSasuke.stage,7);assert.strictEqual(migrated.essence,22);
+assert(!migrated.squad.includes('n-naruto-uzumaki'));assert(!migrated.squad.includes('n-sasuke-uchiha'));
+assert(!migrated.guildRoster.includes('n-sasuke-uchiha'));assert(migrated.parkedSquad.includes('n-naruto-uzumaki'));assert(migrated.parkedGuild.includes('n-sasuke-uchiha'));
+assert(migrated.intro===true);assert(migrated.liga===1);assert(migrated.show&&migrated.squadNo);
+assert(!storage['bruno_reborn_v0200_competitivo_save']);
+assert(storage['bruno_reborn_v0161_evolucoes_guilda_save']);
+// Persist only into new key, without overwriting old version.
+assert(run('save()'));
+assert(storage['bruno_reborn_v0200_competitivo_save']);
+const saveNew=JSON.parse(storage['bruno_reborn_v0200_competitivo_save']).profiles.veterano;
+assert.strictEqual(saveNew.heroes['n-naruto-uzumaki'].stage,5);
+assert.strictEqual(JSON.parse(storage['bruno_reborn_v0161_evolucoes_guilda_save']).profiles.veterano.squad[0],'n-naruto-uzumaki');
+console.log('PASS V0.20.0',sum,'migração preservada, sem reset de introdução ou recompensas');
+assert(run(`(()=>{const q=makeProfile('Season test');const a=compState20(q,new Date('2026-11-01T00:00:00Z'));a.points=250;a.wins=10;a.titles.blast=1;a.runs.blast={status:'champion',results:[{won:true},{won:true},{won:true}]};a.claimed['season:100']=true;const b=compState20(q,new Date('2026-12-01T00:00:00Z'));return b.points===0&&b.wins===0&&b.titles.blast===1&&!b.claimed['season:100']&&b.archive[0].points===250&&b.archive[0].champions.includes('blast')})()`));
+assert(run(`synergy20(['asta','noelle']).bonus===.03 && counter20({h:{role:'Tanque'}},{h:{role:'Assassino'}})===1.08`));
+assert(run(`HEROES.every(h=>STAGES.every((_,i)=>!!art(h.id,i))) && BOSS_NPCS.length===16`));
+console.log('PASS: troca mensal preserva títulos, histórico e inventário; sinergia e contrajogo.');
+// Lutas espelhadas com dois elencos diferentes de mesma distribuição de funções.
+const sim=run(`(()=>{const roles=['atacante','assassino','arqueiro','healer','tanque'],teams=[[],[]];for(const role of roles){const pool=HEROES.filter(h=>ROLE_ID(h.role)===role);teams[0].push(pool[0]);teams[1].push(pool[1]);}let wins=0,rounds=0;compState20(p());const saved=JSON.stringify(p());for(let i=0;i<60;i++){const a=teams[i%2].map(h=>makeUnit(h,2,55,'ally')),b=teams[1-i%2].map(h=>makeUnit(h,2,55,'foe'));startCompetitiveFight20('training','adaptativa',a,b);for(let j=0;j<200&&ui.fight.status==='running';j++)fightStep();if(ui.fight.status!=='finished')throw Error('combate travado');wins+=ui.fight.won?1:0;rounds+=ui.fight.round;}return {games:60,wins,meanRounds:rounds/60,unchanged:saved===JSON.stringify(p())};})()`);
+assert(sim.unchanged);console.log('Simulação exploratória de combate:',sim);

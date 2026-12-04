@@ -1,0 +1,38 @@
+/* Indicador real de instalação e atualização. Nenhum acesso aos dados de conta. */
+(()=>{
+ 'use strict';
+ const VERSION='0.24.11', ASSET_CACHE='bruno-reborn-mobile-assets-v1';
+ const rows=window.BRUNO_OFFLINE_ASSETS, root=new URL('./',location.href);
+ const panel=document.getElementById('bruno-offline');
+ const status=panel.querySelector('[data-status]'), detail=panel.querySelector('[data-detail]'), progress=panel.querySelector('progress'), download=panel.querySelector('[data-download]'), update=panel.querySelector('[data-update]'), check=panel.querySelector('[data-check]');
+ const bytes=rows.reduce((sum,a)=>sum+a[2],0), mb=n=>(n/1e6).toFixed(1).replace('.',',')+' MB';
+ const key=a=>new URL(a[0],root).href+'?bruno_sha256='+a[1];
+ let reg=null,busy=false,applying=false,refreshing=false,lastFailed=0;
+ function set(t,d){status.textContent=t;detail.textContent=d;}
+ async function workerVersion(){const worker=navigator.serviceWorker.controller;if(!worker)return null;return new Promise(resolve=>{const ch=new MessageChannel();const timer=setTimeout(()=>{ch.port1.close();resolve(null)},1800);ch.port1.onmessage=e=>{clearTimeout(timer);ch.port1.close();resolve(e.data?.version)};worker.postMessage({type:'BRUNO_VERSION'},[ch.port2]);});}
+ async function inspect(){const c=await caches.open(ASSET_CACHE),keys=new Set((await c.keys()).map(r=>r.url));let count=0,size=0;const missing=[];for(const a of rows){if(keys.has(key(a))){count++;size+=a[2]}else missing.push(a);}progress.max=bytes;progress.value=size;return {count,size,missing};}
+ async function shellReady(){const c=await caches.open('bruno-reborn-mobile-shell-'+VERSION);const paths=['./','manifest.webmanifest',...['style.css','v617-catalog.js','roster-balance.js','box-matrix.js','security.js','app.js','cloud.js','offline-assets.js','offline.js','offline.css'].map(p=>p+'?v='+VERSION)];return (await Promise.all(paths.map(p=>c.match(new URL(p,root).href)))).every(Boolean);}
+ async function refresh(){if(busy||refreshing||applying)return;refreshing=true;try{
+  if(reg?.waiting){set('Atualização disponível','Salve o progresso antes de aplicar. Depois complete o download offline se houver recursos novos.');update.hidden=false;download.hidden=true;return;}
+  update.hidden=true;
+  if(await workerVersion()!==VERSION){set('Preparando o aplicativo','Se estiver online, aguarde a ativação ou toque em verificar.');download.hidden=true;return;}
+  const i=await inspect(),shell=await shellReady();
+  if(i.count===rows.length&&shell){set('Pronto para jogar offline','Todos os '+rows.length.toLocaleString('pt-BR')+' recursos e o jogo estão salvos neste aparelho. Faça backups do progresso.');download.hidden=true;}
+  else {set('Offline incompleto',`${i.count.toLocaleString('pt-BR')}/${rows.length.toLocaleString('pt-BR')} recursos · ${mb(i.size)} de ${mb(bytes)}.${lastFailed?` ${lastFailed} falha(s) na última tentativa. Verifique espaço e conexão.`:''} Mantenha o app aberto para concluir.`);download.hidden=false;download.disabled=!navigator.onLine;download.textContent=i.count?'Completar download offline':'Baixar jogo para offline';}
+ }catch(e){set('Não foi possível verificar','Confira o espaço disponível e tente novamente com internet.');download.hidden=false;download.disabled=!navigator.onLine;}finally{refreshing=false;}}
+ async function start(){if(busy||applying||await workerVersion()!==VERSION)return;busy=true;download.disabled=true;check.disabled=true;
+ try{try{await navigator.storage?.persist?.()}catch{} const before=await inspect();let done=before.count,size=before.size,failed=0,next=0;const missing=before.missing;
+  const show=()=>{progress.value=size;set('Baixando para jogar offline',`${done.toLocaleString('pt-BR')}/${rows.length.toLocaleString('pt-BR')} · ${mb(size)} de ${mb(bytes)}${failed?' · '+failed+' falhas':''}. Não feche o aplicativo.`);};show();
+  const cache=await caches.open(ASSET_CACHE);
+  await Promise.all(Array.from({length:4},async()=>{while(next<missing.length&&navigator.onLine){const a=missing[next++];try{const r=await fetch(new URL(a[0],root),{cache:'no-store'});if(!r.ok||!(await cache.match(key(a))))throw Error('Falha de cache');done++;size+=a[2];}catch(e){failed++;}show();}}));lastFailed=failed;
+ }catch(e){set('Download interrompido','Libere espaço e tente novamente. O que já foi baixado será reaproveitado.');}
+ finally{busy=false;check.disabled=false;download.disabled=false;await refresh();}}
+ download.addEventListener('click',start);
+ update.addEventListener('click',()=>{if(!reg?.waiting||busy||applying)return;if(!confirm('Aplicar atualização agora? Faça isso fora de uma batalha, após salvar ou exportar seu progresso.'))return;applying=true;update.disabled=true;reg.waiting.postMessage({type:'BRUNO_ACTIVATE'});set('Aplicando atualização','O jogo será reaberto no mesmo endereço.');});
+ check.addEventListener('click',async()=>{if(busy||applying)return;try{if(navigator.onLine)await reg?.update();}catch{}await refresh();});
+ if(!('serviceWorker'in navigator)||!window.isSecureContext||!('caches'in window)){set('Offline precisa de HTTPS','A versão por IP do computador continua disponível, mas a instalação offline exige o endereço HTTPS (ou localhost no PC).');download.hidden=true;check.hidden=true;return;}
+ navigator.serviceWorker.addEventListener('controllerchange',()=>{if(applying){location.reload();return;}refresh();});
+ (async()=>{const current=await navigator.serviceWorker.getRegistration(root.href);if(current&&current.active?.scriptURL===new URL('service-worker.js',root).href)return current;if(current&&!navigator.onLine)return current;return navigator.serviceWorker.register('./service-worker.js',{updateViaCache:'none'});})().then(r=>{reg=r;const watch=w=>w?.addEventListener('statechange',()=>{if(['installed','activated','redundant'].includes(w.state))refresh();});r.addEventListener('updatefound',()=>watch(r.installing));watch(r.installing);refresh();if(navigator.onLine)r.update().catch(()=>{});}).catch(()=>{set('Falha na instalação','Confira a conexão, o espaço livre e se o endereço usa HTTPS. Reabra para tentar de novo.');});
+ window.addEventListener('online',refresh);window.addEventListener('offline',refresh);document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!busy){if(navigator.onLine)reg?.update().catch(()=>{});refresh();}});
+ panel.addEventListener('toggle',()=>{if(panel.open)refresh();});
+})();

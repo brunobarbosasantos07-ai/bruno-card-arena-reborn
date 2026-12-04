@@ -1,0 +1,11 @@
+BRUNO CARD ARENA REBORN V0.24.05 — Conversão de cartas
+Base: ZIP completo V0.24.04.
+
+Conversão: Inventário > Minhas cartas, Cartas repetidas, ou Heróis > carta possuída. Modal apresenta nome, classe, nível, PO, quantidade e saldo final. Cancelar não altera nada; confirmação definitiva cria ponto de restauração local obrigatório. Protege titulares, guilda, inscrições ativas e anúncios; mínimo de cinco personagens distintos. Se consumir a principal com cópia livre, a melhor cópia livre assume a função principal; anúncio continua intacto. Saldo máximo bloqueia conversão sem consumir.
+
+Retorno por classe (Comum a Nêmesis): 3–5 / 6–10 / 13–22 / 24–40 / 37–62 / 60–100 / 93–156 / 135–225. Fórmula: piso(base × (0,75 + PO/200)); base 4,8,18,32,50,80,125,180.
+Custo de evolução por classe de origem: 30–45 / 60–85 / 90–130 / 150–210 / 240–340 / 360–505 / 500–700. Multiplicadores de PO: <40=1; 40–59=1,1; 60–74=1,2; 75–89=1,3; 90–100=1,4; arredondar para cima ao múltiplo de 5. Nível e materiais continuam obrigatórios. Nenhum desconto sobre saldo já adquirido, nenhuma conversão automática. Bônus de duplicatas e preços anteriores mantidos; Nox e Loja vendem 15 essências por 250 Gold. Essências vinculadas continuam resgatando carta elegível por 30; fragmentos de eventos separados.
+
+Testes aprovados: 12 conversão/evolução e ações simuladas, 17 regressão (incluindo 1.192 artes), 7 resgate de essências vinculadas, 12 grupos e Major MD3, 1 migração de cinco perfis sintéticos V0.24.04, 1 cache e 2.161 hashes de recursos offline. Total 50 verificações. Teste visual real em Chromium bloqueado por ERR_BLOCKED_BY_ADMINISTRATOR; não validado em iPhone físico. Não publicado. Balanceamento inicial precisa de observação em partidas reais.
+
+Saves: mesmos IDs e chaves de armazenamento, sem migração destrutiva. Backups reais antes de publicar são essenciais.

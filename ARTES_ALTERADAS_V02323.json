@@ -1,0 +1,674 @@
+[
+  {
+    "personagem": "Naruto Uzumaki",
+    "id": "n-naruto-uzumaki",
+    "classe": "comum",
+    "arquivo": "assets/naruto/n-naruto-uzumaki_comum_v02323.webp",
+    "anterior": "assets/naruto/n-naruto-uzumaki_comum.webp",
+    "dimensoes": [
+      388,
+      504
+    ],
+    "sha256": "43461ec2b38c4a2c1763366f3911e93ab4f5aed58834e718bf8aa4858fa95b76"
+  },
+  {
+    "personagem": "Naruto Uzumaki",
+    "id": "n-naruto-uzumaki",
+    "classe": "elite",
+    "arquivo": "assets/naruto/n-naruto-uzumaki_elite_v02323.webp",
+    "anterior": "assets/naruto/n-naruto-uzumaki_elite_v02317.webp",
+    "dimensoes": [
+      387,
+      504
+    ],
+    "sha256": "01d83677a6f271bb373baa969469aba79983715e1275defdb9b13a8773d1814c"
+  },
+  {
+    "personagem": "Naruto Uzumaki",
+    "id": "n-naruto-uzumaki",
+    "classe": "master",
+    "arquivo": "assets/naruto/n-naruto-uzumaki_master_v02323.webp",
+    "anterior": "assets/naruto/n-naruto-uzumaki_master.webp",
+    "dimensoes": [
+      387,
+      504
+    ],
+    "sha256": "fd2731cdb5ed5806dd75aec3b866785a372a6c6ef18e3049925fbf3d05714b15"
+  },
+  {
+    "personagem": "Naruto Uzumaki",
+    "id": "n-naruto-uzumaki",
+    "classe": "paladino",
+    "arquivo": "assets/naruto/n-naruto-uzumaki_paladino_v02323.webp",
+    "anterior": "assets/naruto/n-naruto-uzumaki_paladino.webp",
+    "dimensoes": [
+      388,
+      504
+    ],
+    "sha256": "7e7a676ef3441ef3ddffb50c42a21b363b32e77828dbfc870a1073b5cc314b83"
+  },
+  {
+    "personagem": "Naruto Uzumaki",
+    "id": "n-naruto-uzumaki",
+    "classe": "adamantite",
+    "arquivo": "assets/naruto/n-naruto-uzumaki_adamantite_v02323.webp",
+    "anterior": "assets/naruto/n-naruto-uzumaki_adamantite.webp",
+    "dimensoes": [
+      388,
+      505
+    ],
+    "sha256": "7e25d4ba67dc3b1e6791a02b9d340573f598d3bd4aecee25d5c2a23e32fe2cec"
+  },
+  {
+    "personagem": "Naruto Uzumaki",
+    "id": "n-naruto-uzumaki",
+    "classe": "legend",
+    "arquivo": "assets/naruto/n-naruto-uzumaki_legend_v02323.webp",
+    "anterior": "assets/naruto/n-naruto-uzumaki_legend.webp",
+    "dimensoes": [
+      387,
+      505
+    ],
+    "sha256": "41c5c09f8622eef9eb188f5b6321c1f191fa2c0ed8376b3b4e5e57decd7ffd8e"
+  },
+  {
+    "personagem": "Naruto Uzumaki",
+    "id": "n-naruto-uzumaki",
+    "classe": "chaos",
+    "arquivo": "assets/naruto/n-naruto-uzumaki_chaos_v02323.webp",
+    "anterior": "assets/naruto/n-naruto-uzumaki_chaos.webp",
+    "dimensoes": [
+      387,
+      505
+    ],
+    "sha256": "d8a178564a6a4aa77bc6499797e15fefbb629c8104f7284efe11ec682ff4c081"
+  },
+  {
+    "personagem": "Naruto Uzumaki",
+    "id": "n-naruto-uzumaki",
+    "classe": "nemesis",
+    "arquivo": "assets/naruto/n-naruto-uzumaki_nemesis_v02323.webp",
+    "anterior": "assets/naruto/n-naruto-uzumaki_nemesis.webp",
+    "dimensoes": [
+      388,
+      505
+    ],
+    "sha256": "5437ac7a80272f7caa4548aa22722e52353fe50b0c1ad5d837ce5dea395b40f8"
+  },
+  {
+    "personagem": "Sasuke Uchiha",
+    "id": "n-sasuke-uchiha",
+    "classe": "comum",
+    "arquivo": "assets/naruto/n-sasuke-uchiha_comum_v02323.webp",
+    "anterior": "assets/naruto/n-sasuke-uchiha_comum.webp",
+    "dimensoes": [
+      361,
+      541
+    ],
+    "sha256": "b61a95910764eff502fa8941e5477c56821aac07655ebfba9a0750fb4962a078"
+  },
+  {
+    "personagem": "Sasuke Uchiha",
+    "id": "n-sasuke-uchiha",
+    "classe": "elite",
+    "arquivo": "assets/naruto/n-sasuke-uchiha_elite_v02323.webp",
+    "anterior": "assets/naruto/n-sasuke-uchiha_elite_v02317.webp",
+    "dimensoes": [
+      360,
+      541
+    ],
+    "sha256": "65452eb982e968ce5f73af27be7042f25c6875882090ece7b766739739caccb1"
+  },
+  {
+    "personagem": "Sasuke Uchiha",
+    "id": "n-sasuke-uchiha",
+    "classe": "master",
+    "arquivo": "assets/naruto/n-sasuke-uchiha_master_v02323.webp",
+    "anterior": "assets/naruto/n-sasuke-uchiha_master.webp",
+    "dimensoes": [
+      360,
+      541
+    ],
+    "sha256": "03c4ba6395c033f16c91a667085c797bdc0fd97ecb719abdbd8de5f77e238752"
+  },
+  {
+    "personagem": "Sasuke Uchiha",
+    "id": "n-sasuke-uchiha",
+    "classe": "paladino",
+    "arquivo": "assets/naruto/n-sasuke-uchiha_paladino_v02323.webp",
+    "anterior": "assets/naruto/n-sasuke-uchiha_paladino.webp",
+    "dimensoes": [
+      361,
+      541
+    ],
+    "sha256": "fcd5290f7fac8739c1aeb2d44f348044873db2498ce0144e2b190b3f574f1b55"
+  },
+  {
+    "personagem": "Sasuke Uchiha",
+    "id": "n-sasuke-uchiha",
+    "classe": "adamantite",
+    "arquivo": "assets/naruto/n-sasuke-uchiha_adamantite_v02323.webp",
+    "anterior": "assets/naruto/n-sasuke-uchiha_adamantite.webp",
+    "dimensoes": [
+      361,
+      543
+    ],
+    "sha256": "fe1cda9cfa6d7f6c64f704b61417be14513a6e9bfa113bf36be5a3647267357e"
+  },
+  {
+    "personagem": "Sasuke Uchiha",
+    "id": "n-sasuke-uchiha",
+    "classe": "legend",
+    "arquivo": "assets/naruto/n-sasuke-uchiha_legend_v02323.webp",
+    "anterior": "assets/naruto/n-sasuke-uchiha_legend.webp",
+    "dimensoes": [
+      360,
+      543
+    ],
+    "sha256": "afc1534790c170abc7108f30f63e39049e3c23ccf429a41ba883c05ed1167125"
+  },
+  {
+    "personagem": "Sasuke Uchiha",
+    "id": "n-sasuke-uchiha",
+    "classe": "chaos",
+    "arquivo": "assets/naruto/n-sasuke-uchiha_chaos_v02323.webp",
+    "anterior": "assets/naruto/n-sasuke-uchiha_chaos.webp",
+    "dimensoes": [
+      360,
+      543
+    ],
+    "sha256": "3337e89c374ca8eb7dbcdab32ce40e47339f8669aaf4c4094174b740712e4f54"
+  },
+  {
+    "personagem": "Sasuke Uchiha",
+    "id": "n-sasuke-uchiha",
+    "classe": "nemesis",
+    "arquivo": "assets/naruto/n-sasuke-uchiha_nemesis_v02323.webp",
+    "anterior": "assets/naruto/n-sasuke-uchiha_nemesis.webp",
+    "dimensoes": [
+      361,
+      543
+    ],
+    "sha256": "812435ac571271b639696d46b52b921ba8eb3ee45c1bb968bc2dde656ace6190"
+  },
+  {
+    "personagem": "Orochimaru",
+    "id": "n-orochimaru",
+    "classe": "comum",
+    "arquivo": "assets/naruto/n-orochimaru_comum_v02323.webp",
+    "anterior": "assets/naruto/n-orochimaru_comum.webp",
+    "dimensoes": [
+      388,
+      505
+    ],
+    "sha256": "a64d4b303d776465f72fd65dd5f3a2450b65f64a0640c850b2ee51ab9c760da5"
+  },
+  {
+    "personagem": "Orochimaru",
+    "id": "n-orochimaru",
+    "classe": "elite",
+    "arquivo": "assets/naruto/n-orochimaru_elite_v02323.webp",
+    "anterior": "assets/naruto/n-orochimaru_elite.webp",
+    "dimensoes": [
+      387,
+      505
+    ],
+    "sha256": "6268ad18b3ac36b10b92d49d718a8c342b19c410d27d3c3c0a248c35061ae995"
+  },
+  {
+    "personagem": "Orochimaru",
+    "id": "n-orochimaru",
+    "classe": "master",
+    "arquivo": "assets/naruto/n-orochimaru_master_v02323.webp",
+    "anterior": "assets/naruto/n-orochimaru_master.webp",
+    "dimensoes": [
+      387,
+      505
+    ],
+    "sha256": "f4bdc03188b0213460d6df14ee4f63517185ecdb5ce800af8e93bdcd208245bc"
+  },
+  {
+    "personagem": "Orochimaru",
+    "id": "n-orochimaru",
+    "classe": "paladino",
+    "arquivo": "assets/naruto/n-orochimaru_paladino_v02323.webp",
+    "anterior": "assets/naruto/n-orochimaru_paladino.webp",
+    "dimensoes": [
+      387,
+      505
+    ],
+    "sha256": "7407087512ae26e4af126cf27c18a0aac4a20849f49bacd0b1f648105556ecea"
+  },
+  {
+    "personagem": "Orochimaru",
+    "id": "n-orochimaru",
+    "classe": "adamantite",
+    "arquivo": "assets/naruto/n-orochimaru_adamantite_v02323.webp",
+    "anterior": "assets/naruto/n-orochimaru_adamantite.webp",
+    "dimensoes": [
+      388,
+      504
+    ],
+    "sha256": "5e9ae1fbc686e14dfed633742afa072dd482d49b2e361a84f30671dd08eb7f56"
+  },
+  {
+    "personagem": "Orochimaru",
+    "id": "n-orochimaru",
+    "classe": "legend",
+    "arquivo": "assets/naruto/n-orochimaru_legend_v02323.webp",
+    "anterior": "assets/naruto/n-orochimaru_legend.webp",
+    "dimensoes": [
+      387,
+      504
+    ],
+    "sha256": "1bc050e9d15b1b63da1c1a52c1e3ad38073590f7af5875b77d05e3de346fee05"
+  },
+  {
+    "personagem": "Orochimaru",
+    "id": "n-orochimaru",
+    "classe": "chaos",
+    "arquivo": "assets/naruto/n-orochimaru_chaos_v02323.webp",
+    "anterior": "assets/naruto/n-orochimaru_chaos.webp",
+    "dimensoes": [
+      387,
+      504
+    ],
+    "sha256": "bfb6aaba54b0def261f1d6d3db573895485fd9cdf52d0dc6081d102563ae130e"
+  },
+  {
+    "personagem": "Orochimaru",
+    "id": "n-orochimaru",
+    "classe": "nemesis",
+    "arquivo": "assets/naruto/n-orochimaru_nemesis_v02323.webp",
+    "anterior": "assets/naruto/n-orochimaru_nemesis.webp",
+    "dimensoes": [
+      387,
+      504
+    ],
+    "sha256": "f88db5f661fd295f7de92f161af6f1f60a37728671fe777bddc98317062c4542"
+  },
+  {
+    "personagem": "Tsunade",
+    "id": "n-tsunade",
+    "classe": "comum",
+    "arquivo": "assets/naruto/n-tsunade_comum_v02323.webp",
+    "anterior": "assets/naruto/n-tsunade_comum.webp",
+    "dimensoes": [
+      361,
+      542
+    ],
+    "sha256": "4a70d8d93eebbdb4791a6c5791daf12e725392a535a898386e63b390eeb054c4"
+  },
+  {
+    "personagem": "Tsunade",
+    "id": "n-tsunade",
+    "classe": "elite",
+    "arquivo": "assets/naruto/n-tsunade_elite_v02323.webp",
+    "anterior": "assets/naruto/n-tsunade_elite.webp",
+    "dimensoes": [
+      360,
+      542
+    ],
+    "sha256": "2379cc49c9643bc00eb69b0e0b9713ed442e58a575ec4c695c1c43d6a7a569cf"
+  },
+  {
+    "personagem": "Tsunade",
+    "id": "n-tsunade",
+    "classe": "master",
+    "arquivo": "assets/naruto/n-tsunade_master_v02323.webp",
+    "anterior": "assets/naruto/n-tsunade_master.webp",
+    "dimensoes": [
+      360,
+      542
+    ],
+    "sha256": "d6eac3947ea73cf9939903f42e7bfb208d9f44ea07fbf2de89dd27a3f9a77dc2"
+  },
+  {
+    "personagem": "Tsunade",
+    "id": "n-tsunade",
+    "classe": "paladino",
+    "arquivo": "assets/naruto/n-tsunade_paladino_v02323.webp",
+    "anterior": "assets/naruto/n-tsunade_paladino.webp",
+    "dimensoes": [
+      361,
+      542
+    ],
+    "sha256": "41b6cf894d973508915debb5e123240a921e74766ef90e9bab169531b57a8a40"
+  },
+  {
+    "personagem": "Tsunade",
+    "id": "n-tsunade",
+    "classe": "adamantite",
+    "arquivo": "assets/naruto/n-tsunade_adamantite_v02323.webp",
+    "anterior": "assets/naruto/n-tsunade_adamantite.webp",
+    "dimensoes": [
+      361,
+      542
+    ],
+    "sha256": "0c615ede624658542d76d29d9034a897e27a9c790bde58a5287b1e562de12e0f"
+  },
+  {
+    "personagem": "Tsunade",
+    "id": "n-tsunade",
+    "classe": "legend",
+    "arquivo": "assets/naruto/n-tsunade_legend_v02323.webp",
+    "anterior": "assets/naruto/n-tsunade_legend.webp",
+    "dimensoes": [
+      360,
+      542
+    ],
+    "sha256": "ebab342ef76eb9efff26d0105499105a31dc6c5aaa75958f125720c2ce47ef5b"
+  },
+  {
+    "personagem": "Tsunade",
+    "id": "n-tsunade",
+    "classe": "chaos",
+    "arquivo": "assets/naruto/n-tsunade_chaos_v02323.webp",
+    "anterior": "assets/naruto/n-tsunade_chaos.webp",
+    "dimensoes": [
+      360,
+      542
+    ],
+    "sha256": "0f6ccc9b623c6452cf1093fb71a0006f1a0348891e023f6e23a558edf4e276e1"
+  },
+  {
+    "personagem": "Tsunade",
+    "id": "n-tsunade",
+    "classe": "nemesis",
+    "arquivo": "assets/naruto/n-tsunade_nemesis_v02323.webp",
+    "anterior": "assets/naruto/n-tsunade_nemesis.webp",
+    "dimensoes": [
+      361,
+      542
+    ],
+    "sha256": "1db0be55865e23bf2f8590ed5defb791c567d1fcc3de7ac0aa90950598905e97"
+  },
+  {
+    "personagem": "Minato",
+    "id": "n-minato",
+    "classe": "comum",
+    "arquivo": "assets/naruto/n-minato_comum_v02323.webp",
+    "anterior": "assets/v617/lote02_minato_comum.webp",
+    "dimensoes": [
+      361,
+      542
+    ],
+    "sha256": "c4382c2f92c8d4e959fdaad02e7041994242f347230775e135a32737d9fd89f6"
+  },
+  {
+    "personagem": "Minato",
+    "id": "n-minato",
+    "classe": "elite",
+    "arquivo": "assets/naruto/n-minato_elite_v02323.webp",
+    "anterior": "assets/v617/lote02_minato_rara.webp",
+    "dimensoes": [
+      360,
+      542
+    ],
+    "sha256": "03e841ea5dcb2cdb18e3bbfa16086af5a17aed1def1c61a9c9dd7783bbc6a043"
+  },
+  {
+    "personagem": "Minato",
+    "id": "n-minato",
+    "classe": "master",
+    "arquivo": "assets/naruto/n-minato_master_v02323.webp",
+    "anterior": "assets/v617/lote02_minato_epica.webp",
+    "dimensoes": [
+      360,
+      542
+    ],
+    "sha256": "c50dfeb9e8fb3aabefac5b6c6eb9cb4bba99eb07ae7bc5656c9f3648ee3ffed6"
+  },
+  {
+    "personagem": "Minato",
+    "id": "n-minato",
+    "classe": "paladino",
+    "arquivo": "assets/naruto/n-minato_paladino_v02323.webp",
+    "anterior": "assets/v617/lote02_minato_gold.webp",
+    "dimensoes": [
+      361,
+      542
+    ],
+    "sha256": "946334fcd0f52a55f139b0df9dda11d3063415371308a5db99aaa082730b79bb"
+  },
+  {
+    "personagem": "Minato",
+    "id": "n-minato",
+    "classe": "adamantite",
+    "arquivo": "assets/naruto/n-minato_adamantite_v02323.webp",
+    "anterior": "assets/v617/lote02_minato_master.webp",
+    "dimensoes": [
+      361,
+      542
+    ],
+    "sha256": "eef101edca70f06d2e57a1ad5015faaf2656b616e028f9023fd7a52218b21af0"
+  },
+  {
+    "personagem": "Minato",
+    "id": "n-minato",
+    "classe": "legend",
+    "arquivo": "assets/naruto/n-minato_legend_v02323.webp",
+    "anterior": "assets/v617/lote02_minato_legend.webp",
+    "dimensoes": [
+      360,
+      542
+    ],
+    "sha256": "35858141f6ee3444cf0d133f3b251c084550c75feadfe654b1d956d34ba28a93"
+  },
+  {
+    "personagem": "Minato",
+    "id": "n-minato",
+    "classe": "chaos",
+    "arquivo": "assets/naruto/n-minato_chaos_v02323.webp",
+    "anterior": "assets/v617/lote02_minato_chaos.webp",
+    "dimensoes": [
+      360,
+      542
+    ],
+    "sha256": "d27ba7bc8d2a7ded5a9181d821e919ffda34a3b5ef6d5e81fef6629d74d609cd"
+  },
+  {
+    "personagem": "Minato",
+    "id": "n-minato",
+    "classe": "nemesis",
+    "arquivo": "assets/naruto/n-minato_nemesis_v02323.webp",
+    "anterior": "assets/v617/lote02_minato_nemesis.webp",
+    "dimensoes": [
+      361,
+      542
+    ],
+    "sha256": "8d4f11ea426fa7c91fd58dc26923b1180f7ca4e603cb9ed7a2df01cf4c8c1829"
+  },
+  {
+    "personagem": "Madara",
+    "id": "n-madara",
+    "classe": "comum",
+    "arquivo": "assets/naruto/n-madara_comum_v02323.webp",
+    "anterior": "assets/v617/v411_madara_comum.webp",
+    "dimensoes": [
+      370,
+      529
+    ],
+    "sha256": "f897de26b2fa052ed6a3d2d969084e2f4ef9d95dcb9be6fcc627eeee814ae7c4"
+  },
+  {
+    "personagem": "Madara",
+    "id": "n-madara",
+    "classe": "elite",
+    "arquivo": "assets/naruto/n-madara_elite_v02323.webp",
+    "anterior": "assets/v617/v411_madara_rara.webp",
+    "dimensoes": [
+      369,
+      529
+    ],
+    "sha256": "055118b3cd22c834f2adfe9b89371e5f8842f755f515b485bb1d35a9a71596a1"
+  },
+  {
+    "personagem": "Madara",
+    "id": "n-madara",
+    "classe": "master",
+    "arquivo": "assets/naruto/n-madara_master_v02323.webp",
+    "anterior": "assets/v617/v411_madara_epica.webp",
+    "dimensoes": [
+      369,
+      529
+    ],
+    "sha256": "31a6a3981d2fc22c2b48e8a11a15e14bf3001cee60fd760a05e7fef1f89a7578"
+  },
+  {
+    "personagem": "Madara",
+    "id": "n-madara",
+    "classe": "paladino",
+    "arquivo": "assets/naruto/n-madara_paladino_v02323.webp",
+    "anterior": "assets/v617/v411_madara_gold.webp",
+    "dimensoes": [
+      370,
+      529
+    ],
+    "sha256": "d78baef4856d0948da5575c7422cf7438ae85c11f67396dc42538a1e581016ca"
+  },
+  {
+    "personagem": "Madara",
+    "id": "n-madara",
+    "classe": "adamantite",
+    "arquivo": "assets/naruto/n-madara_adamantite_v02323.webp",
+    "anterior": "assets/v617/v411_madara_master.webp",
+    "dimensoes": [
+      370,
+      529
+    ],
+    "sha256": "fa302b408752ec11f6053c16ef636846e495ceb57635e3de74e9a457454d8082"
+  },
+  {
+    "personagem": "Madara",
+    "id": "n-madara",
+    "classe": "legend",
+    "arquivo": "assets/naruto/n-madara_legend_v02323.webp",
+    "anterior": "assets/v617/v411_madara_legend.webp",
+    "dimensoes": [
+      369,
+      529
+    ],
+    "sha256": "ffec1668a174367ccd80a61225a81ee09bab3af91ef3aab82a5704a67ea68af1"
+  },
+  {
+    "personagem": "Madara",
+    "id": "n-madara",
+    "classe": "chaos",
+    "arquivo": "assets/naruto/n-madara_chaos_v02323.webp",
+    "anterior": "assets/v617/v411_madara_chaos.webp",
+    "dimensoes": [
+      369,
+      529
+    ],
+    "sha256": "371988a9323232be224e224cc1a6dfcded590042e238b14f5495f72041d2571d"
+  },
+  {
+    "personagem": "Madara",
+    "id": "n-madara",
+    "classe": "nemesis",
+    "arquivo": "assets/naruto/n-madara_nemesis_v02323.webp",
+    "anterior": "assets/v617/v411_madara_nemesis.webp",
+    "dimensoes": [
+      370,
+      529
+    ],
+    "sha256": "e6c841791ef7540e14aade190d7ccd38f17c93992f6ba2bef84176c501c15f62"
+  },
+  {
+    "personagem": "Deidara",
+    "id": "n-deidara",
+    "classe": "comum",
+    "arquivo": "assets/naruto/n-deidara_comum_v02323.webp",
+    "anterior": "assets/v617/v660_n_deidara_comum.webp",
+    "dimensoes": [
+      361,
+      542
+    ],
+    "sha256": "46813e29432f54225352d1a4287000965b784fb650b93ebaf6d4e0145da1faf5"
+  },
+  {
+    "personagem": "Deidara",
+    "id": "n-deidara",
+    "classe": "elite",
+    "arquivo": "assets/naruto/n-deidara_elite_v02323.webp",
+    "anterior": "assets/v617/v660_n_deidara_rara.webp",
+    "dimensoes": [
+      360,
+      542
+    ],
+    "sha256": "4b3ae524a6d492364c8ee56a61a966f2c62150b6bb93dbc4c09ed5354d356975"
+  },
+  {
+    "personagem": "Deidara",
+    "id": "n-deidara",
+    "classe": "master",
+    "arquivo": "assets/naruto/n-deidara_master_v02323.webp",
+    "anterior": "assets/v617/v660_n_deidara_epica.webp",
+    "dimensoes": [
+      360,
+      542
+    ],
+    "sha256": "c291a837e371bb7d2ce5d2f0511d03d48a5f80a679365567dc9a3c87da86164b"
+  },
+  {
+    "personagem": "Deidara",
+    "id": "n-deidara",
+    "classe": "paladino",
+    "arquivo": "assets/naruto/n-deidara_paladino_v02323.webp",
+    "anterior": "assets/v617/v660_n_deidara_gold.webp",
+    "dimensoes": [
+      361,
+      542
+    ],
+    "sha256": "c4b890535e8f9c8cdd07d68b7e3c74e50e767e25880947866f62fe0cdcc56758"
+  },
+  {
+    "personagem": "Deidara",
+    "id": "n-deidara",
+    "classe": "adamantite",
+    "arquivo": "assets/naruto/n-deidara_adamantite_v02323.webp",
+    "anterior": "assets/v617/v660_n_deidara_master.webp",
+    "dimensoes": [
+      361,
+      542
+    ],
+    "sha256": "c6e8176a4f671dfa804ce8029b70829e0432adbafcf757c94d72eef31e375a4e"
+  },
+  {
+    "personagem": "Deidara",
+    "id": "n-deidara",
+    "classe": "legend",
+    "arquivo": "assets/naruto/n-deidara_legend_v02323.webp",
+    "anterior": "assets/v617/v660_n_deidara_legend.webp",
+    "dimensoes": [
+      360,
+      542
+    ],
+    "sha256": "46508692ff246a096aa400b56d47a2102829a9f42d335ffe9224c3bfaece1779"
+  },
+  {
+    "personagem": "Deidara",
+    "id": "n-deidara",
+    "classe": "chaos",
+    "arquivo": "assets/naruto/n-deidara_chaos_v02323.webp",
+    "anterior": "assets/v617/v660_n_deidara_chaos.webp",
+    "dimensoes": [
+      360,
+      542
+    ],
+    "sha256": "f06c521e4cfc62b7a22024cf22e1d49aa42fb6ca8583a927fe69d8f0ee5108f0"
+  },
+  {
+    "personagem": "Deidara",
+    "id": "n-deidara",
+    "classe": "nemesis",
+    "arquivo": "assets/naruto/n-deidara_nemesis_v02323.webp",
+    "anterior": "assets/v617/v660_n_deidara_nemesis.webp",
+    "dimensoes": [
+      361,
+      542
+    ],
+    "sha256": "a9ad9f813f8e94857f833c8a46cc928b329b79539b6009e2a800890c41d148f5"
+  }
+]

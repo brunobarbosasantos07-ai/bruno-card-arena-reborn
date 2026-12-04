@@ -1,0 +1,98 @@
+const fs=require('fs'), vm=require('vm'), path=require('path'), assert=require('assert');
+const root=path.resolve(__dirname,'..');
+const cat=JSON.parse(fs.readFileSync(root+'/CATALOGO_V617.json','utf8'));
+const bal=JSON.parse(fs.readFileSync(root+'/BALANCEAMENTO_116_PERSONAGENS.json','utf8'));
+const storage={}, session={};const app={innerHTML:'',addEventListener:()=>{}};
+const ctx={
+ window:{BRUNO_V617_CATALOG:cat,BRUNO_ROSTER_BALANCE:bal,BrunoSafety:{checkpoint:()=>({ok:true}),status:()=>({count:0}),list:()=>[],makeExport:()=>({}),markExport:()=>{}},scrollTo:()=>{},addEventListener:()=>{}},
+ location:{protocol:'http:',hostname:'127.0.0.1'},
+ document:{getElementById:id=>id==='app'?app:null,querySelector:()=>null,querySelectorAll:()=>[]},
+ localStorage:{getItem:k=>storage[k]??null,setItem:(k,v)=>{storage[k]=String(v)},removeItem:k=>delete storage[k]},
+ sessionStorage:{getItem:k=>session[k]??null,setItem:(k,v)=>{session[k]=String(v)},removeItem:k=>delete session[k]},
+ console,setTimeout:()=>1,clearTimeout:()=>{},confirm:()=>true,alert:()=>{},crypto:require('crypto').webcrypto,TextEncoder,TextDecoder
+};
+const old={name:'Veterano',completedIntro:true,playerLevel:42,playerXp:155,
+ gold:575,gems:3,wins:6,losses:2,arenaWins:4,heroes:{},
+ squad:['n-naruto-uzumaki','n-sasuke-uchiha','renji','nami','miroku'],
+ guild:{name:'Fênix',founded:true,level:5,xp:189,wins:20,dailyDate:'',dailyWins:0,roster:['n-naruto-uzumaki','n-sasuke-uchiha','renji','nami','miroku','sanji','sango','kagome','asta','noelle']},
+ essence:{'n-naruto-uzumaki':22,renji:8},journeyBoxes:0,journeyHistory:[],missions:[],battleLog:[],recruits:{},items:{lenda:0,caos:0,nemesis:0},arenaBonusDay:'',arenaBonusWins:0,starterBox:null,liga:{paid:[],run:{results:[{won:true,at:'2026-11-28'}],status:'active'}}};
+for(const [id,stage,lv] of [['n-naruto-uzumaki',5,140],['n-sasuke-uchiha',7,200],['renji',7,200],['nami',3,75],['miroku',7,200],['sanji',0,5],['sango',0,5],['kagome',0,5],['asta',0,5],['noelle',0,5]])old.heroes[id]={stage,level:lv,xp:0,owned:true};
+storage['bruno_reborn_v0161_evolucoes_guilda_save']=JSON.stringify({version:'0.16.1',profiles:{veterano:old}});
+old.competitive20={season:new Date().toISOString().slice(0,7),titles:{blast:2},runs:{},claimed:{},bossWins:{},points:123,wins:4,losses:1,archive:[],history:[]};
+storage['bruno_reborn_v0200_competitivo_save']=JSON.stringify({version:'0.20.0',profiles:{veterano:old}});
+old.items={lenda:3,caos:4,nemesis:5};old.rewards21={boxes:{blast:4},fragments:{blast:130},daily:{}};storage['bruno_reborn_v0211_inventario_save']=JSON.stringify({version:'0.21.1',profiles:{veterano:old}}); storage['bruno_reborn_v0210_guildas_save']=JSON.stringify({version:'0.21.0',profiles:{veterano:old}});const old21=storage['bruno_reborn_v0210_guildas_save'];
+const old20=storage['bruno_reborn_v0200_competitivo_save'];
+old.adventure22={day:new Date().toISOString().slice(0,10),balls:[2,1,1,1,1,1],trophies:3,wishes:2,cupUses:0,run:null,history:[]};storage["bruno_reborn_v0220_dungeons_save"]=JSON.stringify({version:"0.22.0",profiles:{veterano:old}});const old22=storage["bruno_reborn_v0220_dungeons_save"];
+old.cups23={naruto:{day:new Date().toISOString().slice(0,10),balls:[1,4,0,0,0,0],trophies:2,wishes:1,cupUses:0,history:[]}};storage["bruno_reborn_v0230_cups_save"]=JSON.stringify({version:"0.23.0",profiles:{veterano:old}});const old23=storage["bruno_reborn_v0230_cups_save"];
+old.rewards21.history=[{id:'major',place:3},{id:'major',place:3},{id:'blast',place:3}];storage['bruno_reborn_v0231_cups_save']=JSON.stringify({version:'0.23.1',profiles:{veterano:old}});const old231=storage['bruno_reborn_v0231_cups_save'];
+old.majorSilver232=2; storage['bruno_reborn_v0232_trofeus_save']=JSON.stringify({version:'0.23.2',profiles:{veterano:old}});const old232=storage['bruno_reborn_v0232_trofeus_save'];
+vm.createContext(ctx);
+vm.runInContext(fs.readFileSync(root+'/box-matrix.js','utf8'),ctx,{timeout:10000});
+vm.runInContext(fs.readFileSync(root+'/app.js','utf8'),ctx,{timeout:10000});
+const run=s=>vm.runInContext(s,ctx,{timeout:10000});
+
+run('logged="veterano"');
+assert(run('VERSION==="0.23.17"&&state22(p()).balls[0]===2&&state22(p()).trophies===3&&state22(p()).wishes===2&&p().items.lenda===3&&rewards21(p()).boxes.blast===4'));
+assert(run('save()'));assert.equal(storage['bruno_reborn_v0220_dungeons_save'],old22);assert.equal(storage['bruno_reborn_v0230_cups_save'],old23);assert(storage['bruno_reborn_v0233_trofeus_artes_save']);assert.equal(storage['bruno_reborn_v0232_trofeus_save'],old232);assert.equal(storage['bruno_reborn_v0231_cups_save'],old231);assert(run('cupState23(p(),"naruto").balls[1]===4&&cupState23(p(),"naruto").trophies===2&&cupState23(p(),"inuyasha").balls.every(n=>n===0)&&cupState23(p(),"clover").balls.every(n=>n===0)'));
+const ids=run('Object.keys(cupDefs23())');assert.equal(ids.length,8);
+for(const id of ids){
+ const setup=`(()=>{const pr=p();pr.completedIntro=true;const pool=cupPool23('${id}'),others=HEROES.filter(h=>!pool.includes(h)).slice(0,5);pr.guild={...newGuild(),founded:true,level:10,roster:[...pool.slice(0,5),...others].map(h=>h.id)};pr.squad=pr.guild.roster.slice(0,5);for(const h of HEROES)pr.heroes[h.id]={owned:pr.guild.roster.includes(h.id),stage:0,level:5,xp:0};for(const k of Object.keys(cupDefs23()))cupState23(pr,k).cupUses=0;const s=cupState23(pr,'${id}');s.balls=[0,0,0,0,0,0];s.trophies=0;s.run=null;ui.fight=null;return eligible23(pr,'${id}');})()`;
+ assert(run(setup),id+' eligibility');
+ for(const [place,outcomes] of [[1,[true,true,true]],[2,[true,true,false]],[3,[true,false,true]],[4,[true,false,false]],[5,[false]]]){
+  assert(run(setup));run(`registerCup23('${id}')`);assert(run(`cupState23(p(),'${id}').run.bracket.teams.length===8`));
+  for(const won of outcomes){run(`playCup23('${id}')`);assert(run(`ui.fight.foes.length===5&&ui.fight.foes.every(u=>cupPool23('${id}').some(h=>h.id===u.id))`));run(`ui.fight.${won?'foes':'allies'}.forEach(u=>u.hp=0);finishFight()`);}
+  assert(run(`(()=>{const s=cupState23(p(),'${id}');return s.run.place===${place}&&s.trophies===${place===1?1:0}&&s.run.paid&&Object.values(s.run.bracket).slice(1).reduce((n,a)=>n+a.length,0)===8&&s.balls.reduce((a,b)=>a+b,0)===${place===1?2:place<4?1:0}&&s.history[0].balls.every(n=>n<=${place===1?6:place===2?4:place===3?3:0});})()`),id+' place '+place);
+  assert(run(`(()=>{const g=p().gold;finishFight();return p().gold===g})()`));
+ }
+ assert(run(setup));assert(run(`(()=>{const pr=p(),s=cupState23(pr,'${id}');s.balls=[2,1,1,1,1,1];const old=pr.gold;redeemCup23('${id}','gold');return pr.gold===old+2000&&s.balls.join(',')==='1,0,0,0,0,0';})()`));
+ assert(run(`(()=>{const pr=p(),s=cupState23(pr,'${id}');s.balls=[1,1,1,1,1,1];const before=HEROES.filter(h=>pr.heroes[h.id].owned).length;redeemCup23('${id}','legend');return HEROES.filter(h=>pr.heroes[h.id].owned).length===before+1&&HEROES.filter(h=>pr.heroes[h.id].stage===5).every(h=>cupPool23('${id}').includes(h))&&s.balls.every(n=>n===0);})()`));
+ assert(run(`(()=>{const pr=p(),s=cupState23(pr,'${id}');s.balls=[1,1,1,1,1,1];const other=pr.guild.roster.find(h=>!cupPool23('${id}').some(x=>x.id===h));redeemCup23('${id}','essence',other);return s.balls.every(n=>n===1);})()`));
+ assert(run(`(()=>{const pr=p(),s=cupState23(pr,'${id}');const h=cupMembers23(pr,'${id}')[0],n=pr.essence[h]||0;redeemCup23('${id}','essence',h);return pr.essence[h]===n+120&&s.balls.every(n=>n===0);})()`));
+ console.log('PASS',id,'all placements, universe opponents, gold, legend, essences');
+}
+assert(run(`(()=>{const pr=p();const s=cupState23(pr,'demon');s.balls=[1,1,1,1,1,1];const n=rewards21(pr).fragments.blast;redeemCup23('demon','fragments','blast');return rewards21(pr).fragments.blast===n+300&&s.balls.every(n=>n===0);})()`));
+assert(run(`(()=>{const pr=p();const s=cupState23(pr,'demon');s.balls=[1,1,1,1,1,1];pr.playerLevel=5;pr.playerXp=0;pr.guild.level=1;pr.guild.xp=0;redeemCup23('demon','xp');return pr.playerLevel>5&&pr.guild.level>1&&s.balls.every(n=>n===0);})()`));
+assert(run(`(()=>{const pr=p();const s=cupState23(pr,'demon');s.cupUses=0;s.run=null;cupState23(pr,'dragon').cupUses=1;cupState23(pr,'solo').cupUses=1;registerCup23('demon');return !s.run&&s.cupUses===0;})()`));
+assert(run(`(()=>{const pr=p();const s=state22(pr);s.run={id:'legacy',phase:'semi',paid:false,roster:pr.guild.roster};return cupState23(pr,'dragon').run.bracket.quarter.length===4;})()`));
+assert(run('cupsView23().includes("Campeonatos")&&inventoryView211().includes("scroll6.svg")&&dungeonsView22().includes("Dimensão Nêmesis")'));
+for(const id of ids){for(let i=0;i<6;i++)assert(fs.existsSync(root+'/'+run(`cupArt23('${id}',${i})`)));}
+console.log('PASS migration, eight collections, all five rewards, daily cap, legacy in-progress run, inventory');
+
+assert(run('majorSilver232(p())===2'));
+assert(run(`(()=>{const pr=p();pr.liga={paid:[],championships:0,run:newLigaRun()};for(const won of [true,true,true,true,false])ligaMarkResult(pr,won);if(pr.liga.championships!==0)return false;pr.liga.run=newLigaRun();for(const won of [true,true,true,true,true])ligaMarkResult(pr,won);return pr.liga.championships===1;})()`));
+for(const id of ['blast','beat','seletiva','major']){
+ for(const place of [1,2,3,4]){
+  assert(run(`(()=>{const pr=p(),s=compState20(pr),id='${id}',place=${place};s.runs[id]={status:'active',results:Array.from({length:place===1||place===2?2:place===3?1:0},()=>({won:true}))};const initial=count21(s.titles[id]),silver=majorSilver232(pr),f={mode20:id,season:s.season,round20:s.runs[id].results.length,allies:pr.squad.map(id=>({id})),won:place===1,round:1,gold:0,xp:0};finishCompetitive20(pr,f);finishCompetitive20(pr,f);return count21(s.titles[id])===initial+(place===1?1:0)&&majorSilver232(pr)===silver+(id==='major'&&place===2?1:0);})()`),id+' place '+place);
+ }
+}
+assert(run(`(()=>{const pr=p(),a=trophyCatalog232(pr);if(a.length!==14||a.filter(x=>x.silver).length!==1||a.find(x=>x.silver).n!==3)return false;ui.profile232='trophies';return profileView232().includes('data-trophy="major-silver"')&&!inventoryView211().includes('inv-trophies')&&!inventoryView211().includes('data-id="trophies"');})()`));
+assert(run(`(()=>{const pr=p(),before=trophyCatalog232(pr).map(x=>x.n).join(',');compState20(pr,new Date('2030-01-01'));return trophyCatalog232(pr).map(x=>x.n).join(',')===before;})()`));
+assert(run('save()'));assert.equal(storage['bruno_reborn_v0231_cups_save'],old231);
+console.log('PASS trophies: all 13 cups, only Major silver, duplicate prevention, migration, season permanence and profile');
+
+const art=run('trophyCatalog232(p())');assert.equal(new Set(art.map(x=>x.image)).size,13);for(const t of art){assert(t.image.startsWith('assets/trophies/'));assert(fs.existsSync(root+'/'+t.image));}
+assert(run(`(()=>{const pr=p();compState20(pr).titles.major=1;ui.profile232='trophies';const html=profileView232();return html.includes('profile233-major')&&html.includes('O MAIOR TÍTULO DO CIRCUITO')&&html.indexOf('data-trophy="major"')<html.indexOf('data-trophy="major-silver"')})()`));
+console.log('PASS 13 official PNG paths and Major highlight');
+assert(run(`(()=>{const pr=makeProfile('Nova');for(const h of STARTERS.slice(0,5))pr.heroes[h.id].owned=true;pr.gold=0;const d=openJourney236(pr);return d.cost===0&&d.received==='hero'&&pr.heroes[d.id].owned&&pr.heroes[d.id].stage===0&&pr.heroes[d.id].level===5&&pr.journeyBoxes===1&&pr.gold===0&&!openJourney236(pr);})()`));
+assert(run(`(()=>{const pr=makeProfile('Nova');pr.gold=1000;const first=openJourney236(pr);const before=Object.values(pr.heroes).filter(h=>h.owned).length;for(let i=0;i<4;i++){const d=openJourney236(pr);if(d.received!=='essence'||d.cost!==250||!STARTERS.some(h=>h.id===d.id))return false;}return pr.gold===0&&Object.values(pr.heroes).filter(h=>h.owned).length===before&&Object.values(pr.essence).reduce((a,b)=>a+b,0)===60&&pr.journeyBoxes===5;})()`));
+assert(run(`(()=>{const pr=makeProfile('Essencia');const id=STARTERS[0].id;pr.essence[id]=15;if(redeemEssence21(pr,id))return false;pr.essence[id]=45;pr.recruits[id]={slot:0};if(!redeemEssence21(pr,id)||!pr.heroes[id].owned||pr.heroes[id].stage!==0||pr.heroes[id].level!==5||pr.essence[id]!==15||pr.recruits[id])return false;pr.essence[id]=30;return redeemEssence21(pr,id)&&pr.essence[id]===0&&pr.heroes[id].level>5;})()`));
+assert(run(`(()=>{const pr=makeProfile('Completo');STARTERS.forEach(h=>pr.heroes[h.id].owned=true);const d=openJourney236(pr);return d.received==='essence'&&d.cost===0&&pr.essence[d.id]===15;})()`));
+assert(run(`(()=>{const pr=makeProfile('Antigo');pr.journeyBoxes=2;pr.gold=250;const id=STARTERS[0].id;pr.essence[id]=30;normalizeProfile(pr);const d=openJourney236(pr);return d.received==='essence'&&d.cost===250&&pr.journeyBoxes===3&&pr.essence[id]>=30;})()`));
+assert(run(`(()=>{const pr=makeProfile('Bloqueio');const id=BOSS_NPCS[0].id;pr.essence[id]=30;return !redeemEssence21(pr,id)&&pr.essence[id]===30&&!redeemEssence21(pr,'constructor');})()`));
+assert(run(`(()=>{const pr=makeProfile('Tela');data.profiles.tela=pr;logged='tela';const id=STARTERS[0].id;pr.essence[id]=30;ui.inventoryFilter='essence';const html=inventoryView211();return html.includes('Recrutar personagem')&&html.includes('Ainda não recrutado')&&boxesView().includes('Abrir primeira Box grátis');})()`));
+console.log('PASS journey: first free new founder, next 250 Gold, 15 essence, redemption, legacy, bosses excluded, UI');
+assert(run(`(()=>{const pr=makeProfile('Guilda0');const roster=STARTERS.map(h=>h.id);roster.forEach(id=>pr.heroes[id].owned=true);pr.squad=roster.slice(0,5);pr.guild={...newGuild(),name:'Nova',founded:true,roster};normalizeProfile(pr);if(pr.guild.level!==0||!guildReady(pr,'laliga')||!ligaCanRegister(pr)||guildReady(pr,'blast'))return false;addGuildXP21(pr,499);if(pr.guild.level!==0||pr.guild.xp!==499)return false;addGuildXP21(pr,1);if(pr.guild.level!==1||pr.guild.xp!==0)return false;pr.guild.level=20;normalizeProfile(pr);return pr.guild.level===20;})()`));
+assert(run(`(()=>{const pr=makeProfile('Iniciante');data.profiles.iniciante=pr;logged='iniciante';return onboardingView().includes('assets/ui/box_inicial.webp')&&boxesView().includes('assets/ui/box_inicial.webp')&&STARTERS.length===10;})()`));
+assert(fs.existsSync(root+'/assets/ui/box_inicial.webp'));
+console.log('PASS guild level zero, La-Liga eligibility, XP, existing guild level, new starter art and ten founders');
+const restored=['n-naruto-uzumaki','n-sasuke-uchiha','n-sakura-haruno','n-gaara','n-jiraiya','n-tsunade','n-orochimaru','n-kakashi-hatake'];
+assert(run('HEROES.length===89&&BOSS_NPCS.length===16&&COMPLETE_ARCHIVE_IDS.size===105&&PAUSED_ARCHIVE_IDS.size===15'));
+assert(run('!V617_BY_ID["n-kyuubi"]&&!HERO_BY_ID["n-kyuubi"]&&!BOSS_BY_ID["n-kyuubi"]&&!BOSS_BY_ID["n-kaguya"]&&PAUSED_ARCHIVE_IDS.has("n-kaguya")'));
+const hashes=new Set();for(const id of restored){assert(run(`HERO_BY_ID['${id}']&&cupPool23('naruto').some(h=>h.id==='${id}')`));for(let i=0;i<8;i++){const a=run(`art('${id}',${i})`);assert(a.startsWith('assets/naruto/'));assert(run(`hasExclusiveArt(HERO_BY_ID['${id}'],${i})`));assert(fs.existsSync(root+'/'+a));const hash=require('crypto').createHash('sha256').update(fs.readFileSync(root+'/'+a)).digest('hex');assert(!hashes.has(hash));hashes.add(hash);}}
+assert.equal(hashes.size,64);
+assert(run(`(()=>{const pr=makeProfile('Naruto');pr.heroes['n-naruto-uzumaki']={owned:true,stage:5,level:140,xp:20};normalizeProfile(pr);return pr.heroes['n-naruto-uzumaki'].stage===5&&pr.heroes['n-naruto-uzumaki'].level===140&&pr.heroes['n-naruto-uzumaki'].xp===20&&pr.heroes['n-kakashi-hatake'].owned===false;})()`));
+console.log('PASS 8 restored heroes, 64 distinct images, count, Kaguya paused, Kyuubi absent, progress preserved');
+
+const newRoles={"n-rock-lee": "Atacante", "n-kiba-inuzuka": "Tanque", "n-tenten": "Assassino", "n-maito-gai": "Tanque", "n-shisui-uchiha": "Assassino"};
+for(const [id,role] of Object.entries(newRoles)){assert(run(`HERO_BY_ID['${id}'].role==='${role}'&&cupPool23('naruto').some(h=>h.id==='${id}')`));const unique=new Set();for(let i=0;i<8;i++){const a=run(`art('${id}',${i})`);assert(fs.existsSync(root+'/'+a));assert(run(`hasExclusiveArt(HERO_BY_ID['${id}'],${i})`));unique.add(require('crypto').createHash('sha256').update(fs.readFileSync(root+'/'+a)).digest('hex'));}assert.equal(unique.size,8);assert(run(`!STARTERS.some(h=>h.id==='${id}')&&makeProfile('Novo').heroes['${id}'].owned===false`));}
+console.log('PASS five new heroes, roles, 40 distinct arts, Cup and starter exclusion');

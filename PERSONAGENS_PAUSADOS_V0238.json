@@ -1,0 +1,137 @@
+{
+  "versao": "0.23.8",
+  "motivo": "As 8 evoluções ainda não têm 8 artes distintas. Nenhum progresso antigo foi excluído.",
+  "total": 10,
+  "personagens": [
+    {
+      "id": "k-tanjiro-kamado",
+      "nome": "Tanjiro Kamado",
+      "anime": "Demon Slayer",
+      "jogavel": true,
+      "chefe": false,
+      "playableId": null,
+      "resumo": {
+        "exclusivas": 6,
+        "repetidas": 2,
+        "semArte": 0
+      }
+    },
+    {
+      "id": "k-zenitsu-agatsuma",
+      "nome": "Zenitsu Agatsuma",
+      "anime": "Demon Slayer",
+      "jogavel": true,
+      "chefe": false,
+      "playableId": null,
+      "resumo": {
+        "exclusivas": 6,
+        "repetidas": 2,
+        "semArte": 0
+      }
+    },
+    {
+      "id": "k-inosuke-hashibira",
+      "nome": "Inosuke Hashibira",
+      "anime": "Demon Slayer",
+      "jogavel": true,
+      "chefe": false,
+      "playableId": null,
+      "resumo": {
+        "exclusivas": 6,
+        "repetidas": 2,
+        "semArte": 0
+      }
+    },
+    {
+      "id": "k-nezuko-kamado",
+      "nome": "Nezuko Kamado",
+      "anime": "Demon Slayer",
+      "jogavel": true,
+      "chefe": false,
+      "playableId": null,
+      "resumo": {
+        "exclusivas": 6,
+        "repetidas": 2,
+        "semArte": 0
+      }
+    },
+    {
+      "id": "n-kaguya",
+      "nome": "Kaguya",
+      "anime": "Naruto Clássico",
+      "jogavel": false,
+      "chefe": true,
+      "playableId": null,
+      "resumo": {
+        "exclusivas": 1,
+        "repetidas": 0,
+        "semArte": 7
+      }
+    },
+    {
+      "id": "y-mago-caos",
+      "nome": "Mago do Caos",
+      "anime": "Yu-Gi-Oh!",
+      "jogavel": false,
+      "chefe": true,
+      "playableId": null,
+      "resumo": {
+        "exclusivas": 1,
+        "repetidas": 1,
+        "semArte": 6
+      }
+    },
+    {
+      "id": "y-mago-tempo",
+      "nome": "Mago do Tempo",
+      "anime": "Yu-Gi-Oh!",
+      "jogavel": false,
+      "chefe": true,
+      "playableId": null,
+      "resumo": {
+        "exclusivas": 1,
+        "repetidas": 1,
+        "semArte": 6
+      }
+    },
+    {
+      "id": "y-exodia",
+      "nome": "Êxodia",
+      "anime": "Yu-Gi-Oh!",
+      "jogavel": false,
+      "chefe": true,
+      "playableId": null,
+      "resumo": {
+        "exclusivas": 1,
+        "repetidas": 1,
+        "semArte": 6
+      }
+    },
+    {
+      "id": "k-muzan",
+      "nome": "Muzan Kibutsuji",
+      "anime": "Demon Slayer",
+      "jogavel": false,
+      "chefe": true,
+      "playableId": null,
+      "resumo": {
+        "exclusivas": 1,
+        "repetidas": 1,
+        "semArte": 6
+      }
+    },
+    {
+      "id": "bl-yhwach",
+      "nome": "Yhwach",
+      "anime": "Bleach",
+      "jogavel": false,
+      "chefe": true,
+      "playableId": null,
+      "resumo": {
+        "exclusivas": 1,
+        "repetidas": 1,
+        "semArte": 6
+      }
+    }
+  ]
+}

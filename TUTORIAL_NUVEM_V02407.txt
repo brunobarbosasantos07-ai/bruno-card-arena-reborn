@@ -1,0 +1,36 @@
+BRUNO CARD ARENA REBORN — V0.24.07 CLOUD (PILOTO)
+
+ANTES DE TUDO
+- Exporte o backup JSON de cada conta real uma vez antes da migração. Não apague Safari/Chrome, não desinstale o app e não exclua o projeto Cloudflare.
+- A nuvem não está ativa até você configurar e publicar. Não use as versões antigas do publicador depois de ativá-la: elas não contêm a API.
+- Use https://bruno-card-arena-reborn.pages.dev no notebook e no iPhone; localhost/127.0.0.1 é outro armazenamento. Se o progresso correto estiver em localhost, importe o backup uma única vez para a conta local no endereço oficial, antes de ativar a nuvem.
+
+1. CONFIGURAÇÃO ÚNICA NA CLOUDFLARE
+Entre em https://dash.cloudflare.com/ com a mesma conta usada no jogo.
+Abra Storage & databases (Armazenamento e bancos de dados) > D1 SQL Database.
+Crie um banco chamado exatamente bruno-arena-cloud (plano gratuito). Se já existir, use-o, não exclua nem recrie.
+Abra Workers & Pages > bruno-card-arena-reborn > Settings > Bindings > Add > D1 database.
+Escolha o ambiente Production (Produção), nome da variável BRUNO_DB e banco bruno-arena-cloud. Salve.
+A interface pode mudar de nome. Não compre domínio nem contrate plano pago.
+Documentação: https://developers.cloudflare.com/pages/functions/bindings/#d1-databases
+
+2. PUBLICAR
+Extraia o ZIP em pasta nova. ABRIR_JOGO_WINDOWS.bat serve para testar o jogo local; o painel de nuvem funciona somente no endereço oficial HTTPS.
+Execute PUBLICAR_IPHONE.bat. ENTER (nome padrão), N (não criar projeto), S (publicar), S (banco já configurado).
+O publicador inicializa as tabelas sem apagar dados existentes, publica os arquivos e as Pages Functions, e tenta verificar a API. Se a API não for confirmada, confira o banco e a vinculação antes de usar a nuvem.
+Abra o endereço habitual no notebook e no iPhone. Mobile & Offline > Verificar > Aplicar atualização. Confira V0.24.07. No Chrome use Ctrl+F5 se necessário.
+
+3. TESTE PILOTO (IMPORTANTE)
+Crie uma conta normal de teste no site (não ADM). Jogue uma fase e confira Gold e cartas. Abra Bruno Arena Cloud no topo > Ativar nuvem. Aguarde Sincronizado. Mostrar chave privada: guarde/copiar em local seguro. É uma credencial de acesso; não envie em chats nem prints.
+No outro aparelho, abra o mesmo endereço. Se não existir uma conta local com esse nome, digite uma senha local nova (mínimo 8 caracteres) no campo de senha da tela de login, abra Bruno Arena Cloud > Recuperar com chave e informe a chave privada. Se já existir a conta local, entre nela e use Vincular outro aparelho. A confirmação mostra ambos os saldos. Não sobrescreva um save que tenha progresso que queira manter.
+Jogue no primeiro aparelho, finalize, confira Sincronizado. Abra o segundo e toque Sincronizar agora; compare o resultado. Faça o inverso. Teste modo avião e retorno à internet. Teste conflito: altere ambos offline, conecte um, depois o outro. Não deve substituir silenciosamente; escolha qual save manter.
+Somente após esses testes vincule o perfil real, começando pelo aparelho com o progresso correto. Cada jogador recebe sua própria chave. Uma chave permite recuperar em novos aparelhos, mas não deve ser compartilhada.
+
+4. COMO FUNCIONA
+Salva localmente e tenta enviar após mudanças, ao reconectar e periodicamente enquanto a página está aberta. Não há sincronização em segundo plano com o aplicativo fechado. Finalize o combate antes de sincronizar. Aguarde o indicador Sincronizado antes de trocar de aparelho, não jogue simultaneamente na mesma conta.
+Se dois aparelhos avançarem offline, NÃO há fusão automática de moedas/cartas. O painel pede LOCAL ou NUVEM; exporte ambos antes de escolher. A cópia anterior local é guardada quando há espaço; a API mantém as três revisões anteriores (recuperação via administrador do banco, ainda sem interface). Se não houver espaço local, a substituição é cancelada.
+A chave é aleatória de 256 bits, armazenada localmente; a API guarda apenas o hash dela. A senha local não vai à nuvem. Quem possuir a chave pode ler e alterar o save: guarde em segurança. Não há recuperação por e-mail nem revogação automática nesta versão piloto. O servidor recebe o perfil completo, inclusive imagens de perfil. O limite por save é 1,5 MB; se exceder, o save local não é descartado.
+O jogo ainda confia nos valores calculados no cliente, portanto isso NÃO é sistema anti-cheat, ranking global, Trade/PvP real ou login tradicional compartilhado por senha. Conta ADM de teste não sincroniza. Preferências de áudio específicas do aparelho continuam locais.
+
+5. SE DER ERRO
+Não desinstale o app. Não apague dados do site. Faça backup e mantenha a V0.24.06 guardada. Se o painel disser banco não configurado, confira BRUNO_DB e publique novamente com o publicador V0.24.07. Se houver conflito, preserve as duas cópias antes de resolver. Se o código não abrir, confirme que o outro aparelho usa exatamente o domínio oficial, versão 0.24.07 e internet.

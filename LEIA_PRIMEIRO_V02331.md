@@ -1,0 +1,10 @@
+# Bruno Card Arena Reborn V0.23.31 — Ascensão Competitiva
+Faça backup do save antes de atualizar. Feche o servidor antigo, extraia o ZIP em nova pasta e abra ABRIR_JOGO_WINDOWS.bat. Preserve a origem/porta do navegador para acessar o mesmo save.
+
+- Nível e XP de guilda retirados. PCG histórica e mensal, vitórias oficiais, classificação por títulos ponderados e divisões de prestígio. Ranking local de contas do navegador; não há servidor global. IAs continuam adversárias, não concorrentes no ranking de contas.
+- PCG por vitória e colocação; limites existentes: até cinco campanhas pontuadas por dia em cada campeonato principal, uma Cup temática por dia (duas no total), Guerra quinzenal. Treinos, campanha, Torre, Dungeons, desejos e chefes não pontuam. As antigas metas mensais de Gold continuam em uma contagem de recompensas separada para não alterar economia.
+- La-Liga: guilda fundada, cinco inscritos e perfil NV5; Blast/Beat/Seletiva/Major: dez inscritos e título da etapa anterior. Qualificações antigas de Top 3/Top 2 já liberadas foram preservadas. Cups e Guerra mantêm os requisitos de elenco. Chefes exigem dez inscritos e cinco titulares na classe anterior à dificuldade ou superior. Dungeons avançadas: perfil NV80/100 e cinco titulares Legend+/Chaos+ inscritos, respectivamente.
+- Migramos títulos e registros de vitórias/colocações anteriores ainda disponíveis para a pontuação histórica; a temporada PCG começa em zero. Históricos antigos são limitados, portanto não reconstituem todas as partidas. Heróis, XP de perfil/cartas, Gold, materiais, medalhas e troféus preservados.
+- Beat .90, Seletiva .95, Major 1.00, Blast .86. Desempate por média percentual de HP restante, não por HP absoluto.
+- Os 128 personagens, 1.024 evoluções e distribuição de boxes da V0.23.30 continuam intactos.
+- Não houve nova simulação integral de progressão nem teste real Windows/iPhone nesta rodada. Testes de torneios usam resultados controlados; avaliar dificuldade e economia em jornada real permanece pendente.

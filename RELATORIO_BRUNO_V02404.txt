@@ -1,0 +1,38 @@
+PASS 30 vinculadas resgatam nova carta e preservam excedente e universal
+PASS carta possuída no teto recebe cópia sem mudar principal ou universal
+PASS saldo insuficiente e exclusivos não recrutados bloqueados sem débito
+PASS direitos antigos de XP de exclusivos já possuídos preservados
+PASS recrutamento e inventário exibem resgate, não conversão
+PASS ação real salva resgate e não permite conversão antiga
+PASS universal não se confunde com saldo vinculado
+PASS 149 personagens, Brook PO 56 e Barba Branca PO 94
+PASS 79 elegíveis, nenhum de evento, competição, Yu-Gi-Oh ou Ghoul
+PASS 20 competições, seis boxes, menus compactos
+PASS seis classes, três IDs únicos, níveis, saldo e moeda
+PASS nível de perfil e saldo bloqueiam compra e não debitam
+PASS duplicata em box mantém cópia independente e essência
+PASS recrutamento rotativo, cinco ofertas, troca e compra única
+PASS essência 15 por 250 e PvP premiado
+PASS fragmentos antigos migram 1:1 uma única vez
+PASS vitórias repetidas geram fragmentos sem teto de mês
+PASS fragmento universal resgata qualquer exclusivo, não comuns
+PASS pódio de todas as dez Cups: classe e universo corretos
+PASS Major todos os personagens, Seletiva só competitivos, classes <= Legend
+PASS vouchers Chaos/Nêmesis antigos migram para Legend sem remover cartas obtidas
+PASS todos os menus renderizam no VM e Kame dá regras atuais
+PASS todos os personagens 8 artes existentes e únicas
+PASS 1192 artes da matriz, caminhos e SHA-256 distintos por personagem
+PASS todos os 15 campeonatos com grupos completos, calendário sem repetição e equipes únicas
+PASS três rodadas, classificação top 2, pontos e cruzamento sem duplicação
+PASS uma derrota na fase inicial não elimina, três derrotas eliminam sem pódio falso
+PASS desempate direto e sorteio fixo com três empatados
+PASS Major 2-0, 2-1 e 0-2; mesmo adversário e placar; final encerra só com duas vitórias
+PASS bronze após semifinal, derrota nas quartas do Major
+PASS inscrição real do Major, Picks & Bans, sete/oito partidas e prêmio somente no encerramento MD3
+PASS todas as Cups usam novo formato e elenco rival fixo, Ghoul possui cinco cartas
+PASS inscrição real da Duel Monsters Cup, três grupos, semi, final, pódio e prêmio único
+PASS La-Liga nova com grupos reais e bronze, campanha antiga mantém regra
+PASS normalização e recarga no meio da MD3 e grupo Dragon não altera fase, placar ou tabela
+PASS marcação das quatro tabelas e conexão MD3, sem mudar o estado ao renderizar
+PASS migração real do motor V0.24.03: cinco perfis sintéticos, todas as cartas anteriores, saldos, cópias, guildas, imagens e sessão preservados; Major, Shenlong, La-Liga e Duel Monsters em andamento mantidos
+PASS 2161 arquivos com hashes válidos; 180424903 bytes; shell e JS versionado offline; cache por hash; falha 503 para recurso ausente; atualização aguardando confirmação; cache alheio preservado.

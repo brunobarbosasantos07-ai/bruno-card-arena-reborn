@@ -1,0 +1,15 @@
+V0.24.03 — Relatório de verificação
+Base: ZIP V0.24.02 original. Sem alterações em artes, catálogo, troféus, buffs, áudio e fórmulas de combate. O novo formato tem IA simulada; não é multiplayer.
+
+Testes executados:
+- test_v02403_groups.js: 12 verificações (15 formatos, calendário, classificação, eliminação, desempates, final 2-0/2-1/0-2, bronze, fluxo real do Major com Picks & Bans e oito duelos, Cup real, La-Liga, normalização do save e renderização). Os resultados de combate nos fluxos automatizados são forçados para testar todos os caminhos, não são testes de balanceamento.
+- test_v02403_regression.js: 17 verificações (149 personagens; 1.192 artes distintas por personagem; 79 elegíveis; economia, recrutamento, fragmentos, premiações, menus).
+- test_v02403_migration.js: migração de cinco perfis sintéticos do motor V0.24.02, preservando dados, sessão e torneios Major, Shenlong, La-Liga e Duel Monsters em andamento. Executar com BRUNO_OLD_ROOT apontando para a versão anterior extraída.
+- test_v02403_worker.js: 2.161 recursos com hashes válidos, shell versionado e cache offline simulado.
+- test_v02402_bracket.js: 7 regressões do chaveamento anterior.
+- test_buffs24.js, test_audio24.js, test_polish24.js: regressões de efeitos, combate e áudio aprovadas.
+- Chromium: captura do HTML renderizado pelo motor em desktop e viewport de 390px; navegação horizontal interna sem overflow da página. Não equivale a um teste completo no Safari/iPhone.
+
+Decisões: oito guildas nos campeonatos/Cups normais, 16 no Major. Top 2 por grupo; desempate direto entre duas, sorteio fixo entre três ou mais. Pódio, bronze, regras de entrada e premiações mantidos. O Major usa a categoria de recompensa existente para eliminação fora do pódio. Inscrições em andamento seguem formato anterior. Eventos especiais não alterados.
+
+Não publicado na Cloudflare. Nenhum save real dos jogadores foi acessado. Faça backups antes de atualizar. O balanceamento de longo prazo com jogadores reais e o teste físico iPhone/Windows ficam pendentes.
