@@ -681,12 +681,12 @@ function ligaView(){
  const medal=l.best==='gold'?'🥇 Campeão':l.best==='silver'?'🥈 Vice-campeão':l.best==='semifinal'?'🏅 Semifinalista':'Ainda não conquistado';
  const slots=(run?.g243?played.map((r,i)=>r.match||({phase:i<3?'Grupos · Rodada '+(i+1):'Mata-mata',rival:'Confronto registrado',enemy:0,gold:0,xp:0})).concat(match?[match]:[]):LA_LIGA.matches).map((m,i)=>{
   const outcome=played[i]?.won,done=typeof outcome==='boolean',open=!!run&&run.status==='active'&&i===played.length;
-  return `<article class="liga-match ${done?(outcome?'win':'lost'):open?'next':'locked'}"><div class="liga-match-index">${String(i+1).padStart(2,'0')}</div><div class="liga-match-main"><small>${esc(m.phase)}</small><strong>${esc(m.rival)}</strong><span>⚔ 5×5 · Rival NV ${m.enemy} · até ${fmt(m.gold)} Gold e ${fmt(m.xp)} XP na primeira vitória</span></div><span class="liga-match-status">${done?(outcome?'✓ VITÓRIA':'✕ DERROTA'):open?'PRÓXIMO':'AGUARDANDO'}</span></article>`;
+  return `<article class="liga-match ${done?(outcome?'win':'lost'):open?'next':'locked'}"><div class="liga-match-index">${String(i+1).padStart(2,'0')}</div><div class="liga-match-main"><small>${esc(m.phase)}</small><strong>${esc(m.rival)}</strong><span>⚔ 5×5 · Rival NV ${m.enemy} · ${m.gold>0?fmt(rewardScale2411(pr,m.gold))+' Gold e '+fmt(rewardScale2411(pr,m.xp))+' XP por vitória (nível atual)':'Recompensa histórica não registrada'}</span></div><span class="liga-match-status">${done?(outcome?'✓ VITÓRIA':'✕ DERROTA'):open?'PRÓXIMO':'AGUARDANDO'}</span></article>`;
  }).join('');
  return `${title('🏆 TORNEIOS · PRIMEIRO DEGRAU','La-Liga <span>Cup.</span>','Sua primeira competição. Monte um time com 5 personagens, treine e conquiste a classificação sem enfrentar adversários de elite logo no começo.')}
  <section class="liga-hero"><div class="liga-hero-text"><div class="overline">✦ TEMPORADA AURORA · COPA INICIANTE</div><h2>O caminho para os <em>grandes palcos.</em></h2><p>Oito equipes. Dois grupos. Três rodadas. Os dois melhores de cada grupo avançam para as semifinais e a grande final.</p><div class="liga-chips"><span>⚔ 5 × 5</span><span>NV 5+ · força limitada a 30</span><span>♛ Guilda fundada · 5 inscritos</span><span>🏆 1 troféu exclusivo</span><span>◉ Gold + XP</span></div></div><div class="liga-cup-approved"><img src="assets/trophies/laliga.png" alt="Troféu aprovado da La-Liga Cup"></div></section>
  <section class="liga-overview"><article><small>SEU PROGRESSO</small><strong>${played.length}/5</strong><span>Partidas disputadas</span></article><article><small>GRUPOS</small><strong>${victories}/3</strong><span>Vitórias na fase inicial</span></article><article><small>MAIOR CONQUISTA</small><strong>${medal}</strong><span>${l.championships} título(s) de campeão</span></article><article><small>TETO DE FORÇA</small><strong>NV 30</strong><span>Níveis acima são normalizados</span></article></section>
- ${ligaChampionship242(pr,run)}<section class="liga-two-col"><div class="liga-board"><div class="liga-heading"><span class="overline">⚔ CHAVE DA TEMPORADA</span><h2>Minha campanha</h2><p>A fase de grupos tem três jogos. As duas melhores guildas avançam (inscrições antigas seguem o critério de duas vitórias). Após encerrar, você pode tentar novamente. PCG e boxes por colocação: até cinco campanhas premiadas por dia. Prêmios antigos por etapa continuam únicos.</p></div><div class="liga-match-list">${slots}</div><div class="liga-actions">
+ ${ligaChampionship242(pr,run)}<section class="liga-two-col"><div class="liga-board"><div class="liga-heading"><span class="overline">⚔ CHAVE DA TEMPORADA</span><h2>Minha campanha</h2><p>A fase de grupos tem três jogos. As duas melhores guildas avançam (inscrições antigas seguem o critério de duas vitórias). Após encerrar, você pode tentar novamente. PCG e boxes por colocação: até cinco campanhas premiadas por dia. Gold e XP por vitória, inclusive em novas inscrições. Prêmios especiais seguem seus próprios limites.</p></div><div class="liga-match-list">${slots}</div><div class="liga-actions">
  ${!run?`<button class="solid-btn gold" data-action="liga-register" ${canEnter&&!busy?'':'disabled'}>${guildEligible?'🏆 Inscrever meu esquadrão':'🏆 Inscrever meus 5 titulares e entrar'}</button>`:
  run.status==='active'?`<button class="solid-btn gold" data-action="liga-fight" ${match&&!busy&&canEnter?'':'disabled'}>⚔ ${activeFight?'Duelo em andamento':!guildEligible?'Inscrever titulares e enfrentar rival':`Enfrentar ${esc(match?.rival||'próximo rival')}`}</button>`:
  `<button class="solid-btn gold" data-action="liga-register" ${canEnter&&!busy?'':'disabled'}>♻ ${guildEligible?'Nova inscrição · sem custo':'Inscrever titulares e entrar · grátis'}</button>`}
@@ -809,7 +809,7 @@ function recoverGold2413(pr){
    if(isTower&&(!Number.isSafeInteger(h.floor)||h.floor<1||h.floor>Number(tower?.floor)))continue;
    const key=isTower?'tower:'+h.floor:mode+':'+h.date+':'+(Number.isInteger(h.mission)?h.mission:'');
    let group=groups.get(key);if(!group){group={mode,rows:[],paid:0};groups.set(key,group);}
-   group.rows.push(h);group.paid=Math.max(group.paid,h.gold);
+   if(!group.rows.includes(h))group.rows.push(h);group.paid=Math.max(group.paid,h.gold);
   }
  }
  let total=0,count=0;
@@ -820,7 +820,7 @@ function recoverGold2413(pr){
   else if(g.paid!==0)continue;
   else if(g.mode==='journey'&&Number.isInteger(h.mission)&&pr.missions?.includes(h.mission)){base=MISSIONS[h.mission]?.gold||0;}
   else if(Object.hasOwn(C20_CUPS,g.mode))base=C20_CUPS[g.mode].gold;
-  else if(g.mode==='laliga')base=LA_LIGA.matches.find(m=>m.id===h.match)?.gold|| (h.match==='bronze'?65:0);
+  else if(g.mode==='laliga')base=LA_LIGA.matches.find(m=>m.id===h.match)?.gold|| (h.match==='bronze'?110:0);
   else if(g.mode==='pvp')base=75;
   else if(g.mode==='war'||cupDef23(g.mode))base=100;
   else if(g.mode==='ascension')base=75;
