@@ -952,3 +952,6 @@ img[src*="/k-tamayo_"][src$="_v02415.svg"]{
  object-position:center 30%!important;
  border-radius:10px;
 }
+
+/* V0.24.22 — horário diário comum, PC e mobile */
+.daily-reset2422{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 14px;margin:0 0 12px;padding:10px 12px;border:1px solid #42618a;border-radius:12px;background:#0c1932;color:#c4d7f4;font-size:12px;line-height:1.5;min-width:0}.daily-reset2422 strong{color:#ffe0a2}.daily-reset2422 span{overflow-wrap:anywhere}.daily-reset2422 b{font-variant-numeric:tabular-nums;color:#f3f6ff;white-space:nowrap}@media(max-width:600px){.daily-reset2422{align-items:flex-start;flex-direction:column;padding:9px 10px}}
