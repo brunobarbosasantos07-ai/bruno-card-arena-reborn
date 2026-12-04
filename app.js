@@ -1,6 +1,6 @@
 /* BRUNO CARD ARENA REBORN V0.16.2 — Elenco ativo apenas com 8 artes de evolução exclusivas. */
 'use strict';
-const VERSION='0.24.11';
+const VERSION='0.24.12';
 const PROFILE_CAP2411=1000;
 function rewardScale2411(pr,n){return Math.round(Math.max(0,n)*(1+Math.max(0,(pr?.playerLevel||5)-5)/50));}
 const Safety=window.BrunoSafety;

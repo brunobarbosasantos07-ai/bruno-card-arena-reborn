@@ -1,7 +1,7 @@
 {
-  "version": "0.24.11",
-  "baseCode": "0.24.10",
-  "status": "Correções de recompensas e cartas repetidas — candidato local",
+  "version": "0.24.12",
+  "baseCode": "0.24.11",
+  "status": "Layout responsivo mobile",
   "published": false,
   "newFeatures": [
     "Picks & Bans 5x5",
@@ -109,7 +109,8 @@
     "Troca de vinculação da nuvem sem apagar o save remoto anterior, com confirmação e checkpoint local.",
     "Comprovante de XP com nível e saldo antes/depois; seleção de retrato persistente na interface, prévia e proteção contra sobrescrita de outra aba.",
     "Carta livre mais forte selecionada automaticamente; cópia antiga preservada com XP; venda voluntária por Gold.",
-    "Recompensas de batalha crescentes por nível do perfil; Gold sem teto diário na Torre; recompensas normais em etapas repetidas; perfil até NV 1000."
+    "Recompensas de batalha crescentes por nível do perfil; Gold sem teto diário na Torre; recompensas normais em etapas repetidas; perfil até NV 1000.",
+    "Layout responsivo mobile, navegação por toque, duelos 5×5 proporcionais, áreas seguras e modais adaptáveis."
   ],
   "knownLimits": [
     "Sem multiplayer ou ranking global",
