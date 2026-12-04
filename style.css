@@ -938,3 +938,17 @@ img[src*="/yugioh/"][src$="_v02339.webp"]{object-fit:contain!important;object-po
  .nav2336-dropdown{max-height:50dvh}
  .auth-hero{min-height:0}
 }
+
+/* V0.24.16 — Tamayo: arte central sem faixas, preenchendo a moldura. */
+img[src*="/k-tamayo_"][src$="_v02415.svg"]{
+ object-fit:cover!important;
+ object-position:center 30%!important;
+}
+.hero-stage>.hero-main-portrait[src*="/k-tamayo_"]{
+ width:calc(100% - 30px)!important;
+ height:calc(100% - 56px)!important;
+ top:34px!important;
+ object-fit:cover!important;
+ object-position:center 30%!important;
+ border-radius:10px;
+}
