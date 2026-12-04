@@ -1,7 +1,7 @@
 {
-  "version": "0.24.52",
-  "baseCode": "0.24.51",
-  "status": "Correção urgente: fragmentos exclusivos por chefe",
+  "version": "0.24.53",
+  "baseCode": "0.24.52",
+  "status": "Ranked com composição variada por patente",
   "published": false,
   "newFeatures": [
     "Picks & Bans 5x5",
@@ -149,7 +149,8 @@
     "Sete Dungeons com cinco rivais da classe correspondente ao material (Elite a Nêmesis), níveis inicial, médio e máximo nos três duelos, sem redução de atributos por comparação com o jogador. Entradas, recompensas e regras das demais modalidades mantidas.",
     "Sete artes aprovadas de materiais de evolução, recortadas individualmente e exportadas em 512×512, com nomes exibidos pela interface, novos hashes de cache offline e ícones proporcionais maiores.",
     "Dungeons mantêm cinco inimigos da classe do material, com níveis inicial, 25% e 50% da faixa e redução de ATK/DEF/HP de 22%, 18% e 14%; velocidade reduzida em 10%, 7% e 4%. Ranked usa exclusivamente classe da patente atual e nível dentro da faixa, sem bônus de atributos por esquadrão. Pontos PR, entradas, recompensas e cartas do jogador preservados.",
-    "Saldo de fragmentos por personagem, recompensas e resgate isolados. Saldo universal anterior ou comprado separado e destinado manualmente, sem duplicar valores. Removido bônus de essências universais dos chefes. Gold, XP e custos mantidos."
+    "Saldo de fragmentos por personagem, recompensas e resgate isolados. Saldo universal anterior ou comprado separado e destinado manualmente, sem duplicar valores. Removido bônus de essências universais dos chefes. Gold, XP e custos mantidos.",
+    "Legend sorteia 0–2 Chaos, Chaos sorteia 0–2 Nêmesis, Nêmesis sorteia 3–5 Nêmesis (35%/50%/15%), restantes Chaos. Posições e níveis variados, apenas limites naturais de cada classe, sem bônus de atributos por time do jogador. Demais patentes, pontos PR, recompensas e Dungeons mantidos."
   ],
   "knownLimits": [
     "Sem multiplayer ou ranking global",

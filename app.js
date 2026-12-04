@@ -1,6 +1,6 @@
 /* BRUNO CARD ARENA REBORN V0.16.2 — Elenco ativo apenas com 8 artes de evolução exclusivas. */
 'use strict';
-const VERSION='0.24.52';
+const VERSION='0.24.53';
 const GUILD_EMBLEMS2427=Object.freeze([["mascara-lunar","Máscara Lunar"],["dualidade-sombria","Dualidade Sombria"],["trono-sombras","Trono das Sombras"],["olho-destino","Olho do Destino"],["dragao-dourado","Dragão Dourado"],["lobo-floresta","Lobo da Floresta"],["dragao-esferas","Dragão das Esferas"],["olho-arcano","Olho Arcano"],["duelos-eternos","Duelos Eternos"],["cristal-lunar","Cristal Lunar"],["vortice-azul","Vórtice Azul"],["lua-dourada","Lua Dourada"],["eclipse-duplo","Eclipse Duplo"],["espada-abismo","Espada do Abismo"],["olho-carmesim","Olho Carmesim"],["folha-carmesim","Folha Carmesim"],["dragao-imperial","Dragão Imperial"],["mascara-carmesim","Máscara Carmesim"],["sakura-lunar","Sakura Lunar"],["rei-sombras","Rei das Sombras"]].map(x=>Object.freeze(x)));
 // Dia de jogo: 09:00 de Brasília (UTC-03), equivalente a 12:00 UTC.
 function dailyKey2422(now=Date.now()){return new Date(Number(now)-43200000).toISOString().slice(0,10);}
@@ -606,11 +606,25 @@ function rankedView2442(){
  const pr=p(),r=rankedState2442(pr),i=rankIndex2442(r.points),row=RANK2442[i],next=RANK2442[i+1],ready=squad22(pr);
  const progress=next?Math.round((r.points-row[1])*100/(next[1]-row[1])):100;
 
- return title('⚔ RANKED COMPETITIVA','Arena <span>Rankeada.</span>','5×5 · IA com cartas da sua patente, nunca acima dela · classificação por PR')+`<section class="c20-panel rank2442-hero">${rankBadge2442(i)}<div><h2>${row[0]} · ${fmt(r.points)} PR</h2><p>Melhor patente: ${RANK2442[rankIndex2442(r.best)][0]} · ${r.wins}V / ${r.losses}D / ${r.draws}E</p><div class="meter"><i style="width:${progress}%"></i></div><p>${next?fmt(next[1]-r.points)+' PR para '+next[0]:'Patente máxima · continue disputando o Top'}</p><p>Vitória +${row[3]} PR · derrota −${row[4]} PR · sem abates −${row[4]+3} PR · empate 0. Diamantes por vitória: 2 (até 15 por dia).</p></div><button class="solid-btn gold" data-action="rank2442-play" ${!ready||busy22()?'disabled':''}>⚔ Buscar duelo rankeado</button><button class="solid-btn muted" data-action="tab" data-tab="squad">Escolher time</button></section><section class="c20-panel"><h2>Patentes e prêmios únicos</h2><p>A primeira promoção concede uma carta da classe alcançada, Gold e diamantes. Cair e subir novamente não repete o prêmio. Comum é a patente inicial.</p><div class="rank2442-grid">${RANK2442.map((v,n)=>`<article class="rank2442-card ${n===i?'current':''}">${rankBadge2442(n)}<strong>${v[0]}</strong><small>${fmt(v[1])} PR</small><small>+${v[3]} / −${v[4]} · sem abates −${v[4]+3} PR</small><small>${n===0?'Patente inicial':r.claimed[n]?'✓ Prêmio recebido':v[5]+' 💎 · carta '+v[0]+' · '+fmt(n*250)+' Gold'}</small></article>`).join('')}</div></section><section class="c20-panel" data-global-ranking="ranked">${window.BrunoCloud?.rankingMarkup?.("ranked")||"<p>Top global indisponível offline.</p>"}</section>${rankedLocalMarkup2447()}<section class="c20-panel"><h2>Últimos duelos</h2>${r.history.map(x=>`<p>${x.won?'Vitória':x.tied?'Empate':'Derrota'} · ${x.delta>=0?'+':''}${x.delta} PR · ${x.points} PR${x.zeroKO?' · sem abates':''} · ${x.gems||0} 💎</p>`).join('')||'<p>Nenhum duelo ainda.</p>'}</section>`;
+ return title('⚔ RANKED COMPETITIVA','Arena <span>Rankeada.</span>','5×5 · IA com composição equilibrada por patente · classificação por PR')+`<section class="c20-panel rank2442-hero">${rankBadge2442(i)}<div><h2>${row[0]} · ${fmt(r.points)} PR</h2><p>Melhor patente: ${RANK2442[rankIndex2442(r.best)][0]} · ${r.wins}V / ${r.losses}D / ${r.draws}E</p><div class="meter"><i style="width:${progress}%"></i></div><p>${next?fmt(next[1]-r.points)+' PR para '+next[0]:'Patente máxima · continue disputando o Top'}</p><p>Vitória +${row[3]} PR · derrota −${row[4]} PR · sem abates −${row[4]+3} PR · empate 0. Diamantes por vitória: 2 (até 15 por dia).</p><p>${i===5?'Rivais Legend com até 2 cartas Chaos.':i===6?'Rivais Chaos com até 2 cartas Nêmesis.':i===7?'Rivais com 3 a 5 cartas Nêmesis; as demais são Chaos.':'Rivais da mesma classe da sua patente.'} Níveis variados dentro da classe de cada carta.</p></div><button class="solid-btn gold" data-action="rank2442-play" ${!ready||busy22()?'disabled':''}>⚔ Buscar duelo rankeado</button><button class="solid-btn muted" data-action="tab" data-tab="squad">Escolher time</button></section><section class="c20-panel"><h2>Patentes e prêmios únicos</h2><p>A primeira promoção concede uma carta da classe alcançada, Gold e diamantes. Cair e subir novamente não repete o prêmio. Comum é a patente inicial.</p><div class="rank2442-grid">${RANK2442.map((v,n)=>`<article class="rank2442-card ${n===i?'current':''}">${rankBadge2442(n)}<strong>${v[0]}</strong><small>${fmt(v[1])} PR</small><small>+${v[3]} / −${v[4]} · sem abates −${v[4]+3} PR</small><small>${n===0?'Patente inicial':r.claimed[n]?'✓ Prêmio recebido':v[5]+' 💎 · carta '+v[0]+' · '+fmt(n*250)+' Gold'}</small></article>`).join('')}</div></section><section class="c20-panel" data-global-ranking="ranked">${window.BrunoCloud?.rankingMarkup?.("ranked")||"<p>Top global indisponível offline.</p>"}</section>${rankedLocalMarkup2447()}<section class="c20-panel"><h2>Últimos duelos</h2>${r.history.map(x=>`<p>${x.won?'Vitória':x.tied?'Empate':'Derrota'} · ${x.delta>=0?'+':''}${x.delta} PR · ${x.points} PR${x.zeroKO?' · sem abates':''} · ${x.gems||0} 💎</p>`).join('')||'<p>Nenhum duelo ainda.</p>'}</section>`;
+}
+function rankedStages2453(i){
+ const stage=Math.max(0,Math.min(7,Math.floor(Number(i)||0))),stages=Array(5).fill(stage);
+ if(stage===5||stage===6){
+  const n=randomIndex(3);
+  for(let j=0;j<n;j++)stages[j]=stage+1;
+ }else if(stage===7){
+  const roll=randomIndex(100),n=roll<35?3:roll<85?4:5;
+  for(let j=n;j<5;j++)stages[j]=6;
+ }
+ for(let j=stages.length-1;j>0;j--){const k=randomIndex(j+1);[stages[j],stages[k]]=[stages[k],stages[j]];}
+ return stages;
 }
 function rankedOpponent24451(i,allies){
  const stage=Math.max(0,Math.min(7,Math.floor(Number(i)||0))),st=STAGES[stage],median=median20(allies.map(u=>u.level));
- return {stage,level:Math.min(st.max,Math.max(st.min,Math.round(median*(.88+stage*.015)))),scale:[.90,.93,.95,.96,.97,.98,.99,1][stage]};
+ // Cada carta respeita apenas sua faixa natural de evolução, não o teto da patente do jogador.
+ const variation=randomIndex(11)-5;
+ return {stage,level:Math.min(st.max,Math.max(st.min,Math.round(median*(.88+stage*.015))+variation)),scale:[.90,.93,.95,.96,.97,.98,.99,1][stage]};
 }
 function startRanked2442(){
  const pr=p();if(busy22()||!squad22(pr))return notify('Monte cinco titulares e finalize o duelo atual.');
@@ -618,11 +632,11 @@ function startRanked2442(){
  const rival=aiTeams2319()[randomIndex(aiTeams2319().length)],pool=rival.roster.map(id=>HERO_BY_ID[id]).filter(Boolean),chosen=[];
  for(const role of ['tanque','atacante','assassino','arqueiro','healer']){const options=pool.filter(h=>ROLE_ID(h.role)===role&&!chosen.includes(h));const h=options.length?options[randomIndex(options.length)]:pool.find(h=>!chosen.includes(h));if(h)chosen.push(h);}
  if(chosen.length!==5)return notify('Rival indisponível.');
- const {stage:rivalStage,level:lv,scale}=rankedOpponent24451(i,allies);
- const foes=chosen.map(h=>{const u=scaledUnit20(h,rivalStage,lv,scale);u.stats.hp=u.max;return u;});
- // A patente atual limita a classe e o nível dos rivais; nenhum bônus de poder pelo esquadrão do jogador.
+ const stages=rankedStages2453(i);
+ const foes=chosen.map((h,j)=>{const {stage,level,scale}=rankedOpponent24451(stages[j],allies);const u=scaledUnit20(h,stage,level,scale);u.stats.hp=u.max;return u;});
+ // Composição variada por patente, sem multiplicador de poder pelo esquadrão do jogador.
  for(const u of [...allies,...foes])u.fairCup2441=true;
- startCompetitiveFight20('training','patente fixa',allies,foes,{ranked2442:true,rankStart2442:i,rankPoints2442:r.points,rankOwner2442:logged,label20:'Ranked · '+row[0],rival2319:rival.name,difficulty2319:row[0]});
+ startCompetitiveFight20('training','composição variada',allies,foes,{ranked2442:true,rankStart2442:i,rankPoints2442:r.points,rankOwner2442:logged,label20:'Ranked · '+row[0],rival2319:rival.name,difficulty2319:row[0]});
 }
 function rankedPromote2442(pr,r){
  const rewards=[];for(let i=1;i<=rankIndex2442(r.points);i++){
