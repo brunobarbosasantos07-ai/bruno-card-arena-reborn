@@ -2,7 +2,7 @@
 (()=>{
 'use strict';
 const PREFIX='bruno_cloud_v1_',bridge=window.BrunoCloudBridge,panel=document.getElementById('bruno-cloud');
-if(!bridge||!panel)return;
+if(!panel)return;if(!bridge||!window.BrunoBootReady){const st=panel.querySelector('[data-cloud-status]'),dt=panel.querySelector('[data-cloud-detail]');if(st)st.textContent='Jogo não inicializado';if(dt)dt.textContent='Acesse a versão de recuperação sem apagar os dados locais.';return;}
 const supported=location.protocol==='https:'&&location.hostname==='bruno-card-arena-reborn.pages.dev';
 const $=s=>panel.querySelector(s),status=$('[data-cloud-status]'),detail=$('[data-cloud-detail]'),buttons=$('[data-cloud-actions]');
 let running=false,timer=null,conflict=null,lastUser='',message='', lastStatus='';

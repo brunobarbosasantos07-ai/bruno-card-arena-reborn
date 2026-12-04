@@ -1,6 +1,6 @@
-/* Bruno Reborn 0.24.36: shell atômico, recursos por hash, sem tocar nos saves. */
+/* Bruno Reborn 0.24.37: shell atômico, recursos por hash, sem tocar nos saves. */
 'use strict';
-const VERSION='0.24.36';
+const VERSION='0.24.37';
 const SHELL='bruno-reborn-mobile-shell-'+VERSION;
 const ASSET_CACHE='bruno-reborn-mobile-assets-v1';
 const root=new URL('./',self.location.href);
@@ -47,7 +47,7 @@ async function getAsset(req,a){
 }
 self.addEventListener('fetch',e=>{
  const req=e.request,u=new URL(req.url);if(req.method!=='GET'||u.origin!==root.origin||!u.pathname.startsWith(root.pathname))return;
- if(req.mode==='navigate'&&(u.pathname===root.pathname||u.pathname===new URL('index.html',root).pathname)){
+ if(req.mode==='navigate'&&!u.searchParams.has('boot')&&(u.pathname===root.pathname||u.pathname===new URL('index.html',root).pathname)){
   e.respondWith((async()=>{const c=await caches.open(SHELL);return await c.match(abs('./'))||fetch(req);})());return;
  }
  const a=assets.get(u.pathname);if(a){e.respondWith(getAsset(req,a));return;}
