@@ -1,6 +1,6 @@
 /* BRUNO CARD ARENA REBORN V0.16.2 — Elenco ativo apenas com 8 artes de evolução exclusivas. */
 'use strict';
-const VERSION='0.24.40';
+const VERSION='0.24.41';
 const GUILD_EMBLEMS2427=Object.freeze([["mascara-lunar","Máscara Lunar"],["dualidade-sombria","Dualidade Sombria"],["trono-sombras","Trono das Sombras"],["olho-destino","Olho do Destino"],["dragao-dourado","Dragão Dourado"],["lobo-floresta","Lobo da Floresta"],["dragao-esferas","Dragão das Esferas"],["olho-arcano","Olho Arcano"],["duelos-eternos","Duelos Eternos"],["cristal-lunar","Cristal Lunar"],["vortice-azul","Vórtice Azul"],["lua-dourada","Lua Dourada"],["eclipse-duplo","Eclipse Duplo"],["espada-abismo","Espada do Abismo"],["olho-carmesim","Olho Carmesim"],["folha-carmesim","Folha Carmesim"],["dragao-imperial","Dragão Imperial"],["mascara-carmesim","Máscara Carmesim"],["sakura-lunar","Sakura Lunar"],["rei-sombras","Rei das Sombras"]].map(x=>Object.freeze(x)));
 // Dia de jogo: 09:00 de Brasília (UTC-03), equivalente a 12:00 UTC.
 function dailyKey2422(now=Date.now()){return new Date(Number(now)-43200000).toISOString().slice(0,10);}
@@ -1182,8 +1182,11 @@ function makeTurnOrder(f){return [...f.allies,...f.foes].filter(u=>u.hp>0).sort(
 function living(a){return a.filter(x=>x.hp>0)}
 function dealDamage(attacker,target,raw,opts={}){
  const defense=target.stats.def*(1-debuffVal24(target,'def'));
- let dmg=Math.max(1,Math.round(raw*counter20(attacker,target)*(1-defense/(defense+2800))*(target.marked?1.20:1)*(1-buffVal24(target,'resist'))*(1-(opts.pierce?0:buffVal24(target,'guard')))));
- if(target.shield>0&&!opts.pierce){const block=Math.min(target.shield,dmg);target.shield-=block;dmg-=block}
+ const fair=!!(attacker.fairCup2441&&target.fairCup2441);
+ const mitigation=fair?Math.max(.55,1-defense/(defense+Math.max(2800,attacker.stats.atk*2))):1-defense/(defense+2800);
+ const resist=(1-buffVal24(target,'resist'))*(1-(opts.pierce?0:buffVal24(target,'guard')));
+ let dmg=Math.max(1,Math.round(raw*counter20(attacker,target)*mitigation*(target.marked?1.20:1)*(fair?Math.max(.55,resist)*1.25:resist)));
+ if(target.shield>0&&!opts.pierce){const block=Math.min(target.shield,fair?Math.floor(dmg*.65):dmg);target.shield-=block;dmg-=block}
  target.hp=Math.max(0,target.hp-dmg);
  if(dmg>0&&target.hp>0&&buffVal24(attacker,'breakDef'))debuff24(target,'def',buffVal24(attacker,'breakDef'),2);
  if(target.hp<=0){target.buff24=null;target.debuffs24={};}
@@ -1257,7 +1260,7 @@ function strike(unit,f){
   role==='arqueiro'?targets.slice().sort((a,b)=>b.stats.atk-a.stats.atk)[0]:
   targets[Math.floor(Math.random()*targets.length)]
  );
- const heal=(ally,amount)=>{const before=ally.hp;ally.hp=Math.min(ally.max,ally.hp+Math.round(amount*Math.max(.35,1-Math.max(0,f.round-15)*.025)));return ally.hp-before};
+ const heal=(ally,amount)=>{const before=ally.hp;const tuned=unit.fairCup2441?amount*(unit.side==='foe'?.62:.80):amount;ally.hp=Math.min(ally.max,ally.hp+Math.round(tuned*Math.max(.35,1-Math.max(0,f.round-15)*.025)));return ally.hp-before};
  const splash=(foe,amount,pierce=false)=>{const d=dealDamage(unit,foe,amount*(1+buffVal24(unit,'element')),{pierce});if(foe===target&&d>0&&buffVal24(unit,'splash')){const index=opp.indexOf(foe);for(const adjacent of [opp[index-1],opp[index+1]])if(adjacent?.hp>0)dealDamage(unit,adjacent,amount*buffVal24(unit,'splash'));}return d;};
  if(ult){
   impactKind=unit.id;unit.energy=0;
@@ -1293,6 +1296,7 @@ function strike(unit,f){
  if(buffEvent.activated)text='✦ '+buffDef24(unit).name+' ativado! · '+text;
  if(buffEvent.healed)text+=' · Regeneração +'+fmt(buffEvent.healed)+' HP';
  buffEndAction24(unit);
+ if(unit.fairCup2441)for(const u of [...f.allies,...f.foes])u.shield=Math.min(u.shield,Math.round(u.max*(u.side==='foe'?.15:.22)));
  if(target.hp<=0&&!text.includes('ressuscitou'))text+=` ${target.h.name} caiu!`;
  f.effect={special:ult,healing:effectHeal,text,unit:unit.id,kind:impactKind};
  const fxTargets=[];for(const old of fxBefore){const u=old.u,side=f.allies.includes(u)?'ally':'foe',index=(side==='ally'?f.allies:f.foes).indexOf(u),delta=u.hp-old.hp,shield=(u.shield||0)-old.shield;if(delta)fxTargets.push({side,index,kind:delta>0?'heal':'damage',amount:Math.abs(delta),critical:delta<0&&u===criticalTarget});if(shield>0)fxTargets.push({side,index,kind:'shield',amount:shield});if(old.shield>0&&u.shield<=0)fxTargets.push({side,index,kind:'shieldBreak',amount:0});if(old.hp>0&&u.hp<=0)fxTargets.push({side,index,kind:'ko',amount:0});}if(buffEvent.activated)fxTargets.push({side:unit.side,index:side.indexOf(unit),kind:'buff',amount:0});f.fx24={heroId:unit.id,side:unit.side,index:(unit.side==='ally'?f.allies:f.foes).indexOf(unit),theme:ArenaFX24.theme(unit.id,role,elementFX2342(unit.id)),special:ult,targets:fxTargets,seq:(f.fx24?.seq||0)+1};
@@ -1636,7 +1640,35 @@ function draftMove20(id){const d=draft20;if(!d||d.owner!==logged||!draftChoices2
 function launchDraft20(d){if(d.mode==='ascension')return ascLaunch2332(d);if(d.mode==='war')return launchWar2330(d);const pr=p(),s=compState20(pr);if(!ready20(pr,d.mode)||d.season!==s.season||d.ally.some(id=>!pr.guild.roster.includes(id))||d.mode!=='training'&&(!cupEligible20(pr,d.mode)||s.runs[d.mode]?.status!=='active'||s.runs[d.mode].results.length!==d.round)){cancelDraft20();render();return notify('A inscrição mudou. Inicie outro draft.');}
  const allies=d.picksAlly.map(id=>makeUnit(HERO_BY_ID[id],pr.heroes[id].stage,pr.heroes[id].level,'ally'));const lv=median20(allies.map(u=>u.level)),rank=median20(allies.map(u=>u.stage)),scale=d.mode==='training'?1:C20_CUPS[d.mode].scale+(s.runs[d.mode]?.g243?phaseScale243(s.runs[d.mode].g243):d.round)*.025;
  const rival=d.rival2319,foes=d.picksFoe.map(id=>{const x=rival?.progress?.[id];return x?scaledUnit20(HERO_BY_ID[id],x.stage,x.level,1):scaledUnit20(HERO_BY_ID[id],Math.min(stage20(lv),rank),lv,d.mode==='training'?(rival?.scale||scale):1)});if(d.mode!=='training')challengeBalance2435(allies,foes,d.mode,s.runs[d.mode]?.g243?.phase||'group',rival?.name);cancelDraft20();startCompetitiveFight20(d.mode,d.style,allies,foes,{season:d.season,round20:d.round,bans20:[...d.bannedAlly,...d.bannedFoe],rival2319:rival?.name,difficulty2319:rival?.difficulty,...(s.runs[d.mode]?.g243?{label20:C20_CUPS[d.mode].name+' · '+phaseLabel243(s.runs[d.mode].g243)+' · '+rival.name}:{})});}
-function challengeBalance2435(allies,foes,mode,phase,name=''){const base=({laliga:1.02,blast:1.10,beat:1.15,seletiva:1.20,major:1.26,war:1.15,ascension:1.10,cup23:1.12})[mode]||1.10;const seed=[...String(name||'')].reduce((n,c)=>n+c.charCodeAt(0),0)%5;const target=base+seed*.025+({playin:.03,quarter:.04,semi:.08,final:.12,bronze:.04}[phase]||0);const strength=u=>Math.sqrt(Math.max(1,u.stats.atk)*Math.max(1,u.stats.def))*Math.sqrt(Math.max(1,u.max));const a=allies.reduce((n,u)=>n+strength(u),0),b=foes.reduce((n,u)=>n+strength(u),0);const k=Math.max(.55,Math.min(2.6,Math.pow(a/Math.max(1,b),2/3)*target));for(const u of foes){u.stats.atk=Math.max(1,Math.round(u.stats.atk*k));u.stats.def=Math.max(1,Math.round(u.stats.def*k));u.hp=u.max=Math.max(1,Math.round(u.max*k));}return k;}
+// V0.24.41 — dificuldade por campeonato; nunca infla o inimigo para anular a evolução.
+const CHAMP_BALANCE2441=Object.freeze({
+ laliga:{cap:80,ratio:.69},blast:{cap:100,ratio:.75},beat:{cap:150,ratio:.81},
+ seletiva:{cap:180,ratio:.86},major:{cap:200,ratio:.91},war:{cap:200,ratio:.85},
+ ascension:{cap:200,ratio:.80},cup23:{cap:180,ratio:.78}
+});
+function challengeBalance2435(allies,foes,mode,phase,name=''){
+ const cfg=CHAMP_BALANCE2441[mode]||CHAMP_BALANCE2441.cup23;
+ const phaseBonus=({playin:.015,quarter:.02,semi:.04,final:.07,bronze:.02})[phase]||0;
+ const variation=([...String(name||'')].reduce((n,c)=>n+c.charCodeAt(0),0)%5)*.012;
+ const target=Math.min(.995,cfg.ratio+phaseBonus+variation);
+ const levelCap=Math.min(cfg.cap,Math.max(5,Math.round(median20(allies.map(u=>u.level)))));
+ for(const u of allies)u.fairCup2441=true;
+ for(const u of foes){
+  const lv=Math.min(u.level,levelCap),rank=Math.min(u.stage,stage20(lv));
+  const natural=statsFor(u.h,rank,lv);
+  u.stage=rank;u.level=lv;
+  for(const key of ['atk','def','spd'])u.stats[key]=Math.max(1,Math.min(u.stats[key],natural[key]));
+  u.max=u.hp=u.stats.hp=Math.max(1,Math.min(u.max,natural.hp));
+  u.fairCup2441=true;
+ }
+ const avg=(team,key)=>team.reduce((n,u)=>n+(key==='hp'?u.max:u.stats[key]),0)/Math.max(1,team.length);
+ for(const key of ['atk','def','hp','spd']){
+  const ratio=key==='def'?target*.90:key==='hp'?target*.96:key==='spd'?Math.min(1,target+.13):target;
+  const k=Math.min(1,avg(allies,key)*ratio/Math.max(1,avg(foes,key)));
+  for(const u of foes){if(key==='hp'){u.max=u.hp=u.stats.hp=Math.max(1,Math.floor(u.max*k));}else u.stats[key]=Math.max(1,Math.floor(u.stats[key]*k));}
+ }
+ return target;
+}
 function scaledUnit20(h,rank,lv,scale){const u=makeUnit(h,rank,lv,'foe');u.stats.atk=Math.round(u.stats.atk*scale);u.stats.def=Math.round(u.stats.def*scale);u.hp=u.max=Math.round(u.max*scale);return u;}
 function startCompetitiveFight20(mode,style,allies,foes,meta={}){applySynergy20(allies,foes);ui.fight={status:'running',paused:false,mission:null,tournament:null,mode20:mode,label20:mode==='training'?'Arena PvP · '+(meta.rival2319||'Treino'):mode==='boss'?'Evento de chefe':mode==='war'?'Guerra dos Universos':mode==='ascension'?'Arena da Ascensão':C20_CUPS[mode].name,ai20:style,allies,foes,round:1,turn:0,order:[],log:[(mode==='boss'?'Evento iniciado. ':'Draft encerrado. ')+[...synergy20(allies.map(x=>x.id)).names].join(' · ')],effect:null,won:false,gold:0,xp:0,revived:[],...meta};ui.tab='arena';render();scheduleFight();}
 function recruitReward20(pr,origin){if(origin==='duel')return ''; // recrutamento pela box temática, nunca direto por título
