@@ -1,6 +1,6 @@
 /* BRUNO CARD ARENA REBORN V0.16.2 — Elenco ativo apenas com 8 artes de evolução exclusivas. */
 'use strict';
-const VERSION='0.24.18';
+const VERSION='0.24.19';
 const PROFILE_CAP2411=1000;
 function rewardScale2411(pr,n){return Math.round(Math.max(0,n)*(1+Math.max(0,(pr?.playerLevel||5)-5)/50));}
 const Safety=window.BrunoSafety;
@@ -852,12 +852,53 @@ function recoverGold2413(pr){
   for(const row of g.rows){row.goldBeforeRecovery2413=row.gold;row.goldRecovered2413=amount;row.gold=g.paid+amount;}
   ledger[key]=amount;total+=amount;count++;
  }
- if(total){pr.gold=(Number(pr.gold)||0)+total;pr.goldRecovery2413={entries:ledger,total:(Number(old?.total)||0)+total,count:(Number(old?.count)||0)+count,lastAmount:total,lastCount:count,at:new Date().toISOString()};}
+ if(total){const goldBefore=pr.gold;pr.gold+=total;pr.goldRecovery2413={entries:ledger,total:(Number(old?.total)||0)+total,count:(Number(old?.count)||0)+count,lastAmount:total,lastCount:count,at:new Date().toISOString(),goldBefore,goldAfter:pr.gold};}
  return total;
 }
-function applyGoldRecovery2413(){if(!logged||isAdmin()||window.BrunoCloud?.busySync?.()||ui.fight?.status==='running')return 0;const pr=data.profiles[logged];if(!pr)return 0;const before=JSON.parse(JSON.stringify(pr));let amount;try{amount=recoverGold2413(pr);}catch{data.profiles[logged]=before;return 0;}if(!amount)return 0;if(!save()){data.profiles[logged]=before;return 0;}notify('Gold recuperado de vitórias anteriores: +'+fmt(amount)+' Gold.');return amount;}
-function goldRecoveryMarkup2413(pr){const r=pr.goldRecovery2413;return r?.total>0?`<section class="c20-panel"><h3>✦ Gold recuperado</h3><p>+${fmt(r.total)} Gold de ${fmt(r.count)} recompensas antigas corrigidas. Último crédito: +${fmt(r.lastAmount)} Gold. Já incluído no saldo; não é necessário resgatar.</p></section>`:'';}
-function render(){applyGoldRecovery2413();window.BrunoCloud?.changedUser();applyVisual2337();kameReset2322();if(!logged){app.innerHTML=authView()+toastHolder();return}if(!p().completedIntro){app.innerHTML=onboardingView()+toastHolder();return}const views={home:homeView,profile:profileView232,heroes:heroView,catalog:catalogView,squad:squadView,guild:guildView,campaign:campaignView,campaignHub:campaignHub2343,firstJourney:firstJourney2343,duels:duelsHub2343,pvp:pvpHub2343,freePvp:freePvp2343,guildPvp:()=>pvpView2319(p()),invitePvp:invitePvp2343,warDetail:warDetail2343,bossDetail:bossDetail2343,ascDetail:ascDetail2343,circuit:circuit2343,tower:towerView2319,arena:arenaView,liga:ligaView,tournaments:tournamentsView,competitive:competitiveView,events:eventsView2332,shop:shopHub24,recruit:recruitment24,boxes:boxes24,essenceShop:essenceShop24,trade:trade24,inventory:()=>inventoryView211()+copyView24(p()),dungeons:dungeonsView22,shenlong:cupsView23,cups:cupsView23,security:securityView};app.innerHTML=header()+`<div class="app-layout ${ui.tab==='home'?'layout-home':''}">${ui.tab==='home'?'':sidebar()}<main class="main-content visual-page2337 page-${esc(ui.tab)}">${back2343()}${ui.tab==='home'||ui.tab==='tower'?goldRecoveryMarkup2413(p()):''}${(views[ui.tab]||homeView)()}${rewardMarkup2337()}</main></div>`+footer()+(ui.modal==='backup'?backupView():ui.modal==='recycle245'?recycleModal245():'')+toastHolder()+`<input type="file" id="backupUpload" accept=".json,application/json" hidden>`+kameMarkup2322();if(KAME2322.open)kameFocus2322(false);updateCountdown2337();if(ui.tab==='arena'&&ui.fight?.status==='finished'&&!ui.fight.finishFxShown24&&ui.fight.fx24){const host=document.getElementById('liveCombat');if(host){ui.fight.finishFxShown24=true;ArenaFX24.fire(host,{...ui.fight.fx24,silent:true});}}}
+function applyGoldRecovery2413(){if(!walletReady2419())return 0;const pr=data.profiles[logged];if(!pr)return 0;const before=JSON.parse(JSON.stringify(pr));let amount;try{amount=recoverGold2413(pr);}catch{data.profiles[logged]=before;return 0;}if(!amount)return 0;if(!save()){data.profiles[logged]=before;return 0;}notify('Gold recuperado de vitórias anteriores: +'+fmt(amount)+' Gold.');return amount;}
+function walletReady2419(){
+ if(!logged||isAdmin()||busy22()||ui.modal||profileEditing2410()||window.BrunoCloud?.busySync?.())return false;
+ // Contas vinculadas devem conferir a versão remota antes de um crédito automático.
+ try{if(localStorage.getItem('bruno_cloud_v1_'+logged)&&!window.BrunoCloud?.walletReady?.())return false;}catch{return false;}
+ return true;
+}
+function walletEligible2419(pr){
+ if(!pr||pr.isAdmin||typeof pr.name!=='string'||typeof pr.created!=='string')return false;
+ const name=pr.name.toLowerCase();
+ // Identificadores derivados do backup autorizado; sem nome, senha ou chave publicados.
+ return Safety.checksum([name,pr.created])==='fnv1a32:9e42141d'&&Safety.checksum([pr.created,name,'wallet-support-2419'])==='fnv1a32:d1a6a71f';
+}
+function walletSupportCredit2419(pr){
+ if(!walletEligible2419(pr)||!Number.isSafeInteger(pr.gold)||pr.gold<0)return false;
+ const e=economy24(pr),prior=pr.walletSupport2419||{},history=pr.goldRecovery2413;
+ // Atendimento individual: compensação declarada, não uma reconstrução de compras antigas.
+ const gold=!prior.gold&&history?.total>=1335&&history?.count>=13&&pr.gold<=Number.MAX_SAFE_INTEGER-1335?1335:0;
+ const essence=!prior.essence&&e.essence<=1000000-1200?1200:0;
+ if(!gold&&!essence)return false;
+ const now=new Date().toISOString(),receipt={...prior};
+ if(gold){receipt.gold={amount:gold,before:pr.gold,after:pr.gold+gold,at:now};pr.gold+=gold;}
+ if(essence){receipt.essence={amount:essence,before:e.essence,after:e.essence+essence,at:now};e.essence+=essence;}
+ pr.walletSupport2419=receipt;
+ return {gold,essence};
+}
+function applyWalletSupport2419(){
+ if(!walletReady2419())return false;
+ const pr=data.profiles[logged];if(!walletEligible2419(pr))return false;
+ const before=JSON.parse(JSON.stringify(pr));let amount;
+ try{amount=walletSupportCredit2419(pr);}catch{data.profiles[logged]=before;return false;}
+ if(!amount)return false;
+ if(!save()){data.profiles[logged]=before;return false;}
+ notify('Compensação de suporte salva: '+(amount.gold?'+'+fmt(amount.gold)+' Gold. ':'')+(amount.essence?'+'+fmt(amount.essence)+' essências universais.':''));
+ return true;
+}
+function walletSupportMarkup2419(pr){
+ if(!walletEligible2419(pr))return '';
+ const r=pr.walletSupport2419||{},e=economy24(pr);
+ const line=(v,name)=>v?'<p><strong>+'+fmt(v.amount)+' '+name+'</strong> · saldo no momento do crédito: '+fmt(v.before)+' → '+fmt(v.after)+' · '+esc(new Date(v.at).toLocaleString('pt-BR'))+'</p>':'<p>'+name+': compensação pendente. Confira a sincronização da nuvem e o histórico.</p>';
+ return '<section class="c20-panel"><h3>✦ Compensação de suporte · V'+VERSION+'</h3>'+line(r.gold,'Gold')+line(r.essence,'essências universais')+'<p>Saldo atual: '+fmt(pr.gold)+' Gold · '+fmt(e.essence)+' essências universais. Os saldos do crédito são históricos e podem mudar ao jogar ou comprar. Créditos únicos registrados no save.</p></section>';
+}
+function goldRecoveryMarkup2413(pr){const r=pr.goldRecovery2413;return r?.total>0?`<section class="c20-panel"><h3>✦ Histórico de Gold recuperado</h3><p>+${fmt(r.total)} Gold de ${fmt(r.count)} recompensas antigas corrigidas. Último registro: +${fmt(r.lastAmount)} Gold.</p><p>${Number.isSafeInteger(r.goldBefore)&&Number.isSafeInteger(r.goldAfter)?'Saldo no último crédito: '+fmt(r.goldBefore)+' → '+fmt(r.goldAfter):'Registro de versão antiga sem comprovante de saldo antes e depois.'} Saldo atual: ${fmt(pr.gold)} Gold.</p></section>`:'';}
+function render(){applyGoldRecovery2413();applyWalletSupport2419();window.BrunoCloud?.changedUser();applyVisual2337();kameReset2322();if(!logged){app.innerHTML=authView()+toastHolder();return}if(!p().completedIntro){app.innerHTML=onboardingView()+toastHolder();return}const views={home:homeView,profile:profileView232,heroes:heroView,catalog:catalogView,squad:squadView,guild:guildView,campaign:campaignView,campaignHub:campaignHub2343,firstJourney:firstJourney2343,duels:duelsHub2343,pvp:pvpHub2343,freePvp:freePvp2343,guildPvp:()=>pvpView2319(p()),invitePvp:invitePvp2343,warDetail:warDetail2343,bossDetail:bossDetail2343,ascDetail:ascDetail2343,circuit:circuit2343,tower:towerView2319,arena:arenaView,liga:ligaView,tournaments:tournamentsView,competitive:competitiveView,events:eventsView2332,shop:shopHub24,recruit:recruitment24,boxes:boxes24,essenceShop:essenceShop24,trade:trade24,inventory:()=>inventoryView211()+copyView24(p()),dungeons:dungeonsView22,shenlong:cupsView23,cups:cupsView23,security:securityView};app.innerHTML=header()+`<div class="app-layout ${ui.tab==='home'?'layout-home':''}">${ui.tab==='home'?'':sidebar()}<main class="main-content visual-page2337 page-${esc(ui.tab)}">${back2343()}${ui.tab==='home'||ui.tab==='tower'?goldRecoveryMarkup2413(p()):''}${['home','tower','essenceShop','inventory','shop'].includes(ui.tab)?walletSupportMarkup2419(p()):''}${(views[ui.tab]||homeView)()}${rewardMarkup2337()}</main></div>`+footer()+(ui.modal==='backup'?backupView():ui.modal==='recycle245'?recycleModal245():'')+toastHolder()+`<input type="file" id="backupUpload" accept=".json,application/json" hidden>`+kameMarkup2322();if(KAME2322.open)kameFocus2322(false);updateCountdown2337();if(ui.tab==='arena'&&ui.fight?.status==='finished'&&!ui.fight.finishFxShown24&&ui.fight.fx24){const host=document.getElementById('liveCombat');if(host){ui.fight.finishFxShown24=true;ArenaFX24.fire(host,{...ui.fight.fx24,silent:true});}}}
 function toastHolder(){return `<div class="toast ${ui.toast?'show':''}" id="toast" role="status">${esc(ui.toast||'')}</div>`}
 async function hashPassword(pwd,salt,method='pbkdf2'){if(method==='pbkdf2'&&typeof crypto!=='undefined'&&crypto.subtle){const key=await crypto.subtle.importKey('raw',new TextEncoder().encode(pwd),'PBKDF2',false,['deriveBits']);const bits=await crypto.subtle.deriveBits({name:'PBKDF2',salt:Uint8Array.from(salt.match(/.{2}/g).map(x=>parseInt(x,16))),iterations:125000,hash:'SHA-256'},key,256);return [...new Uint8Array(bits)].map(x=>x.toString(16).padStart(2,'0')).join('')}
 // Fallback *apenas de protótipo* para conexões HTTP da LAN e file://. Não oferece proteção de conta online.
@@ -1966,7 +2007,7 @@ function knockoutMarkup243(g,info,match,name){const major=g.id==='major',b=g.bra
 
 /* Bridge cloud: only the active regular profile; never the local auth database. */
 window.BrunoCloudBridge={
- recoverGold(){if(applyGoldRecovery2413())render();},
+ recoverGold(){const gold=applyGoldRecovery2413(),support=applyWalletSupport2419();if(gold||support)render();},
  user:()=>logged,admin:()=>isAdmin(),busy:()=>busy22()||!!ui.modal||profileEditing2410(),
  exists:key=>Object.hasOwn(accounts,key)||Object.hasOwn(data.profiles,key),
  snapshot(){if(!logged||isAdmin())throw Error('Conta indisponível.');if(localStorage.getItem(STORE)!==cloudLocalStamp)throw Error('Outro separador alterou o save local. Feche as outras abas e recarregue.');return JSON.parse(JSON.stringify(p()));},
