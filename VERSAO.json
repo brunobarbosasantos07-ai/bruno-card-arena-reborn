@@ -1,7 +1,7 @@
 {
-  "version": "0.24.47",
-  "baseCode": "0.24.46",
-  "status": "Coleção permanente de escudos da guilda e Ranked no ranking geral",
+  "version": "0.24.48",
+  "baseCode": "0.24.47",
+  "status": "Materiais exclusivos de Dungeons e penalidade Ranked por derrota sem abates",
   "published": false,
   "newFeatures": [
     "Picks & Bans 5x5",
@@ -144,7 +144,8 @@
     "Cups: três inscrições diárias por torneio, sem teto global, intervalo de 40 minutos e taxa única de 10 diamantes. Dungeons: sete destinos acessíveis com cinco titulares, três duelos independentes por destino, prêmio de material e Gold somente em 3V, XP em todos os duelos, IA ajustada ao time. 51 verificações simuladas aprovadas.",
     "Atalho Ranked no menu principal e lateral, patente com emblema e PR abaixo do nome e no perfil, ajuste de dificuldade validado em 160 duelos finais simulados no motor real com contas de teste, consulta Top 10 validada em SQLite, aviso quando API Ranked antiga ou indisponível.",
     "Oito emblemas SVG individuais, cache offline, promoção animada após salvamento, PR reduzido nas patentes superiores e rivais adaptados à classe do time. 320 duelos na bateria final, 21 duelos de Dungeon, testes de inscrições, XP, promoção e backup; 36 telas geradas sem exceção em ambiente de teste. Servidor oficial e visual em dispositivos reais não verificados.",
-    "Escudos de guilda por 50 diamantes, desbloqueio permanente por perfil, seleção recolhível, brasão atualmente equipado preservado sem cobrança e Top 10 Ranked local/global no menu Ranking com patentes e PR."
+    "Escudos de guilda por 50 diamantes, desbloqueio permanente por perfil, seleção recolhível, brasão atualmente equipado preservado sem cobrança e Top 10 Ranked local/global no menu Ranking com patentes e PR.",
+    "Dungeons como fonte exclusiva dos sete materiais de evolução; recompensas antigas de outros modos convertidas em essências (10 por material), estoque existente mantido; Ranked com ganhos preservados, perdas maiores e +3 PR de penalidade se nenhum inimigo cair durante a partida."
   ],
   "knownLimits": [
     "Sem multiplayer ou ranking global",
