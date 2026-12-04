@@ -1,7 +1,7 @@
 /* Indicador real de instalação e atualização. Nenhum acesso aos dados de conta. */
 (()=>{
  'use strict';
- const VERSION='0.24.17', ASSET_CACHE='bruno-reborn-mobile-assets-v1';
+ const VERSION='0.24.18', ASSET_CACHE='bruno-reborn-mobile-assets-v1';
  const rows=window.BRUNO_OFFLINE_ASSETS, root=new URL('./',location.href);
  const panel=document.getElementById('bruno-offline');
  const status=panel.querySelector('[data-status]'), detail=panel.querySelector('[data-detail]'), progress=panel.querySelector('progress'), download=panel.querySelector('[data-download]'), update=panel.querySelector('[data-update]'), check=panel.querySelector('[data-check]');
@@ -13,7 +13,7 @@
  async function inspect(){const c=await caches.open(ASSET_CACHE),keys=new Set((await c.keys()).map(r=>r.url));let count=0,size=0;const missing=[];for(const a of rows){if(keys.has(key(a))){count++;size+=a[2]}else missing.push(a);}progress.max=bytes;progress.value=size;return {count,size,missing};}
  async function shellReady(){const c=await caches.open('bruno-reborn-mobile-shell-'+VERSION);const paths=['./','manifest.webmanifest',...['style.css','v617-catalog.js','roster-balance.js','box-matrix.js','security.js','app.js','cloud.js','offline-assets.js','offline.js','offline.css'].map(p=>p+'?v='+VERSION)];return (await Promise.all(paths.map(p=>c.match(new URL(p,root).href)))).every(Boolean);}
  async function refresh(){if(busy||refreshing||applying)return;refreshing=true;try{
-  if(reg?.waiting){set('Atualização disponível','Salve o progresso antes de aplicar. Depois complete o download offline se houver recursos novos.');update.hidden=false;download.hidden=true;return;}
+  if(reg?.waiting){set('Atualização disponível','Toque em Aplicar atualização fora de uma batalha para sair da versão antiga. Não apague os dados do navegador.');update.hidden=false;download.hidden=true;return;}
   update.hidden=true;
   if(await workerVersion()!==VERSION){set('Preparando o aplicativo','Se estiver online, aguarde a ativação ou toque em verificar.');download.hidden=true;return;}
   const i=await inspect(),shell=await shellReady();
