@@ -1,7 +1,7 @@
 {
-  "version": "0.24.21",
-  "baseCode": "0.24.20",
-  "status": "Cups temáticas: inscrição única de 10 diamantes",
+  "version": "0.24.22",
+  "baseCode": "0.24.21",
+  "status": "Renovação diária às 09h de Brasília",
   "published": false,
   "newFeatures": [
     "Picks & Bans 5x5",
@@ -119,7 +119,8 @@
     "Jornada da Primeira Nêmesis reiniciada uma vez; escolha definitiva de carta elegível a partir do nível 100; sete etapas diárias com três novas vitórias e guilda fundada. Saldo universal visível, diagnóstico de essências e saldos em backups locais sem restaurar.",
     "Compensação individual de suporte vinculada ao perfil identificado pelo backup; cada recurso creditado uma vez por save. Histórico Gold distingue saldo atual de registro anterior, com antes/depois nos novos créditos. Contas vinculadas verificam a nuvem antes da compensação. Sem alteração direta do D1.",
     "Jornada da Primeira Nêmesis: botão de conquistar vitórias abre a campanha, contador 0–3 de vitórias salvas, atalho de retorno nos resultados e conclusão disponível após três vitórias, respeitando requisitos diários. Não reinicia jornada existente.",
-    "Cups temáticas: taxa única de 10 diamantes por nova inscrição, partidas seguintes gratuitas, sem exigência de cinco cartas do mesmo anime. Inscrições em andamento preservadas, sem cobrança retroativa."
+    "Cups temáticas: taxa única de 10 diamantes por nova inscrição, partidas seguintes gratuitas, sem exigência de cinco cartas do mesmo anime. Inscrições em andamento preservadas, sem cobrança retroativa.",
+    "Ciclo diário único às 09:00 de Brasília (12:00 UTC): Dungeons, Cups, Nêmesis, treinos, PvP, recompensas do circuito, guilda e Arena da Ascensão. Contagem regressiva e atualização automática de tela quando possível. Migração preserva usos existentes e campanhas ativas. 11 testes simulados aprovados."
   ],
   "knownLimits": [
     "Sem multiplayer ou ranking global",
