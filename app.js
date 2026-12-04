@@ -45,7 +45,7 @@ function refreshDaily2423(pr,now=Date.now()){
 }
 let displayedDaily2422='', displayedDailyUser2426='';
 function dailyMarkup2422(){const current=new Date(dailyNext2422()-86400000).toLocaleDateString('pt-BR',{timeZone:'America/Sao_Paulo'}),next=new Date(dailyNext2422()).toLocaleDateString('pt-BR',{timeZone:'America/Sao_Paulo'});return '<section class="daily-reset2422" aria-label="Renovação diária"><strong>⏱ Renovação diária · 09:00 (Brasília)</strong><span>Ciclo liberado: '+current+' às 09:00</span><span>Próxima liberação: '+next+' às 09:00 · <b id="daily-clock2422">--:--:--</b></span></section>';}
-function dailyScreen2422(tab){return ['home','campaignHub','campaign','firstJourney','dungeons','tower','heroes','guild','duels','circuit','liga','tournaments','competitive','cups','shenlong','events','warDetail','ascDetail','pvp','guildPvp','freePvp','ranked'].includes(tab);}
+function dailyScreen2422(tab){return ['home','campaignHub','campaign','firstJourney','dungeons','tower','heroes','guild','duels','circuit','liga','tournaments','competitive','events','warDetail','ascDetail','pvp','guildPvp','freePvp','ranked'].includes(tab);}
 
 const PROFILE_CAP2411=1000;
 function rewardScale2411(pr,n){return Math.round(Math.max(0,n)*(1+Math.max(0,(pr?.playerLevel||5)-5)/50));}
@@ -600,7 +600,7 @@ function startRanked2442(){
  const pr=p();if(busy22()||!squad22(pr))return notify('Monte cinco titulares e finalize o duelo atual.');
  const r=rankedState2442(pr),i=rankIndex2442(r.points),row=RANK2442[i],allies=pr.squad.map(id=>makeUnit(HERO_BY_ID[id],pr.heroes[id].stage,pr.heroes[id].level,'ally'));
  const rival=aiTeams2319()[randomIndex(aiTeams2319().length)],pool=rival.roster.map(id=>HERO_BY_ID[id]).filter(Boolean),chosen=[];
- for(const role of ['tanque','atacante','assassino','arqueiro','healer']){const options=pool.filter(h=>ROLE_ID(h.role)===role&&!chosen.includes(h));const h=options[randomIndex(options.length)]||pool.find(h=>!chosen.includes(h));if(h)chosen.push(h);}
+ for(const role of ['tanque','atacante','assassino','arqueiro','healer']){const options=pool.filter(h=>ROLE_ID(h.role)===role&&!chosen.includes(h));const h=options.length?options[randomIndex(options.length)]:pool.find(h=>!chosen.includes(h));if(h)chosen.push(h);}
  if(chosen.length!==5)return notify('Rival indisponível.');
  const min=STAGES[i].min,max=row[2],median=median20(allies.map(u=>u.level)),lv=Math.min(max,Math.max(min,Math.round(median*(.88+i*.015))));
  const scale=[.72,.76,.80,.84,.88,.93,.98,1.02][i],foes=chosen.map(h=>scaledUnit20(h,i,lv,scale));
