@@ -604,7 +604,7 @@ function startRanked2442(){
  for(const role of ['tanque','atacante','assassino','arqueiro','healer']){const options=pool.filter(h=>ROLE_ID(h.role)===role&&!chosen.includes(h));const h=options.length?options[randomIndex(options.length)]:pool.find(h=>!chosen.includes(h));if(h)chosen.push(h);}
  if(chosen.length!==5)return notify('Rival indisponível.');
  const min=STAGES[i].min,max=row[2],median=median20(allies.map(u=>u.level)),lv=Math.min(max,Math.max(min,Math.round(median*(.88+i*.015))));
- const scale=[.82,.87,.92,.98,1.05,1.14,1.23,1.30][i],foes=chosen.map(h=>scaledUnit20(h,i,lv,scale));
+ const scale=[.84,.90,.96,1.02,1.04,1.08,1.10,1.10][i],foes=chosen.map(h=>scaledUnit20(h,i,lv,scale));
  for(const u of [...allies,...foes])u.fairCup2441=true;
  startCompetitiveFight20('training','adaptativa',allies,foes,{ranked2442:true,rankStart2442:i,rankPoints2442:r.points,rankOwner2442:logged,label20:'Ranked · '+row[0],rival2319:rival.name,difficulty2319:row[0]});
 }
