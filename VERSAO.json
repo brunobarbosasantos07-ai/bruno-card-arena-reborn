@@ -1,7 +1,7 @@
 {
-  "version": "0.24.31",
-  "baseCode": "0.24.30",
-  "status": "Correção responsiva de campeonatos no iPhone",
+  "version": "0.24.32",
+  "baseCode": "0.24.31",
+  "status": "Aba Heróis sem Atlas de evoluções",
   "published": false,
   "newFeatures": [
     "Picks & Bans 5x5",
@@ -129,7 +129,8 @@
     "Republicação dos 20 emblemas, verificação de correspondência com o manifesto offline e diagnóstico de versão do site.",
     "Galeria de cartas reais para montar os times, prévia das cinco posições, indicação de nível e raridade, seleção e remoção por toque, limite de cinco e confirmação explícita. 12 verificações de lógica aprovadas.",
     "V0.24.30: 3V classifica / 3D elimina; La-Liga 8, Cups e circuito 16, Major 24; final MD3; Seletiva 2.500 Gold; chaveamento visual e retorno pós-duelo.",
-    "V0.24.31: grade externa sem largura intrínseca, placar e escudos ajustados no mobile, rolagem lateral restrita ao chaveamento."
+    "V0.24.31: grade externa sem largura intrínseca, placar e escudos ajustados no mobile, rolagem lateral restrita ao chaveamento.",
+    "Remoção do Atlas de evoluções da aba Heróis; coleção, ficha individual, oito formas, catálogo e ajuste mobile dos campeonatos preservados."
   ],
   "knownLimits": [
     "Sem multiplayer ou ranking global",
