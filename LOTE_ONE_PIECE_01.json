@@ -1,0 +1,54 @@
+{
+  "status": "lote interno, não publicar",
+  "base": "BRUNO_CARD_ARENA_REBORN_V0_24_00_CANDIDATA_WINDOWS.zip",
+  "characters": [
+    {
+      "id": "op-monkey-d-luffy",
+      "action": "replace_arts",
+      "origin": "Campeonatos (Seletiva no código atual)",
+      "arts": {
+        "comum": "assets/v617/v3815_luffy_comum.webp",
+        "elite": "assets/v617/v3815_luffy_rara.webp",
+        "master": "assets/v617/v3815_luffy_epica.webp",
+        "paladino": "assets/v617/v3815_luffy_gold.webp",
+        "adamantite": "assets/v617/v3815_luffy_master.webp",
+        "legend": "assets/v617/v3815_luffy_legend.webp",
+        "chaos": "assets/v617/v3815_luffy_chaos.webp",
+        "nemesis": "assets/v617/v3815_luffy_nemesis.webp"
+      }
+    },
+    {
+      "id": "op-brook",
+      "action": "new",
+      "role": "Assassino",
+      "potential_proposed": 56,
+      "final_origin": "Boxes da Loja; Cup e Major conforme regras futuras",
+      "current_legacy_origin": "Box Elite · La-Liga",
+      "arts": {
+        "comum": "assets/onepiece/op-brook_comum_v02400.webp",
+        "elite": "assets/onepiece/op-brook_elite_v02400.webp",
+        "master": "assets/onepiece/op-brook_master_v02400.webp",
+        "paladino": "assets/onepiece/op-brook_paladino_v02400.webp",
+        "adamantite": "assets/onepiece/op-brook_adamantite_v02400.webp",
+        "legend": "assets/onepiece/op-brook_legend_v02400.webp",
+        "chaos": "assets/onepiece/op-brook_chaos_v02400.webp",
+        "nemesis": "assets/onepiece/op-brook_nemesis_v02400.webp"
+      }
+    }
+  ],
+  "order": [
+    "comum",
+    "elite",
+    "master",
+    "paladino",
+    "adamantite",
+    "legend",
+    "chaos",
+    "nemesis"
+  ],
+  "asset_dimensions": [
+    362,
+    543
+  ],
+  "pending": "Nova economia, distribuição final de boxes e premiações, demais personagens e validação no iPhone."
+}

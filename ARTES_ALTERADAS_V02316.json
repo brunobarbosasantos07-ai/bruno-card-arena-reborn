@@ -1,0 +1,338 @@
+[
+  {
+    "personagem": "Konan",
+    "classe": "comum",
+    "arquivo": "assets/v617/v660_n_konan_comum.webp",
+    "origem": "Prancha aprovada, recorte sem moldura e texto",
+    "pixels_recorte": [
+      149,
+      105
+    ],
+    "sha256_anterior": "936b5e56127b1eb736f225d9387b3c4502486789612aa82a3286b96134e1941a",
+    "sha256_novo": "ac660f79ed61ae15c03b927e733439f20d0da99dd74a60f61f04a0e5f8485187"
+  },
+  {
+    "personagem": "Konan",
+    "classe": "elite",
+    "arquivo": "assets/v617/v660_n_konan_rara.webp",
+    "origem": "Prancha aprovada, recorte sem moldura e texto",
+    "pixels_recorte": [
+      149,
+      105
+    ],
+    "sha256_anterior": "dbc146a028b4725688da3272307b6ca6e9699531b8ad72c77e61b1251e666e3f",
+    "sha256_novo": "938e4007bb0be59c684cf8ff1a88c8563d74815e4d0fc2beef2deaefe2ab34a1"
+  },
+  {
+    "personagem": "Konan",
+    "classe": "paladino",
+    "arquivo": "assets/v617/v660_n_konan_gold.webp",
+    "origem": "Prancha aprovada, recorte sem moldura e texto",
+    "pixels_recorte": [
+      145,
+      105
+    ],
+    "sha256_anterior": "8d5d6cc3119d0b43ac827da810b2ae9b72e665eb70dde207d23e30fcba559986",
+    "sha256_novo": "059352117aacaf4fe39e46387eae73ac792bedce4dd86e19eb5d1cc5b283c867"
+  },
+  {
+    "personagem": "Konan",
+    "classe": "legend",
+    "arquivo": "assets/v617/v660_n_konan_legend.webp",
+    "origem": "Prancha aprovada, recorte sem moldura e texto",
+    "pixels_recorte": [
+      140,
+      105
+    ],
+    "sha256_anterior": "72e759475a24aa45fd5a3772c1bfcc6802606ecf0877853c3bdce6afd353365b",
+    "sha256_novo": "bd3936d3a78ac1ee0bbbaaa41632e620a6ff27b9d53cdb7163ee0e642de0e1fd"
+  },
+  {
+    "personagem": "Konan",
+    "classe": "nemesis",
+    "arquivo": "assets/v617/v660_n_konan_nemesis.webp",
+    "origem": "Prancha aprovada, recorte sem moldura e texto",
+    "pixels_recorte": [
+      132,
+      105
+    ],
+    "sha256_anterior": "7a54250bd3155eaef7ce1fc1d280cfa7f84191b8d69c82ed5dbcf2040be0c8f1",
+    "sha256_novo": "bf49dc42b3ed49f5aa2725b50ed89b7ed894d229a6b7d4590ffbd00559d59e41"
+  },
+  {
+    "personagem": "Tobi",
+    "classe": "comum",
+    "arquivo": "assets/v617/v453_n_tobi_comum.webp",
+    "origem": "Prancha aprovada, recorte sem moldura e texto",
+    "pixels_recorte": [
+      149,
+      95
+    ],
+    "sha256_anterior": "cd815bbc4e00c0d6033b5c1fa1cfc2c6ccd253a62be2ebe3e1e2d4982f409e89",
+    "sha256_novo": "fb2c4e4dda011008c38c08cf481223ff32dd3e863221c2a648c2797759341194"
+  },
+  {
+    "personagem": "Tobi",
+    "classe": "elite",
+    "arquivo": "assets/v617/v453_n_tobi_rara.webp",
+    "origem": "Prancha aprovada, recorte sem moldura e texto",
+    "pixels_recorte": [
+      149,
+      95
+    ],
+    "sha256_anterior": "4c7674fbbe932c800b844beeb74fd543afeba0a92d79ae65dce0ebb9d5b9ef25",
+    "sha256_novo": "719b95de2628a635e6f9f245c6e6bd21f9dcc68b120db43f2f1c6d08293e04a6"
+  },
+  {
+    "personagem": "Tobi",
+    "classe": "master",
+    "arquivo": "assets/v617/v453_n_tobi_epica.webp",
+    "origem": "Prancha aprovada, recorte sem moldura e texto",
+    "pixels_recorte": [
+      141,
+      95
+    ],
+    "sha256_anterior": "c0638cc954099eef11275fc593960f428f02706f8960b385733b1fec4b0d62eb",
+    "sha256_novo": "5a29994504052ba9e6f7b306ad0c70c93819cf97662ad774fd267909a4965833"
+  },
+  {
+    "personagem": "Tobi",
+    "classe": "paladino",
+    "arquivo": "assets/v617/v453_n_tobi_gold.webp",
+    "origem": "Prancha aprovada, recorte sem moldura e texto",
+    "pixels_recorte": [
+      145,
+      95
+    ],
+    "sha256_anterior": "33dab21cf73843182b56159748290fe02730693846002b4784feed31f8b1df3e",
+    "sha256_novo": "f10436c25769a5fba7070677bac9b402dd2ecbc899c070049bfc8204211ef8b6"
+  },
+  {
+    "personagem": "Tobi",
+    "classe": "adamantite",
+    "arquivo": "assets/v617/v453_n_tobi_master.webp",
+    "origem": "Prancha aprovada, recorte sem moldura e texto",
+    "pixels_recorte": [
+      147,
+      95
+    ],
+    "sha256_anterior": "ed8128078b73888b16bd7514bfc649929c5f9b871e9f544013e6096f076c553b",
+    "sha256_novo": "3fc68cccb88123a934a29ae8b9b66a9652254cc9a17f39cff13a93384a7d6ef4"
+  },
+  {
+    "personagem": "Tobi",
+    "classe": "legend",
+    "arquivo": "assets/v617/v453_n_tobi_legend.webp",
+    "origem": "Prancha aprovada, recorte sem moldura e texto",
+    "pixels_recorte": [
+      140,
+      95
+    ],
+    "sha256_anterior": "4af8a49ccb7df2940b7613ab4c389127862679e326c9a9339e707295dc45b38a",
+    "sha256_novo": "fa2555bce32735f84139b92bbb5cadc8bf25477e5f749ae90bbf4f90ee0aed07"
+  },
+  {
+    "personagem": "Tobi",
+    "classe": "chaos",
+    "arquivo": "assets/v617/v453_n_tobi_chaos.webp",
+    "origem": "Prancha aprovada, recorte sem moldura e texto",
+    "pixels_recorte": [
+      135,
+      95
+    ],
+    "sha256_anterior": "18bc9781a6ad1a304fd89934d93384d758fa347066b4929fc70e8e35646ff34c",
+    "sha256_novo": "0d16b88bb8bab392c54f70f4516e26dc36b1ada8a4d6e5d7d1a57f57d76a28ff"
+  },
+  {
+    "personagem": "Pain",
+    "classe": "master",
+    "arquivo": "assets/v617/v660_n_pain_epica.webp",
+    "origem": "Prancha aprovada, recorte sem moldura e texto",
+    "pixels_recorte": [
+      141,
+      94
+    ],
+    "sha256_anterior": "c351a0cd6770b6957c89c923d339da65baeed1bb86fcc5cf7f0f52e8bcaf9a79",
+    "sha256_novo": "e55e567bde07f1c9f5dbc726b80651c887de034bdfa5b350f3481a2d10379932"
+  },
+  {
+    "personagem": "Pain",
+    "classe": "paladino",
+    "arquivo": "assets/v617/v660_n_pain_gold.webp",
+    "origem": "Prancha aprovada, recorte sem moldura e texto",
+    "pixels_recorte": [
+      145,
+      94
+    ],
+    "sha256_anterior": "55ff94be278340e59c93ad6d69a3a80d2529462f01e89afbd141c891499737ef",
+    "sha256_novo": "b8adcd08c93628094f0baa2065ac4875d15ee8f5009f84d4827116e5ed0eff63"
+  },
+  {
+    "personagem": "Pain",
+    "classe": "adamantite",
+    "arquivo": "assets/v617/v660_n_pain_master.webp",
+    "origem": "Prancha aprovada, recorte sem moldura e texto",
+    "pixels_recorte": [
+      147,
+      94
+    ],
+    "sha256_anterior": "f39b72a4fa703e35c52f6cade09175526533979f7f4bc2cad35dd29d63ff28ee",
+    "sha256_novo": "c7a319bf5feadd54f5b425116e6149377d3ea5d84e2372e4dd3ec96011482406"
+  },
+  {
+    "personagem": "Sasori",
+    "classe": "nemesis",
+    "arquivo": "assets/v617/v457_n_sasori_nemesis.webp",
+    "origem": "Prancha aprovada, recorte sem moldura e texto",
+    "pixels_recorte": [
+      132,
+      80
+    ],
+    "sha256_anterior": "3d887a236c3614fd4e7c6f6c52ebfed0f7bb40a664c816c3fcd89c7dcf4c19e1",
+    "sha256_novo": "4a9bcc9c48d980ab24007ccde14ad4f2d4394c0bb4e57dd09402985e022c5a76"
+  },
+  {
+    "personagem": "Shikamaru",
+    "classe": "legend",
+    "arquivo": "assets/v617/v453_n_shikamaru_legend.webp",
+    "origem": "Prancha aprovada, recorte sem moldura e texto",
+    "pixels_recorte": [
+      140,
+      84
+    ],
+    "sha256_anterior": "cfa051a2fb6ac52a883c299a306cbbd2c95adb940405ecd2705fd20a18a2fc8e",
+    "sha256_novo": "612689f2e9b2fde5ea567ef852275b81846024552439172f6067724a32f9054c"
+  },
+  {
+    "personagem": "Shikamaru",
+    "classe": "chaos",
+    "arquivo": "assets/v617/v453_n_shikamaru_chaos.webp",
+    "origem": "Prancha aprovada, recorte sem moldura e texto",
+    "pixels_recorte": [
+      135,
+      84
+    ],
+    "sha256_anterior": "2c268de75cab7437ef0cb0261f3f48e3376374645fbb98c4270c6ea589b3971c",
+    "sha256_novo": "3ba19b4b22c746d7106ee8d12190cf37e4ce858de960ba737645e1686d99a8ac"
+  },
+  {
+    "personagem": "Shikamaru",
+    "classe": "nemesis",
+    "arquivo": "assets/v617/v453_n_shikamaru_nemesis.webp",
+    "origem": "Prancha aprovada, recorte sem moldura e texto",
+    "pixels_recorte": [
+      132,
+      84
+    ],
+    "sha256_anterior": "3d3d571a8cc60d68ff91dcd7411c66a6af1fd2c1a8d258359779244515c30203",
+    "sha256_novo": "b7258c152152acb1a89f22cbae9f560cc76b0690ecca80b369078716bf24aef6"
+  },
+  {
+    "personagem": "Tsunade",
+    "classe": "comum",
+    "arquivo": "assets/naruto/n-tsunade_comum.webp",
+    "origem": "Prancha aprovada, recorte sem moldura e texto",
+    "pixels_recorte": [
+      149,
+      94
+    ],
+    "sha256_anterior": "c769e8cdc2332ab5cada98c5186b37e31bd9c6a4f77c781f387bf00bebc33124",
+    "sha256_novo": "a6de82a221e0304ad7c72a28075d5ee35209eddaaca27f46e6585db94e3cd1ed"
+  },
+  {
+    "personagem": "Tsunade",
+    "classe": "elite",
+    "arquivo": "assets/naruto/n-tsunade_elite.webp",
+    "origem": "Prancha aprovada, recorte sem moldura e texto",
+    "pixels_recorte": [
+      149,
+      94
+    ],
+    "sha256_anterior": "7af8895c104bcecf380247a9830d4d237a5c6d20e35196d6149970ab0592ef88",
+    "sha256_novo": "4c066abbfeb384182468d492979f2a1f6fb75606aa29477609df4786b6780e42"
+  },
+  {
+    "personagem": "Tsunade",
+    "classe": "master",
+    "arquivo": "assets/naruto/n-tsunade_master.webp",
+    "origem": "Prancha aprovada, recorte sem moldura e texto",
+    "pixels_recorte": [
+      141,
+      94
+    ],
+    "sha256_anterior": "cb1325cad3a9943408aed198b0c8332391c1edc092d0038da33b84f710db3b05",
+    "sha256_novo": "5b15b3a35c73dbcafb41a23585c57e438deae1df20942a6e899005e37dc5da6d"
+  },
+  {
+    "personagem": "Tsunade",
+    "classe": "paladino",
+    "arquivo": "assets/naruto/n-tsunade_paladino.webp",
+    "origem": "Prancha aprovada, recorte sem moldura e texto",
+    "pixels_recorte": [
+      145,
+      94
+    ],
+    "sha256_anterior": "9df095ce8262ded9fb733d986bc451593039f64995f8d1d8ac9bc042da7405bf",
+    "sha256_novo": "0b2b0611f370df69025db2228907e6664bdf1369760a8fa6dd846be1bc9f8e8d"
+  },
+  {
+    "personagem": "Tsunade",
+    "classe": "adamantite",
+    "arquivo": "assets/naruto/n-tsunade_adamantite.webp",
+    "origem": "Prancha aprovada, recorte sem moldura e texto",
+    "pixels_recorte": [
+      147,
+      94
+    ],
+    "sha256_anterior": "073bd743ae895aa8402a9dacf6863ebeec8b08f74aa5bb96aab48da933cefbc9",
+    "sha256_novo": "e0b7b5dff1de90f8cf6f43fa1563788c6bcf9f4ea9d3533913b9245795a86672"
+  },
+  {
+    "personagem": "Tsunade",
+    "classe": "legend",
+    "arquivo": "assets/naruto/n-tsunade_legend.webp",
+    "origem": "Prancha aprovada, recorte sem moldura e texto",
+    "pixels_recorte": [
+      140,
+      94
+    ],
+    "sha256_anterior": "729a9f34f4bcc5f3c51208817990de883bdb143e81acd524dd4e1919ffd6013c",
+    "sha256_novo": "18073283f7de6e67cbd19b88adb58a3569cb81b8209b2e577e7567f8a897eb74"
+  },
+  {
+    "personagem": "Tsunade",
+    "classe": "chaos",
+    "arquivo": "assets/naruto/n-tsunade_chaos.webp",
+    "origem": "Prancha aprovada, recorte sem moldura e texto",
+    "pixels_recorte": [
+      135,
+      94
+    ],
+    "sha256_anterior": "fc692b14a82328b05ac15669e64ab296d0b772d94c3f93fe8e52bd37870d139c",
+    "sha256_novo": "25eb2b6629ce53fd9f9f012ad6b719fc3da7f7ce5d780a37963d79c9cf81964c"
+  },
+  {
+    "personagem": "Tsunade",
+    "classe": "nemesis",
+    "arquivo": "assets/naruto/n-tsunade_nemesis.webp",
+    "origem": "Prancha aprovada, recorte sem moldura e texto",
+    "pixels_recorte": [
+      132,
+      94
+    ],
+    "sha256_anterior": "df50e13181b7a3331ee97466aa4ff130d2fd2dc546087d13ba749666ee7ec465",
+    "sha256_novo": "a72947ba4fd1c1b13430f2da433c88b168bc8c2de55bc9a46d0e0d99f583a535"
+  },
+  {
+    "personagem": "Sasuke Uchiha",
+    "classe": "master",
+    "arquivo": "assets/naruto/n-sasuke-uchiha_master.webp",
+    "origem": "Prancha separada: selo amaldiçoado com asas",
+    "pixels_recorte": [
+      198,
+      354
+    ],
+    "sha256_anterior": "24488184de0cacfb62cd02ed25733227389ec9636e3401e1dd87500370e327c8",
+    "sha256_novo": "050ff0c640e87e28260c5e6ea7810c853d1f2d3c6b673a7c2a1353bb42f3de7b"
+  }
+]

@@ -1,0 +1,51 @@
+BRUNO CARD ARENA REBORN — V0.24.03
+TUTORIAL DE ATUALIZAÇÃO | WINDOWS + IPHONE
+
+1. ANTES DE ATUALIZAR
+- Finalize o duelo em andamento. As inscrições já iniciadas podem terminar no formato antigo.
+- Cada jogador deve abrir o jogo no próprio aparelho, entrar em sua conta e acessar Central de Segurança > Exportar backup. Guarde o arquivo JSON fora do navegador, por exemplo em Arquivos/iCloud Drive ou Documentos.
+- Não desinstale o aplicativo, não limpe dados do Safari/Chrome e não exclua a pasta da versão anterior.
+
+2. NO COMPUTADOR WINDOWS
+- Baixe BRUNO_CARD_ARENA_REBORN_V0_24_03_WINDOWS.zip.
+- Clique com o botão direito > Extrair Tudo. Sugestão de destino: C:\Bruno card\V0.24.03 (ou uma pasta nova fora da pasta antiga).
+- Se houver um servidor local da versão antiga aberto, feche somente a janela de comando dele, sem limpar dados do navegador.
+- Abra a pasta extraída e execute ABRIR_JOGO_WINDOWS.bat. O endereço local continua http://127.0.0.1:8820/ .
+- Confira se aparece V0.24.03. Teste uma inscrição nova em um campeonato e confira os grupos. Para testar o Major, use uma conta que já atenda aos requisitos de entrada. A conta local e a conta do endereço HTTPS são armazenamentos diferentes; o PC local não precisa ter o mesmo save da versão publicada.
+- Se tiver problemas com o teste, não publique ainda.
+
+3. PUBLICAR NA CLOUDFLARE (MESMO PROJETO)
+- Execute PUBLICAR_IPHONE.bat na pasta NOVA, da V0.24.03.
+- Nome do projeto: bruno-card-arena-reborn (se esse nome já estiver entre colchetes, basta pressionar ENTER).
+- Este projeto ainda não existe na sua conta Cloudflare? (S/N): N
+- Publicar ou atualizar este mesmo projeto? (S/N): S
+- Se o navegador solicitar autorização, use a mesma conta Cloudflare de antes.
+- Confira a confirmação de publicação (Deployment complete / Publicacao concluida).
+- Use sempre o endereço de produção: https://bruno-card-arena-reborn.pages.dev
+  Não use o endereço de prévia com um código antes do nome do projeto.
+- Não é necessário comprar domínio, instalar Node de novo se já funciona ou manter o computador ligado depois da publicação.
+
+4. ATUALIZAR NO IPHONE
+- Com internet, abra o jogo pelo ícone que já está instalado. Não instale um segundo ícone nem apague o antigo.
+- Abra Mobile & Offline no jogo, toque em Verificar e, se estiver disponível, Aplicar atualização. Siga as instruções do painel e reabra pelo ícone se necessário.
+- Confira a versão 0.24.03. Complete o download offline se o painel solicitar. Verifique que o jogo informa que está pronto para jogar offline.
+- Confira a conta, cartas, Gold, diamantes, inventário e torneios em andamento. Teste uma nova inscrição e um duelo.
+- Depois de confirmar que o progresso foi preservado, faça um novo backup. Guarde também o backup anterior.
+- Se o progresso parecer ausente, não faça um novo cadastro nem sobrescreva os backups: confira primeiro se está no mesmo endereço e no mesmo aplicativo/perfil do navegador. Se necessário, use a opção de importar backup da Central de Segurança com o arquivo correto.
+
+5. OUTRO WI-FI?
+- Sem problema para publicar na Cloudflare ou acessar o endereço de produção. Use a mesma conta e o mesmo projeto.
+- O IP de rede do PC pode mudar. Isso só afeta testes via endereço IP local (e seu armazenamento separado). O endereço http://127.0.0.1:8820/ no próprio PC e o endereço público HTTPS não mudam.
+- Se a rede bloquear o upload, tente outra conexão. Não é preciso criar outro projeto.
+
+6. O QUE MUDOU
+- Cinco campeonatos principais e dez Cups com grupos de quatro, três rodadas, três pontos por vitória, zero por derrota e classificação das duas melhores guildas de cada grupo.
+- Campeonatos comuns: 8 guildas, dois grupos, semifinal, final e disputa de bronze.
+- Major: 16 guildas, quatro grupos, quartas, semifinal, final melhor de três (duas vitórias, mesmo adversário) e bronze.
+- Duas equipes empatadas: confronto direto. Três ou mais empatadas: ordem de desempate sorteada uma vez na inscrição. Partidas das IAs sem o jogador são simuladas.
+- Premiações de colocação são entregues no encerramento, uma vez por campanha elegível. Os limites/requisitos antigos e a economia permanecem; eventos especiais Guerra dos Universos, Arenas da Ascensão e Chefes não foram reformulados.
+- Inscrições anteriores mantêm o formato original até o fim; as novas usam o novo formato. Se a temporada mensal/diária encerrar, valem as regras de período existentes.
+
+7. TESTES E LIMITAÇÕES
+- Testes automatizados em ambiente Node e armazenamento simulado; migração de cinco perfis sintéticos da V0.24.02; grupos, cruzamentos, placar MD3, premiações e regressões. Renderização do painel real em Chromium desktop e 390px.
+- Ainda não testado em Windows ou iPhone físico, nem publicado na conta Cloudflare. O progresso ainda é local, não sincronizado na nuvem. Nenhum teste pode garantir proteção absoluta contra perda de dados pelo navegador ou pelo aparelho: exporte backups.

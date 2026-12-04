@@ -1,0 +1,21 @@
+BRUNO CARD ARENA REBORN V0.15.3 - LISTA DE TESTES NO PC
+
+Antes de iniciar: extraia o ZIP inteiro, execute ABRIR_JOGO_WINDOWS.bat.
+
+[ ] A pagina abre e aparece V0.15.3
+[ ] Login / conta de teste funciona
+[ ] Trofeus: La-Liga, Blast, Beat, Seletiva, Cologne e Eventos aparecem
+[ ] Clicar nos trofeus troca as informacoes sem travamentos
+[ ] A La-Liga Cup abre e permite jogar contra IA
+[ ] Em Boxes & premios, caixas de campeonato estao bloqueadas para compra
+[ ] Catalogo e Matriz funcionam: Kakashi/C18 ocultos (sem deletar dados)
+[ ] Herois / Esquadrao / Arena 5x5 aparecem normalmente
+[ ] A Central de Seguranca permite baixar backup JSON
+[ ] Voltar / atualizar pagina nao apaga progresso
+
+Pontos encontrados:
+1.
+2.
+3.
+4.
+5.

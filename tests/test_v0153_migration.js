@@ -1,0 +1,18 @@
+const fs=require('fs'),vm=require('vm'),path=require('path');
+const root=path.resolve(__dirname,'..');
+const oldProfile={name:'JogadorTeste',playerLevel:18,playerXp:130,gold:975,gems:0,heroes:{renji:{level:18,stage:0,xp:20,owned:true},neji:{level:12,stage:0,xp:0,owned:true},nami:{level:10,stage:0,xp:0,owned:true},hinata:{level:11,stage:0,xp:0,owned:true},noelle:{level:13,stage:0,xp:0,owned:true},'n-kakashi-hatake':{level:25,stage:1,xp:0,owned:true}},squad:['renji','neji','nami','hinata','noelle'],completedIntro:true,starterBox:['renji','neji','nami','hinata','noelle'],missions:[],battleLog:[],items:{},recruits:{},wins:0,losses:0};
+const oldJSON=JSON.stringify({version:'0.15.2',profiles:{teste:oldProfile}}),storage={'bruno_reborn_v0152_matrix_save':oldJSON};
+const app={innerHTML:'',addEventListener:()=>{}};
+const ctx={window:{scrollTo:()=>{},addEventListener:()=>{},BrunoSafety:{checkpoint:()=>({ok:true}),status:()=>({count:0}),list:()=>[]},BRUNO_V617_CATALOG:JSON.parse(fs.readFileSync(path.join(root,'CATALOGO_V617.json'))),BRUNO_ROSTER_BALANCE:JSON.parse(fs.readFileSync(path.join(root,'BALANCEAMENTO_116_PERSONAGENS.json')))},document:{getElementById:id=>id==='app'?app:null,querySelector:()=>null,querySelectorAll:()=>[]},location:{protocol:'http:',hostname:'127.0.0.1'},localStorage:{getItem:k=>storage[k]??null,setItem:(k,v)=>storage[k]=v},sessionStorage:{getItem:()=>null,setItem:()=>{}},setTimeout:()=>1,clearTimeout:()=>{},console,crypto:require('crypto').webcrypto,TextEncoder};
+vm.createContext(ctx);
+for(const file of ['box-matrix.js','app.js'])vm.runInContext(fs.readFileSync(path.join(root,file),'utf8'),ctx,{timeout:10000});
+const run=src=>vm.runInContext(src,ctx,{timeout:10000});
+const p=run("data.profiles.teste");
+if(p.gold!==975||p.playerLevel!==18||p.heroes.renji.level!==18||p.heroes['n-kakashi-hatake'].owned!==true)throw Error('Migration not preserved');
+run("logged='teste';save()");
+if(storage['bruno_reborn_v0152_matrix_save']!==oldJSON)throw Error('Previous save modified!');
+const newer=JSON.parse(storage['bruno_reborn_v0153_trofeus_save']);
+if(newer.profiles.teste.gold!==975)throw Error('New save not migrated');
+const counts=run('({selected:ACTIVE_HEROES.length,all:HEROES.length,hidden:ART_QUEUED_IDS.size})');
+if(counts.selected!==91||counts.hidden!==2||counts.all!==93)throw Error('Visibility failure');
+console.log('PASS: previous save untouched, new save migrated, old owned cards retained, 91 visible / 2 pending');

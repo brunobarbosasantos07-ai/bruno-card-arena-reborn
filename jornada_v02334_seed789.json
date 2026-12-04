@@ -1,0 +1,1635 @@
+{
+  "founders": [
+    "Goten",
+    "Sango",
+    "Nami",
+    "Miroku",
+    "Kiba Inuzuka"
+  ],
+  "day": 20,
+  "battles": 464,
+  "turns": 82550,
+  "events": [
+    {
+      "event": "guild founded",
+      "day": 1,
+      "battles": 4,
+      "profile": 12,
+      "gold": 40
+    },
+    {
+      "event": "primeiro La-Liga",
+      "day": 2,
+      "battles": 46,
+      "profile": 30,
+      "owned": 17
+    },
+    {
+      "event": "primeira Legend",
+      "day": 7,
+      "battles": 152,
+      "profile": 49,
+      "owned": 38
+    },
+    {
+      "event": "perfil50",
+      "day": 7,
+      "battles": 162,
+      "profile": 50,
+      "owned": 38
+    },
+    {
+      "event": "primeira Chaos",
+      "day": 12,
+      "battles": 273,
+      "profile": 63,
+      "owned": 51
+    },
+    {
+      "event": "primeira Nemesis",
+      "day": 15,
+      "battles": 350,
+      "profile": 72,
+      "owned": 52
+    }
+  ],
+  "modes": {
+    "campaign": {
+      "n": 8,
+      "w": 8,
+      "turns": 843,
+      "timeout": 0,
+      "gold": 1185,
+      "xp": 16050
+    },
+    "dungeon:despertar": {
+      "n": 36,
+      "w": 36,
+      "turns": 4560,
+      "timeout": 0,
+      "gold": 1620,
+      "xp": 16200
+    },
+    "tower": {
+      "n": 95,
+      "w": 95,
+      "turns": 9183,
+      "timeout": 0,
+      "gold": 6975,
+      "xp": 77500
+    },
+    "laliga": {
+      "n": 25,
+      "w": 18,
+      "turns": 5144,
+      "timeout": 0,
+      "gold": 510,
+      "xp": 8055
+    },
+    "dungeon:espiritual": {
+      "n": 6,
+      "w": 6,
+      "turns": 546,
+      "timeout": 0,
+      "gold": 390,
+      "xp": 3900
+    },
+    "blast": {
+      "n": 5,
+      "w": 3,
+      "turns": 663,
+      "timeout": 0,
+      "gold": 300,
+      "xp": 1800
+    },
+    "war": {
+      "n": 5,
+      "w": 2,
+      "turns": 961,
+      "timeout": 0,
+      "gold": 100,
+      "xp": 1950
+    },
+    "asc:caos": {
+      "n": 87,
+      "w": 46,
+      "turns": 18031,
+      "timeout": 0,
+      "gold": 0,
+      "xp": 31200
+    },
+    "beat": {
+      "n": 7,
+      "w": 5,
+      "turns": 1187,
+      "timeout": 0,
+      "gold": 390,
+      "xp": 2400
+    },
+    "dungeon:sagrado": {
+      "n": 3,
+      "w": 3,
+      "turns": 287,
+      "timeout": 0,
+      "gold": 255,
+      "xp": 2550
+    },
+    "dungeon:adamantina": {
+      "n": 12,
+      "w": 11,
+      "turns": 2193,
+      "timeout": 0,
+      "gold": 1210,
+      "xp": 12100
+    },
+    "seletiva": {
+      "n": 74,
+      "w": 64,
+      "turns": 17364,
+      "timeout": 2,
+      "gold": 480,
+      "xp": 3000
+    },
+    "major": {
+      "n": 4,
+      "w": 0,
+      "turns": 1060,
+      "timeout": 0,
+      "gold": 0,
+      "xp": 0
+    },
+    "training": {
+      "n": 56,
+      "w": 41,
+      "turns": 10494,
+      "timeout": 0,
+      "gold": 0,
+      "xp": 23500
+    },
+    "dungeon:lenda": {
+      "n": 3,
+      "w": 1,
+      "turns": 660,
+      "timeout": 0,
+      "gold": 140,
+      "xp": 1450
+    },
+    "asc:nemesis": {
+      "n": 38,
+      "w": 21,
+      "turns": 9374,
+      "timeout": 0,
+      "gold": 0,
+      "xp": 13900
+    }
+  },
+  "milestones": [],
+  "daily": [
+    {
+      "day": 1,
+      "battles": 23,
+      "total": 23,
+      "profile": 18,
+      "gold": 130,
+      "owned": 8,
+      "tower": 6,
+      "classes": [
+        5,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "levels": [
+        21,
+        21,
+        20,
+        20,
+        21
+      ],
+      "materials": {
+        "lenda": 0,
+        "caos": 0,
+        "nemesis": 0,
+        "despertar": 4,
+        "espiritual": 1,
+        "sagrado": 0,
+        "adamantina": 0
+      },
+      "pcg": 90
+    },
+    {
+      "day": 2,
+      "battles": 42,
+      "total": 65,
+      "profile": 32,
+      "gold": 1085,
+      "owned": 20,
+      "tower": 12,
+      "classes": [
+        7,
+        13,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "levels": [
+        41,
+        38,
+        38,
+        33,
+        39
+      ],
+      "materials": {
+        "lenda": 0,
+        "caos": 1,
+        "nemesis": 0,
+        "despertar": 2,
+        "espiritual": 12,
+        "sagrado": 0,
+        "adamantina": 0
+      },
+      "pcg": 882
+    },
+    {
+      "day": 3,
+      "battles": 20,
+      "total": 85,
+      "profile": 36,
+      "gold": 2035,
+      "owned": 26,
+      "tower": 18,
+      "classes": [
+        8,
+        12,
+        4,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "levels": [
+        47,
+        42,
+        48,
+        38,
+        61
+      ],
+      "materials": {
+        "lenda": 0,
+        "caos": 2,
+        "nemesis": 0,
+        "despertar": 2,
+        "espiritual": 13,
+        "sagrado": 2,
+        "adamantina": 1
+      },
+      "pcg": 1450
+    },
+    {
+      "day": 4,
+      "battles": 23,
+      "total": 108,
+      "profile": 40,
+      "gold": 2660,
+      "owned": 31,
+      "tower": 24,
+      "classes": [
+        9,
+        12,
+        5,
+        5,
+        0,
+        0,
+        0,
+        0
+      ],
+      "levels": [
+        61,
+        62,
+        52,
+        62,
+        69
+      ],
+      "materials": {
+        "lenda": 0,
+        "caos": 4,
+        "nemesis": 0,
+        "despertar": 2,
+        "espiritual": 8,
+        "sagrado": 8,
+        "adamantina": 3
+      },
+      "pcg": 2027
+    },
+    {
+      "day": 5,
+      "battles": 16,
+      "total": 124,
+      "profile": 43,
+      "gold": 3710,
+      "owned": 36,
+      "tower": 30,
+      "classes": [
+        10,
+        13,
+        5,
+        5,
+        3,
+        0,
+        0,
+        0
+      ],
+      "levels": [
+        66,
+        68,
+        76,
+        66,
+        76
+      ],
+      "materials": {
+        "lenda": 2,
+        "caos": 4,
+        "nemesis": 0,
+        "despertar": 2,
+        "espiritual": 8,
+        "sagrado": 8,
+        "adamantina": 9
+      },
+      "pcg": 2733
+    },
+    {
+      "day": 6,
+      "battles": 18,
+      "total": 142,
+      "profile": 47,
+      "gold": 4400,
+      "owned": 36,
+      "tower": 36,
+      "classes": [
+        10,
+        13,
+        5,
+        5,
+        3,
+        0,
+        0,
+        0
+      ],
+      "levels": [
+        71,
+        73,
+        86,
+        71,
+        83
+      ],
+      "materials": {
+        "lenda": 2,
+        "caos": 5,
+        "nemesis": 0,
+        "despertar": 2,
+        "espiritual": 8,
+        "sagrado": 8,
+        "adamantina": 15
+      },
+      "pcg": 2883
+    },
+    {
+      "day": 7,
+      "battles": 20,
+      "total": 162,
+      "profile": 50,
+      "gold": 5090,
+      "owned": 38,
+      "tower": 42,
+      "classes": [
+        10,
+        13,
+        6,
+        4,
+        4,
+        1,
+        0,
+        0
+      ],
+      "levels": [
+        76,
+        102,
+        94,
+        76,
+        90
+      ],
+      "materials": {
+        "lenda": 2,
+        "caos": 6,
+        "nemesis": 0,
+        "despertar": 2,
+        "espiritual": 8,
+        "sagrado": 8,
+        "adamantina": 18
+      },
+      "pcg": 3006
+    },
+    {
+      "day": 8,
+      "battles": 26,
+      "total": 188,
+      "profile": 53,
+      "gold": 5730,
+      "owned": 40,
+      "tower": 48,
+      "classes": [
+        10,
+        13,
+        5,
+        3,
+        7,
+        2,
+        0,
+        0
+      ],
+      "levels": [
+        82,
+        113,
+        102,
+        80,
+        96
+      ],
+      "materials": {
+        "lenda": 2,
+        "caos": 7,
+        "nemesis": 0,
+        "despertar": 2,
+        "espiritual": 8,
+        "sagrado": 5,
+        "adamantina": 16
+      },
+      "pcg": 3606
+    },
+    {
+      "day": 9,
+      "battles": 26,
+      "total": 214,
+      "profile": 56,
+      "gold": 6345,
+      "owned": 45,
+      "tower": 54,
+      "classes": [
+        9,
+        14,
+        5,
+        3,
+        11,
+        3,
+        0,
+        0
+      ],
+      "levels": [
+        87,
+        123,
+        112,
+        85,
+        104
+      ],
+      "materials": {
+        "lenda": 4,
+        "caos": 8,
+        "nemesis": 0,
+        "despertar": 3,
+        "espiritual": 8,
+        "sagrado": 5,
+        "adamantina": 13
+      },
+      "pcg": 4600
+    },
+    {
+      "day": 10,
+      "battles": 24,
+      "total": 238,
+      "profile": 58,
+      "gold": 6960,
+      "owned": 51,
+      "tower": 60,
+      "classes": [
+        9,
+        14,
+        5,
+        4,
+        16,
+        3,
+        0,
+        0
+      ],
+      "levels": [
+        92,
+        132,
+        120,
+        90,
+        111
+      ],
+      "materials": {
+        "lenda": 9,
+        "caos": 9,
+        "nemesis": 0,
+        "despertar": 9,
+        "espiritual": 8,
+        "sagrado": 5,
+        "adamantina": 13
+      },
+      "pcg": 5943
+    },
+    {
+      "day": 11,
+      "battles": 26,
+      "total": 264,
+      "profile": 61,
+      "gold": 7695,
+      "owned": 51,
+      "tower": 66,
+      "classes": [
+        9,
+        14,
+        5,
+        4,
+        16,
+        3,
+        0,
+        0
+      ],
+      "levels": [
+        98,
+        142,
+        131,
+        95,
+        120
+      ],
+      "materials": {
+        "lenda": 13,
+        "caos": 11,
+        "nemesis": 0,
+        "despertar": 15,
+        "espiritual": 8,
+        "sagrado": 5,
+        "adamantina": 13
+      },
+      "pcg": 7302
+    },
+    {
+      "day": 12,
+      "battles": 26,
+      "total": 290,
+      "profile": 64,
+      "gold": 8435,
+      "owned": 51,
+      "tower": 72,
+      "classes": [
+        9,
+        14,
+        5,
+        4,
+        14,
+        4,
+        1,
+        0
+      ],
+      "levels": [
+        105,
+        153,
+        139,
+        102,
+        129
+      ],
+      "materials": {
+        "lenda": 16,
+        "caos": 10,
+        "nemesis": 2,
+        "despertar": 15,
+        "espiritual": 8,
+        "sagrado": 5,
+        "adamantina": 13
+      },
+      "pcg": 8682
+    },
+    {
+      "day": 13,
+      "battles": 28,
+      "total": 318,
+      "profile": 67,
+      "gold": 9230,
+      "owned": 51,
+      "tower": 78,
+      "classes": [
+        9,
+        14,
+        5,
+        4,
+        13,
+        5,
+        1,
+        0
+      ],
+      "levels": [
+        114,
+        163,
+        149,
+        110,
+        138
+      ],
+      "materials": {
+        "lenda": 19,
+        "caos": 11,
+        "nemesis": 3,
+        "despertar": 21,
+        "espiritual": 8,
+        "sagrado": 5,
+        "adamantina": 13
+      },
+      "pcg": 10063
+    },
+    {
+      "day": 14,
+      "battles": 24,
+      "total": 342,
+      "profile": 70,
+      "gold": 10085,
+      "owned": 52,
+      "tower": 84,
+      "classes": [
+        9,
+        14,
+        5,
+        4,
+        13,
+        5,
+        2,
+        0
+      ],
+      "levels": [
+        122,
+        173,
+        159,
+        119,
+        148
+      ],
+      "materials": {
+        "lenda": 23,
+        "caos": 10,
+        "nemesis": 4,
+        "despertar": 27,
+        "espiritual": 8,
+        "sagrado": 5,
+        "adamantina": 13
+      },
+      "pcg": 11391
+    },
+    {
+      "day": 15,
+      "battles": 22,
+      "total": 364,
+      "profile": 72,
+      "gold": 10940,
+      "owned": 53,
+      "tower": 90,
+      "classes": [
+        9,
+        14,
+        5,
+        4,
+        13,
+        5,
+        2,
+        1
+      ],
+      "levels": [
+        131,
+        181,
+        167,
+        128,
+        157
+      ],
+      "materials": {
+        "lenda": 25,
+        "caos": 9,
+        "nemesis": 5,
+        "despertar": 33,
+        "espiritual": 8,
+        "sagrado": 5,
+        "adamantina": 13
+      },
+      "pcg": 12099
+    },
+    {
+      "day": 16,
+      "battles": 23,
+      "total": 387,
+      "profile": 75,
+      "gold": 11675,
+      "owned": 53,
+      "tower": 95,
+      "classes": [
+        9,
+        14,
+        5,
+        4,
+        12,
+        6,
+        2,
+        1
+      ],
+      "levels": [
+        138,
+        186,
+        174,
+        135,
+        163
+      ],
+      "materials": {
+        "lenda": 26,
+        "caos": 10,
+        "nemesis": 5,
+        "despertar": 39,
+        "espiritual": 8,
+        "sagrado": 5,
+        "adamantina": 13
+      },
+      "pcg": 12829
+    },
+    {
+      "day": 17,
+      "battles": 18,
+      "total": 405,
+      "profile": 76,
+      "gold": 11810,
+      "owned": 53,
+      "tower": 95,
+      "classes": [
+        9,
+        14,
+        5,
+        4,
+        12,
+        6,
+        2,
+        1
+      ],
+      "levels": [
+        140,
+        188,
+        177,
+        137,
+        166
+      ],
+      "materials": {
+        "lenda": 30,
+        "caos": 11,
+        "nemesis": 5,
+        "despertar": 45,
+        "espiritual": 8,
+        "sagrado": 5,
+        "adamantina": 13
+      },
+      "pcg": 14142
+    },
+    {
+      "day": 18,
+      "battles": 17,
+      "total": 422,
+      "profile": 77,
+      "gold": 11945,
+      "owned": 53,
+      "tower": 95,
+      "classes": [
+        9,
+        14,
+        5,
+        4,
+        12,
+        6,
+        1,
+        2
+      ],
+      "levels": [
+        142,
+        190,
+        181,
+        140,
+        168
+      ],
+      "materials": {
+        "lenda": 32,
+        "caos": 11,
+        "nemesis": 4,
+        "despertar": 51,
+        "espiritual": 8,
+        "sagrado": 5,
+        "adamantina": 13
+      },
+      "pcg": 14865
+    },
+    {
+      "day": 19,
+      "battles": 22,
+      "total": 444,
+      "profile": 78,
+      "gold": 12080,
+      "owned": 53,
+      "tower": 95,
+      "classes": [
+        9,
+        14,
+        5,
+        4,
+        12,
+        6,
+        1,
+        2
+      ],
+      "levels": [
+        145,
+        192,
+        182,
+        142,
+        172
+      ],
+      "materials": {
+        "lenda": 35,
+        "caos": 11,
+        "nemesis": 4,
+        "despertar": 57,
+        "espiritual": 8,
+        "sagrado": 5,
+        "adamantina": 13
+      },
+      "pcg": 15842
+    },
+    {
+      "day": 20,
+      "battles": 20,
+      "total": 464,
+      "profile": 79,
+      "gold": 12215,
+      "owned": 53,
+      "tower": 95,
+      "classes": [
+        9,
+        14,
+        5,
+        4,
+        11,
+        7,
+        1,
+        2
+      ],
+      "levels": [
+        147,
+        193,
+        183,
+        145,
+        175
+      ],
+      "materials": {
+        "lenda": 36,
+        "caos": 12,
+        "nemesis": 5,
+        "despertar": 63,
+        "espiritual": 8,
+        "sagrado": 5,
+        "adamantina": 13
+      },
+      "pcg": 16564
+    }
+  ],
+  "final": {
+    "guild": {
+      "name": "Jornada teste",
+      "founded": true,
+      "roster": [
+        "gyomei",
+        "sanji",
+        "n-kabuto",
+        "iy-naraku",
+        "bc-yami-sukehiro",
+        "op-shanks",
+        "uryu",
+        "sl-beru",
+        "bl-byakuya",
+        "bc-dante"
+      ],
+      "wins": 4,
+      "createdAt": "2026-11-30T03:00:40.700Z",
+      "pcg": {
+        "season": "2026-12",
+        "points": 16474,
+        "wins": 155,
+        "total": 16564,
+        "totalWins": 159,
+        "archive": [
+          {
+            "season": "2026-11",
+            "points": 90,
+            "wins": 4
+          }
+        ]
+      },
+      "dailyDate": "2026-12-01",
+      "dailyWins": 4
+    },
+    "classes": [
+      9,
+      14,
+      5,
+      4,
+      11,
+      7,
+      1,
+      2
+    ],
+    "collection": [
+      {
+        "name": "Renji Abarai",
+        "level": 58,
+        "xp": 994,
+        "stage": 2,
+        "owned": true
+      },
+      {
+        "name": "Sanji",
+        "level": 147,
+        "xp": 593,
+        "stage": 5,
+        "owned": true
+      },
+      {
+        "name": "Neji Hyūga",
+        "level": 21,
+        "xp": 0,
+        "stage": 1,
+        "owned": true
+      },
+      {
+        "name": "Sango",
+        "level": 50,
+        "xp": 1030,
+        "stage": 2,
+        "owned": true
+      },
+      {
+        "name": "Nami",
+        "level": 44,
+        "xp": 924,
+        "stage": 1,
+        "owned": true
+      },
+      {
+        "name": "Hinata Hyūga",
+        "level": 5,
+        "xp": 0,
+        "stage": 0,
+        "owned": true
+      },
+      {
+        "name": "Miroku",
+        "level": 42,
+        "xp": 98,
+        "stage": 1,
+        "owned": true
+      },
+      {
+        "name": "Noelle Silva",
+        "level": 76,
+        "xp": 0,
+        "stage": 4,
+        "owned": true
+      },
+      {
+        "name": "Mitsuri Kanroji",
+        "level": 23,
+        "xp": 429,
+        "stage": 1,
+        "owned": true
+      },
+      {
+        "name": "Itachi Uchiha",
+        "level": 5,
+        "xp": 0,
+        "stage": 0,
+        "owned": true
+      },
+      {
+        "name": "Uryū Ishida",
+        "level": 110,
+        "xp": 4860,
+        "stage": 5,
+        "owned": true
+      },
+      {
+        "name": "Kikyō",
+        "level": 61,
+        "xp": 0,
+        "stage": 3,
+        "owned": true
+      },
+      {
+        "name": "Orihime Inoue",
+        "level": 76,
+        "xp": 0,
+        "stage": 4,
+        "owned": true
+      },
+      {
+        "name": "Gyomei Himejima",
+        "level": 115,
+        "xp": 3665,
+        "stage": 5,
+        "owned": true
+      },
+      {
+        "name": "Tsunade",
+        "level": 61,
+        "xp": 0,
+        "stage": 3,
+        "owned": true
+      },
+      {
+        "name": "Orochimaru",
+        "level": 91,
+        "xp": 3965,
+        "stage": 4,
+        "owned": true
+      },
+      {
+        "name": "Kakashi Hatake",
+        "level": 5,
+        "xp": 0,
+        "stage": 0,
+        "owned": true
+      },
+      {
+        "name": "C17",
+        "level": 61,
+        "xp": 0,
+        "stage": 3,
+        "owned": true
+      },
+      {
+        "name": "Cell",
+        "level": 76,
+        "xp": 0,
+        "stage": 4,
+        "owned": true
+      },
+      {
+        "name": "Majin Boo",
+        "level": 76,
+        "xp": 1680,
+        "stage": 4,
+        "owned": true
+      },
+      {
+        "name": "Tanjiro Kamado",
+        "level": 46,
+        "xp": 0,
+        "stage": 2,
+        "owned": true
+      },
+      {
+        "name": "Zenitsu Agatsuma",
+        "level": 28,
+        "xp": 492,
+        "stage": 1,
+        "owned": true
+      },
+      {
+        "name": "Inosuke Hashibira",
+        "level": 21,
+        "xp": 0,
+        "stage": 1,
+        "owned": true
+      },
+      {
+        "name": "Nezuko Kamado",
+        "level": 22,
+        "xp": 113,
+        "stage": 1,
+        "owned": true
+      },
+      {
+        "name": "Giyu Tomioka",
+        "level": 51,
+        "xp": 1970,
+        "stage": 2,
+        "owned": true
+      },
+      {
+        "name": "Tengen Uzui",
+        "level": 24,
+        "xp": 1136,
+        "stage": 1,
+        "owned": true
+      },
+      {
+        "name": "Kyojuro Rengoku",
+        "level": 5,
+        "xp": 0,
+        "stage": 0,
+        "owned": true
+      },
+      {
+        "name": "Yami Sukehiro",
+        "level": 120,
+        "xp": 395,
+        "stage": 5,
+        "owned": true
+      },
+      {
+        "name": "Liebe",
+        "level": 93,
+        "xp": 4254,
+        "stage": 4,
+        "owned": true
+      },
+      {
+        "name": "Monkey D. Luffy",
+        "level": 5,
+        "xp": 0,
+        "stage": 0,
+        "owned": true
+      },
+      {
+        "name": "Roronoa Zoro",
+        "level": 76,
+        "xp": 0,
+        "stage": 4,
+        "owned": true
+      },
+      {
+        "name": "Shanks",
+        "level": 123,
+        "xp": 4934,
+        "stage": 5,
+        "owned": true
+      },
+      {
+        "name": "Naraku",
+        "level": 103,
+        "xp": 59,
+        "stage": 5,
+        "owned": true
+      },
+      {
+        "name": "Shikamaru",
+        "level": 21,
+        "xp": 0,
+        "stage": 1,
+        "owned": true
+      },
+      {
+        "name": "Beru",
+        "level": 193,
+        "xp": 8064,
+        "stage": 7,
+        "owned": true
+      },
+      {
+        "name": "Igris",
+        "level": 76,
+        "xp": 0,
+        "stage": 4,
+        "owned": true
+      },
+      {
+        "name": "Konan",
+        "level": 21,
+        "xp": 0,
+        "stage": 1,
+        "owned": true
+      },
+      {
+        "name": "Pain",
+        "level": 76,
+        "xp": 0,
+        "stage": 4,
+        "owned": true
+      },
+      {
+        "name": "Kakuzu",
+        "level": 44,
+        "xp": 2016,
+        "stage": 1,
+        "owned": true
+      },
+      {
+        "name": "Bardock",
+        "level": 29,
+        "xp": 88,
+        "stage": 1,
+        "owned": true
+      },
+      {
+        "name": "Kabuto",
+        "level": 145,
+        "xp": 1520,
+        "stage": 5,
+        "owned": true
+      },
+      {
+        "name": "Goten",
+        "level": 52,
+        "xp": 2383,
+        "stage": 2,
+        "owned": true
+      },
+      {
+        "name": "Tobirama",
+        "level": 76,
+        "xp": 0,
+        "stage": 4,
+        "owned": true
+      },
+      {
+        "name": "Byakuya Kuchiki",
+        "level": 183,
+        "xp": 5439,
+        "stage": 7,
+        "owned": true
+      },
+      {
+        "name": "Tōshirō Hitsugaya",
+        "level": 76,
+        "xp": 0,
+        "stage": 4,
+        "owned": true
+      },
+      {
+        "name": "Eto Yoshimura",
+        "level": 67,
+        "xp": 2193,
+        "stage": 3,
+        "owned": true
+      },
+      {
+        "name": "Dante Zogratis",
+        "level": 175,
+        "xp": 4600,
+        "stage": 6,
+        "owned": true
+      },
+      {
+        "name": "Rock Lee",
+        "level": 7,
+        "xp": 183,
+        "stage": 0,
+        "owned": true
+      },
+      {
+        "name": "Kiba Inuzuka",
+        "level": 21,
+        "xp": 0,
+        "stage": 1,
+        "owned": true
+      },
+      {
+        "name": "Tenten",
+        "level": 7,
+        "xp": 183,
+        "stage": 0,
+        "owned": true
+      },
+      {
+        "name": "Tapion",
+        "level": 5,
+        "xp": 0,
+        "stage": 0,
+        "owned": true
+      },
+      {
+        "name": "Mestre Kame",
+        "level": 21,
+        "xp": 0,
+        "stage": 1,
+        "owned": true
+      },
+      {
+        "name": "Chaos (Chiaotzu)",
+        "level": 5,
+        "xp": 0,
+        "stage": 0,
+        "owned": true
+      }
+    ],
+    "arena": {
+      "fragments": {
+        "lenda": 0,
+        "caos": 1,
+        "nemesis": 1
+      },
+      "titles": {
+        "lenda": 0,
+        "caos": 6,
+        "nemesis": 3
+      },
+      "lastHour": 499350,
+      "day": "2026-12-19",
+      "uses": 3,
+      "tower": [
+        60,
+        75,
+        90
+      ],
+      "run": {
+        "id": "caos",
+        "hour": 499350,
+        "paid": true,
+        "roster": [
+          "gyomei",
+          "sanji",
+          "n-kabuto",
+          "iy-naraku",
+          "bc-yami-sukehiro",
+          "op-shanks",
+          "uryu",
+          "bc-liebe",
+          "n-orochimaru",
+          "d-majin-boo"
+        ],
+        "status": "eliminated",
+        "results": [
+          {
+            "won": true,
+            "picks": [
+              "n-kabuto",
+              "op-shanks",
+              "iy-naraku",
+              "n-orochimaru",
+              "bc-yami-sukehiro"
+            ],
+            "bans": [
+              "sanji",
+              "bc-liebe",
+              "uryu",
+              "gyomei",
+              "d-whis",
+              "orihime",
+              "d-vegetto",
+              "n-madara"
+            ],
+            "at": "2026-12-19T06:04:42.900Z"
+          },
+          {
+            "won": true,
+            "picks": [
+              "op-shanks",
+              "uryu",
+              "iy-naraku",
+              "n-orochimaru",
+              "bc-yami-sukehiro"
+            ],
+            "bans": [
+              "n-kabuto",
+              "sanji",
+              "gyomei",
+              "bc-liebe",
+              "d-whis",
+              "orihime",
+              "n-naruto-uzumaki",
+              "y-paladino-negro"
+            ],
+            "at": "2026-12-19T06:05:00.600Z"
+          },
+          {
+            "won": false,
+            "picks": [
+              "sanji",
+              "gyomei",
+              "bc-liebe",
+              "bc-yami-sukehiro",
+              "n-orochimaru"
+            ],
+            "bans": [
+              "n-kabuto",
+              "uryu",
+              "op-shanks",
+              "iy-naraku",
+              "d-whis",
+              "jinwoo",
+              "op-monkey-d-luffy",
+              "y-mago-destruicao"
+            ],
+            "at": "2026-12-19T06:05:34.600Z"
+          }
+        ],
+        "format2319": true,
+        "bracket": {
+          "teams": [
+            "Sua guilda",
+            "IA · Eclipse",
+            "IA · Fênix",
+            "IA · Aurora",
+            "IA · Vórtice",
+            "IA · Titãs",
+            "IA · Solaris",
+            "IA · Abismo"
+          ],
+          "quarter": [
+            {
+              "a": "Sua guilda",
+              "b": "IA · Eclipse",
+              "winner": "Sua guilda",
+              "loser": "IA · Eclipse"
+            },
+            {
+              "a": "IA · Fênix",
+              "b": "IA · Aurora",
+              "winner": "IA · Fênix",
+              "loser": "IA · Aurora"
+            },
+            {
+              "a": "IA · Vórtice",
+              "b": "IA · Titãs",
+              "winner": "IA · Titãs",
+              "loser": "IA · Vórtice"
+            },
+            {
+              "a": "IA · Solaris",
+              "b": "IA · Abismo",
+              "winner": "IA · Solaris",
+              "loser": "IA · Abismo"
+            }
+          ],
+          "semi": [
+            {
+              "a": "Sua guilda",
+              "b": "IA · Fênix",
+              "winner": "Sua guilda",
+              "loser": "IA · Fênix"
+            },
+            {
+              "a": "IA · Titãs",
+              "b": "IA · Solaris",
+              "winner": "IA · Solaris",
+              "loser": "IA · Titãs"
+            }
+          ],
+          "final": [
+            {
+              "a": "Sua guilda",
+              "b": "IA · Solaris",
+              "winner": "IA · Solaris",
+              "loser": "Sua guilda"
+            }
+          ],
+          "bronze": [
+            {
+              "a": "IA · Fênix",
+              "b": "IA · Titãs",
+              "winner": "IA · Fênix",
+              "loser": "IA · Titãs"
+            }
+          ]
+        },
+        "place2319": 2,
+        "awarded": true
+      }
+    },
+    "profile": 79,
+    "gold": 12215,
+    "wins": 360,
+    "losses": 104,
+    "owned": 53,
+    "tower": 95,
+    "liga": {
+      "paid": [
+        "gr1",
+        "gr2",
+        "gr3",
+        "semi",
+        "final"
+      ],
+      "championships": 2,
+      "best": "gold",
+      "run": {
+        "results": [
+          {
+            "won": true,
+            "at": "2026-12-01T03:05:33.800Z"
+          },
+          {
+            "won": true,
+            "at": "2026-12-01T03:05:45.300Z"
+          },
+          {
+            "won": true,
+            "at": "2026-12-01T03:06:11.300Z"
+          },
+          {
+            "won": true,
+            "at": "2026-12-01T03:06:33.200Z"
+          },
+          {
+            "won": true,
+            "at": "2026-12-01T03:07:02.500Z"
+          }
+        ],
+        "status": "champion",
+        "startedAt": "2026-12-01T03:05:13.300Z",
+        "paid21": true
+      }
+    },
+    "qualification": {
+      "blast": 1,
+      "beat": 1,
+      "seletiva": 1,
+      "major": 5
+    },
+    "titles": {
+      "blast": 1,
+      "beat": 1,
+      "seletiva": 19
+    },
+    "items": {
+      "lenda": 36,
+      "caos": 12,
+      "nemesis": 5,
+      "despertar": 63,
+      "espiritual": 8,
+      "sagrado": 5,
+      "adamantina": 13
+    },
+    "team": [
+      [
+        "Sanji",
+        {
+          "level": 147,
+          "xp": 593,
+          "stage": 5,
+          "owned": true
+        }
+      ],
+      [
+        "Beru",
+        {
+          "level": 193,
+          "xp": 8064,
+          "stage": 7,
+          "owned": true
+        }
+      ],
+      [
+        "Byakuya Kuchiki",
+        {
+          "level": 183,
+          "xp": 5439,
+          "stage": 7,
+          "owned": true
+        }
+      ],
+      [
+        "Kabuto",
+        {
+          "level": 145,
+          "xp": 1520,
+          "stage": 5,
+          "owned": true
+        }
+      ],
+      [
+        "Dante Zogratis",
+        {
+          "level": 175,
+          "xp": 4600,
+          "stage": 6,
+          "owned": true
+        }
+      ]
+    ]
+  },
+  "notices": [
+    "Byakuya Kuchiki retirado da Guilda.",
+    "Dante Zogratis retirado da Guilda.",
+    "Liebe inscrito na Guilda.",
+    "Orochimaru inscrito na Guilda.",
+    "Majin Boo inscrito na Guilda.",
+    "Inscrição premiada confirmada.",
+    "Vitória! 500 XP/titular · Continue a chave.",
+    "Vitória! 500 XP/titular · Continue a chave.",
+    "Derrota. 200 XP/titular · 2º lugar · 5 fragmentos de Núcleo do Caos · 18 PCG",
+    "Liebe retirado da Guilda.",
+    "Orochimaru retirado da Guilda.",
+    "Majin Boo retirado da Guilda.",
+    "Beru inscrito na Guilda.",
+    "Byakuya Kuchiki inscrito na Guilda.",
+    "Dante Zogratis inscrito na Guilda.",
+    "Recebido: Núcleo do Caos",
+    "Derrota. +200 XP por titular · +100 XP perfil · 0 Gold.",
+    "Vitória! +500 XP por titular · +350 XP perfil · 0 Gold.",
+    "Derrota. +200 XP por titular · +100 XP perfil · 0 Gold.",
+    "Vitória! +500 XP por titular · +350 XP perfil · 0 Gold."
+  ]
+}

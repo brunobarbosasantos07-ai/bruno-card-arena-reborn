@@ -1,0 +1,37 @@
+const fs=require('fs'), vm=require('vm'), path=require('path'), assert=require('assert');
+const root=path.resolve(__dirname,'..');
+const cat=JSON.parse(fs.readFileSync(root+'/CATALOGO_V617.json','utf8'));
+const bal=JSON.parse(fs.readFileSync(root+'/BALANCEAMENTO_116_PERSONAGENS.json','utf8'));
+const storage={}, session={};const app={innerHTML:'',addEventListener:()=>{}};
+const ctx={
+ window:{BRUNO_V617_CATALOG:cat,BRUNO_ROSTER_BALANCE:bal,BrunoSafety:{checkpoint:()=>({ok:true}),status:()=>({count:0}),list:()=>[],makeExport:()=>({}),markExport:()=>{}},scrollTo:()=>{},addEventListener:()=>{}},
+ location:{protocol:'http:',hostname:'127.0.0.1'},
+ document:{getElementById:id=>id==='app'?app:null,querySelector:()=>null,querySelectorAll:()=>[]},
+ localStorage:{getItem:k=>storage[k]??null,setItem:(k,v)=>{storage[k]=String(v)},removeItem:k=>delete storage[k]},
+ sessionStorage:{getItem:k=>session[k]??null,setItem:(k,v)=>{session[k]=String(v)},removeItem:k=>delete session[k]},
+ console,setTimeout:()=>1,clearTimeout:()=>{},confirm:()=>true,alert:()=>{},crypto:require('crypto').webcrypto,TextEncoder,TextDecoder
+};
+
+vm.createContext(ctx);
+vm.runInContext(fs.readFileSync(root+'/box-matrix.js','utf8'),ctx);
+vm.runInContext(fs.readFileSync(root+'/app.js','utf8'),ctx);
+const run=s=>vm.runInContext(s,ctx,{timeout:10000});
+
+// Tests with no rendering overhead; actual browser flows tested separately.
+run('render=()=>{};notify=()=>{}');
+assert(run(`HEROES.length===128&&BOSS_NPCS.length===17&&STARTERS.length===10&&Object.keys(EXCLUSIVE_ORIGIN_2330).length===7`));
+assert(run(`VERSION==='0.23.33'&&HEROES.length===128&&BOSS_NPCS.length===17`));
+run(`logged='tester';data.profiles[logged]=makeProfile('Tester');const pr2331=data.profiles[logged];pr2331.guild={...newGuild(),founded:true,name:'Teste',roster:HEROES.slice(0,10).map(h=>h.id)};pr2331.squad=pr2331.guild.roster.slice(0,5);pr2331.completedIntro=true;for(const id of pr2331.guild.roster)pr2331.heroes[id].owned=true;`);
+assert(run(`!('level' in p().guild)&&!('xp' in p().guild)&&guildReady(p(),'laliga')&&!cupEligible20(p(),'blast')&&!cupEligible20(p(),'beat')&&ready20(p(),'training')`));
+assert(run(`(()=>{const a=p();normalizeLiga(a).championships=1;if(!cupEligible20(a,'blast')||cupEligible20(a,'beat'))return false;compState20(a).titles.blast=1;if(!cupEligible20(a,'beat')||cupEligible20(a,'seletiva'))return false;compState20(a).titles.beat=1;if(!cupEligible20(a,'seletiva')||cupEligible20(a,'major'))return false;compState20(a).titles.seletiva=1;return cupEligible20(a,'major')})()`));
+assert(run(`(()=>{const a=p();if(bossReady2331(a,2))return false;for(const id of a.squad){a.heroes[id].stage=1;a.heroes[id].level=21;}if(!bossReady2331(a,2)||bossReady2331(a,3))return false;for(const id of a.squad){a.heroes[id].stage=5;a.heroes[id].level=101;}a.playerLevel=100;return bossReady2331(a,6)&&!bossReady2331(a,7)&&dungeonEligible22(a,dungeonDefs22()[5])&&!dungeonEligible22(a,dungeonDefs22()[6])})()`));
+assert(run(`(()=>{const a=p(),q=pcg2331(a);if(q.total!==0)return false;pcgAdd2331(a,'major');const r={status:'champion',place2319:1};cupPlacement21(a,'major',4,r);cupPlacement21(a,'major',4,r);return q.total===880&&q.points===880&&q.wins===1&&rewards21(a).boxes.major===3&&addGuildXP21(a,999)===0&&q.total===880})()`));
+assert(run(`(()=>{const a=p(),q=pcg2331(a);for(let i=0;i<10;i++)cupPlacement21(a,'major',4,{status:'champion',place2319:1});if(q.total!==4080||rewards21(a).daily.major!==5)return false;q.season='2020-01';const old=q.total;pcg2331(a);return q.points===0&&q.total===old&&q.archive[0].points===4080})()`));
+assert(run(`(()=>{const a=makeProfile('Legacy');a.guild={name:'Antiga',founded:true,level:50,xp:500,roster:[]};a.liga={championships:2};a.qualification2319={blast:3,beat:2};normalizeProfile(a);return !('level' in a.guild)&&!('xp' in a.guild)&&pcg2331(a).total===200&&pcg2331(a).points===0&&a.legacyQualified2331.beat&&a.legacyQualified2331.seletiva&&pcg2331(a).total===200})()`));
+assert(run(`HEROES.every(h=>power(HERO_BY_ID['n-kiba-inuzuka'],7,200)>power(h,6,180))`));
+assert(run(`guildView().includes('PCG histórico')&&competitiveView().includes('Ranking de guildas')&&profileView232().includes('PCG')&&dungeonsView22().includes('Legend')&&kameAnswer2322('guilda',p()).text.includes('Sem nível')`));
+console.log('PASS progressão sem NV guilda, títulos, classes chefes/dungeons, PCG, limite diário, rollover, migração, telas e potencial');
+
+assert(run(`(()=>{const h={owned:true,stage:5,level:120,xp:0};grantXP(h,1000);return h.xp===4500&&h.level===120})()`));
+assert(run(`(()=>{const a=p(),id=a.squad[0],h=a.heroes[id];h.stage=5;h.level=120;h.xp=0;const pcg=pcg2331(a).total;trainHero2333(id);if(!trainingState2333(a).used||h.level<=120||pcg2331(a).total!==pcg)return false;const snapshot=JSON.stringify(h);trainHero2333(id);if(JSON.stringify(h)!==snapshot)return false;const old=JSON.parse(JSON.stringify(a));normalizeProfile(old);if(!trainingState2333(old).used)return false;a.training2333.day='2000-01-01';if(trainingState2333(a).used)return false;h.level=150;trainHero2333(id);if(trainingState2333(a).used)return false;return kameAnswer2322('treinamento individual',a).text.includes('3.000')&&kameAnswer2322('primeira Nêmesis',a).text.includes('4,5×');})()`));
+console.log('PASS XP por classe, treino uma vez por dia, teto, migração, Kame e PCG intacto');

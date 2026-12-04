@@ -1,0 +1,1055 @@
+{
+  "versaoReferencia": "V0.14.1",
+  "totalPersonagens": 116,
+  "distribuicao": {
+    "pendente_de_balanceamento": 73,
+    "combate_atual": 20,
+    "chefe_exclusivo_catalogo": 23
+  },
+  "personagens": [
+    {
+      "id": "n-naruto-uzumaki",
+      "nome": "Naruto Uzumaki",
+      "anime": "Naruto Clássico",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 6,
+      "funcao5x5": null
+    },
+    {
+      "id": "n-sasuke-uchiha",
+      "nome": "Sasuke Uchiha",
+      "anime": "Naruto Clássico",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 6,
+      "funcao5x5": null
+    },
+    {
+      "id": "n-sakura-haruno",
+      "nome": "Sakura Haruno",
+      "anime": "Naruto Clássico",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 6,
+      "funcao5x5": null
+    },
+    {
+      "id": "n-gaara",
+      "nome": "Gaara",
+      "anime": "Naruto Clássico",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 6,
+      "funcao5x5": null
+    },
+    {
+      "id": "n-jiraiya",
+      "nome": "Jiraiya",
+      "anime": "Naruto Clássico",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 6,
+      "funcao5x5": null
+    },
+    {
+      "id": "n-tsunade",
+      "nome": "Tsunade",
+      "anime": "Naruto Clássico",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 6,
+      "funcao5x5": null
+    },
+    {
+      "id": "n-orochimaru",
+      "nome": "Orochimaru",
+      "anime": "Naruto Clássico",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 6,
+      "funcao5x5": null
+    },
+    {
+      "id": "n-kakashi-hatake",
+      "nome": "Kakashi Hatake",
+      "anime": "Naruto Clássico",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 0,
+      "funcao5x5": null
+    },
+    {
+      "id": "d-son-goku",
+      "nome": "Son Goku",
+      "anime": "Dragon Ball",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 6,
+      "funcao5x5": null
+    },
+    {
+      "id": "d-vegeta",
+      "nome": "Vegeta",
+      "anime": "Dragon Ball",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 6,
+      "funcao5x5": null
+    },
+    {
+      "id": "d-son-gohan",
+      "nome": "Son Gohan",
+      "anime": "Dragon Ball",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "d-c18",
+      "nome": "C18",
+      "anime": "Dragon Ball",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 0,
+      "funcao5x5": null
+    },
+    {
+      "id": "d-c17",
+      "nome": "C17",
+      "anime": "Dragon Ball",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "d-trunks",
+      "nome": "Trunks",
+      "anime": "Dragon Ball",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "d-cell",
+      "nome": "Cell",
+      "anime": "Dragon Ball",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 6,
+      "funcao5x5": null
+    },
+    {
+      "id": "d-majin-boo",
+      "nome": "Majin Boo",
+      "anime": "Dragon Ball",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 6,
+      "funcao5x5": null
+    },
+    {
+      "id": "k-tanjiro-kamado",
+      "nome": "Tanjiro Kamado",
+      "anime": "Demon Slayer",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 6,
+      "funcao5x5": null
+    },
+    {
+      "id": "k-zenitsu-agatsuma",
+      "nome": "Zenitsu Agatsuma",
+      "anime": "Demon Slayer",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 6,
+      "funcao5x5": null
+    },
+    {
+      "id": "k-inosuke-hashibira",
+      "nome": "Inosuke Hashibira",
+      "anime": "Demon Slayer",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 6,
+      "funcao5x5": null
+    },
+    {
+      "id": "k-nezuko-kamado",
+      "nome": "Nezuko Kamado",
+      "anime": "Demon Slayer",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 6,
+      "funcao5x5": null
+    },
+    {
+      "id": "k-giyu-tomioka",
+      "nome": "Giyu Tomioka",
+      "anime": "Demon Slayer",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "k-muichiro-tokito",
+      "nome": "Muichiro Tokito",
+      "anime": "Demon Slayer",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "k-mitsuri-kanroji",
+      "nome": "Mitsuri Kanroji",
+      "anime": "Demon Slayer",
+      "estado": "combate_atual",
+      "personagemJogavelId": "mitsuri",
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": "Atacante"
+    },
+    {
+      "id": "k-shinobu-kocho",
+      "nome": "Shinobu Kocho",
+      "anime": "Demon Slayer",
+      "estado": "combate_atual",
+      "personagemJogavelId": "shinobu",
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": "Healer"
+    },
+    {
+      "id": "k-tengen-uzui",
+      "nome": "Tengen Uzui",
+      "anime": "Demon Slayer",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "k-kyojuro-rengoku",
+      "nome": "Kyojuro Rengoku",
+      "anime": "Demon Slayer",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "k-sanemi-shinazugawa",
+      "nome": "Sanemi Shinazugawa",
+      "anime": "Demon Slayer",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "k-gyomei-himejima",
+      "nome": "Gyomei Himejima",
+      "anime": "Demon Slayer",
+      "estado": "combate_atual",
+      "personagemJogavelId": "gyomei",
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": "Tanque"
+    },
+    {
+      "id": "k-obanai-iguro",
+      "nome": "Obanai Iguro",
+      "anime": "Demon Slayer",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "bc-asta",
+      "nome": "Asta",
+      "anime": "Black Clover",
+      "estado": "combate_atual",
+      "personagemJogavelId": "asta",
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": "Tanque"
+    },
+    {
+      "id": "bc-yuno",
+      "nome": "Yuno",
+      "anime": "Black Clover",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "bc-noelle-silva",
+      "nome": "Noelle Silva",
+      "anime": "Black Clover",
+      "estado": "combate_atual",
+      "personagemJogavelId": "noelle",
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": "Tanque"
+    },
+    {
+      "id": "bc-yami-sukehiro",
+      "nome": "Yami Sukehiro",
+      "anime": "Black Clover",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "bc-liebe",
+      "nome": "Liebe",
+      "anime": "Black Clover",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "op-monkey-d-luffy",
+      "nome": "Monkey D. Luffy",
+      "anime": "One Piece",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "op-roronoa-zoro",
+      "nome": "Roronoa Zoro",
+      "anime": "One Piece",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "op-nami",
+      "nome": "Nami",
+      "anime": "One Piece",
+      "estado": "combate_atual",
+      "personagemJogavelId": "nami",
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": "Arqueira"
+    },
+    {
+      "id": "op-sanji",
+      "nome": "Sanji",
+      "anime": "One Piece",
+      "estado": "combate_atual",
+      "personagemJogavelId": "sanji",
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": "Atacante"
+    },
+    {
+      "id": "op-portgas-d-ace",
+      "nome": "Portgas D. Ace",
+      "anime": "One Piece",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "op-shanks",
+      "nome": "Shanks",
+      "anime": "One Piece",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "iy-inuyasha",
+      "nome": "Inuyasha",
+      "anime": "InuYasha",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "iy-kagome-higurashi",
+      "nome": "Kagome Higurashi",
+      "anime": "InuYasha",
+      "estado": "combate_atual",
+      "personagemJogavelId": "kagome",
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": "Arqueira"
+    },
+    {
+      "id": "iy-sesshomaru",
+      "nome": "Sesshomaru",
+      "anime": "InuYasha",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "iy-kikyo",
+      "nome": "Kikyo",
+      "anime": "InuYasha",
+      "estado": "combate_atual",
+      "personagemJogavelId": "kikyo",
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": "Arqueiro"
+    },
+    {
+      "id": "iy-miroku",
+      "nome": "Miroku",
+      "anime": "InuYasha",
+      "estado": "combate_atual",
+      "personagemJogavelId": "miroku",
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": "Healer"
+    },
+    {
+      "id": "iy-sango",
+      "nome": "Sango",
+      "anime": "InuYasha",
+      "estado": "combate_atual",
+      "personagemJogavelId": "sango",
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": "Assassina"
+    },
+    {
+      "id": "iy-koga",
+      "nome": "Koga",
+      "anime": "InuYasha",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "iy-naraku",
+      "nome": "Naraku",
+      "anime": "InuYasha",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "y-mago-negro",
+      "nome": "Mago Negro",
+      "anime": "Yu-Gi-Oh!",
+      "estado": "chefe_exclusivo_catalogo",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "y-mago-cronicas",
+      "nome": "Mago das Crônicas",
+      "anime": "Yu-Gi-Oh!",
+      "estado": "chefe_exclusivo_catalogo",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "y-maga-negra",
+      "nome": "Maga Negra",
+      "anime": "Yu-Gi-Oh!",
+      "estado": "chefe_exclusivo_catalogo",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "y-mago-destruicao",
+      "nome": "Mago Negro da Destruição",
+      "anime": "Yu-Gi-Oh!",
+      "estado": "chefe_exclusivo_catalogo",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "y-paladino-negro",
+      "nome": "Mago Paladino Negro",
+      "anime": "Yu-Gi-Oh!",
+      "estado": "chefe_exclusivo_catalogo",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "y-mago-quinteto",
+      "nome": "Mago do Quinteto",
+      "anime": "Yu-Gi-Oh!",
+      "estado": "chefe_exclusivo_catalogo",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "n-madara",
+      "nome": "Madara",
+      "anime": "Naruto Clássico",
+      "estado": "chefe_exclusivo_catalogo",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "n-obito",
+      "nome": "Obito",
+      "anime": "Naruto Clássico",
+      "estado": "chefe_exclusivo_catalogo",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "n-minato",
+      "nome": "Minato",
+      "anime": "Naruto Clássico",
+      "estado": "chefe_exclusivo_catalogo",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "n-itachi",
+      "nome": "Itachi",
+      "anime": "Naruto Clássico",
+      "estado": "combate_atual",
+      "personagemJogavelId": "itachi",
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": "Assassino"
+    },
+    {
+      "id": "n-nagato",
+      "nome": "Nagato",
+      "anime": "Naruto Clássico",
+      "estado": "chefe_exclusivo_catalogo",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "n-kaguya",
+      "nome": "Kaguya",
+      "anime": "Naruto Clássico",
+      "estado": "chefe_exclusivo_catalogo",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 1,
+      "funcao5x5": null
+    },
+    {
+      "id": "y-mago-caos",
+      "nome": "Mago do Caos",
+      "anime": "Yu-Gi-Oh!",
+      "estado": "chefe_exclusivo_catalogo",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 1,
+      "funcao5x5": null
+    },
+    {
+      "id": "y-mago-tempo",
+      "nome": "Mago do Tempo",
+      "anime": "Yu-Gi-Oh!",
+      "estado": "chefe_exclusivo_catalogo",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 1,
+      "funcao5x5": null
+    },
+    {
+      "id": "y-exodia",
+      "nome": "Êxodia",
+      "anime": "Yu-Gi-Oh!",
+      "estado": "chefe_exclusivo_catalogo",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 1,
+      "funcao5x5": null
+    },
+    {
+      "id": "n-kyuubi",
+      "nome": "Kyuubi",
+      "anime": "Naruto Clássico",
+      "estado": "chefe_exclusivo_catalogo",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 1,
+      "funcao5x5": null
+    },
+    {
+      "id": "d-broly",
+      "nome": "Broly",
+      "anime": "Dragon Ball",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "n-shikamaru",
+      "nome": "Shikamaru",
+      "anime": "Naruto Clássico",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "n-neji",
+      "nome": "Neji",
+      "anime": "Naruto Clássico",
+      "estado": "combate_atual",
+      "personagemJogavelId": "neji",
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": "Assassino"
+    },
+    {
+      "id": "n-hinata",
+      "nome": "Hinata",
+      "anime": "Naruto Clássico",
+      "estado": "combate_atual",
+      "personagemJogavelId": "hinata",
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": "Healer"
+    },
+    {
+      "id": "d-freeza",
+      "nome": "Freeza",
+      "anime": "Dragon Ball",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "d-bills",
+      "nome": "Bills",
+      "anime": "Dragon Ball",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "sl-choi-jong-in",
+      "nome": "Choi Jong-In",
+      "anime": "Solo Leveling",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "sl-baek-yoonho",
+      "nome": "Baek Yoonho",
+      "anime": "Solo Leveling",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "sl-beru",
+      "nome": "Beru",
+      "anime": "Solo Leveling",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "sl-igris",
+      "nome": "Igris",
+      "anime": "Solo Leveling",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "sl-cha-hae-in",
+      "nome": "Cha Hae-In",
+      "anime": "Solo Leveling",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "sl-sung-jin-woo",
+      "nome": "Sung Jin-Woo",
+      "anime": "Solo Leveling",
+      "estado": "combate_atual",
+      "personagemJogavelId": "jinwoo",
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": "Assassino"
+    },
+    {
+      "id": "n-tobi",
+      "nome": "Tobi",
+      "anime": "Naruto Clássico",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "n-konan",
+      "nome": "Konan",
+      "anime": "Naruto Clássico",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "n-pain",
+      "nome": "Pain",
+      "anime": "Naruto Clássico",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "n-kakuzu",
+      "nome": "Kakuzu",
+      "anime": "Naruto Clássico",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "n-sasori",
+      "nome": "Sasori",
+      "anime": "Naruto Clássico",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "n-kisame",
+      "nome": "Kisame",
+      "anime": "Naruto Clássico",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "n-deidara",
+      "nome": "Deidara",
+      "anime": "Naruto Clássico",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "tg-ken-kaneki",
+      "nome": "Ken Kaneki",
+      "anime": "Tokyo Ghoul",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "d-bardock",
+      "nome": "Bardock",
+      "anime": "Dragon Ball",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "n-kabuto",
+      "nome": "Kabuto",
+      "anime": "Naruto Clássico",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "n-hashirama",
+      "nome": "Hashirama",
+      "anime": "Naruto Clássico",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "d-goten",
+      "nome": "Goten",
+      "anime": "Dragon Ball",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "n-tobirama",
+      "nome": "Tobirama",
+      "anime": "Naruto Clássico",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "k-muzan",
+      "nome": "Muzan Kibutsuji",
+      "anime": "Demon Slayer",
+      "estado": "chefe_exclusivo_catalogo",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 1,
+      "funcao5x5": null
+    },
+    {
+      "id": "k-kokushibo",
+      "nome": "Kokushibo",
+      "anime": "Demon Slayer",
+      "estado": "chefe_exclusivo_catalogo",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "k-doma",
+      "nome": "Doma",
+      "anime": "Demon Slayer",
+      "estado": "chefe_exclusivo_catalogo",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "k-akaza",
+      "nome": "Akaza",
+      "anime": "Demon Slayer",
+      "estado": "chefe_exclusivo_catalogo",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "k-hantengu",
+      "nome": "Hantengu",
+      "anime": "Demon Slayer",
+      "estado": "chefe_exclusivo_catalogo",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "k-gyokko",
+      "nome": "Gyokko",
+      "anime": "Demon Slayer",
+      "estado": "chefe_exclusivo_catalogo",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "k-gyutaro-daki",
+      "nome": "Gyutaro e Daki",
+      "anime": "Demon Slayer",
+      "estado": "chefe_exclusivo_catalogo",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "bl-ichigo",
+      "nome": "Ichigo Kurosaki",
+      "anime": "Bleach",
+      "estado": "combate_atual",
+      "personagemJogavelId": "ichigo",
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": "Atacante"
+    },
+    {
+      "id": "bl-rukia",
+      "nome": "Rukia Kuchiki",
+      "anime": "Bleach",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "bl-renji",
+      "nome": "Renji Abarai",
+      "anime": "Bleach",
+      "estado": "combate_atual",
+      "personagemJogavelId": "renji",
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": "Atacante"
+    },
+    {
+      "id": "bl-uryu",
+      "nome": "Uryū Ishida",
+      "anime": "Bleach",
+      "estado": "combate_atual",
+      "personagemJogavelId": "uryu",
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": "Arqueiro"
+    },
+    {
+      "id": "bl-orihime",
+      "nome": "Orihime Inoue",
+      "anime": "Bleach",
+      "estado": "combate_atual",
+      "personagemJogavelId": "orihime",
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": "Healer"
+    },
+    {
+      "id": "bl-byakuya",
+      "nome": "Byakuya Kuchiki",
+      "anime": "Bleach",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "bl-aizen",
+      "nome": "Sōsuke Aizen",
+      "anime": "Bleach",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "bl-ulquiorra",
+      "nome": "Ulquiorra Cifer",
+      "anime": "Bleach",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "bl-kenpachi",
+      "nome": "Kenpachi Zaraki",
+      "anime": "Bleach",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "bl-toshiro",
+      "nome": "Tōshirō Hitsugaya",
+      "anime": "Bleach",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "bl-grimmjow",
+      "nome": "Grimmjow Jaegerjaquez",
+      "anime": "Bleach",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "k-enmu",
+      "nome": "Enmu",
+      "anime": "Demon Slayer",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "y-zorc",
+      "nome": "Zorc Necrophades",
+      "anime": "Yu-Gi-Oh!",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "tg-eto",
+      "nome": "Eto Yoshimura",
+      "anime": "Tokyo Ghoul",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "iy-magatsuhi",
+      "nome": "Magatsuhi",
+      "anime": "InuYasha",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "bc-dante",
+      "nome": "Dante Zogratis",
+      "anime": "Black Clover",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "op-kaido",
+      "nome": "Kaido",
+      "anime": "One Piece",
+      "estado": "combate_atual",
+      "personagemJogavelId": "kaido",
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": "Tanque"
+    },
+    {
+      "id": "bl-jugram",
+      "nome": "Jugram Haschwalth",
+      "anime": "Bleach",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "sl-antares",
+      "nome": "Antares",
+      "anime": "Solo Leveling",
+      "estado": "pendente_de_balanceamento",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 8,
+      "funcao5x5": null
+    },
+    {
+      "id": "bl-yhwach",
+      "nome": "Yhwach",
+      "anime": "Bleach",
+      "estado": "chefe_exclusivo_catalogo",
+      "personagemJogavelId": null,
+      "artesOriginaisDisponiveis": 1,
+      "funcao5x5": null
+    }
+  ]
+}

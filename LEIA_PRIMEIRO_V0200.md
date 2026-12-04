@@ -1,0 +1,25 @@
+# Bruno Card Arena Reborn V0.20.0 — Circuito Competitivo
+
+**Edição local de desenvolvimento para Windows e navegador. Sem Vercel, sem multiplayer, sem publicação.** Base: ZIP V0.16.2 de 92 personagens. As 736 artes e os 24 personagens pausados permanecem inalterados. O código completo do draft V0.16.3 anterior não estava disponível; a mecânica foi reconstruída conforme as regras documentadas.
+
+## Abrir sem perder a conta
+1. Na versão anterior, abra Segurança e exporte o backup JSON. Guarde o ZIP antigo.
+2. Feche o servidor antigo (Ctrl+C). Extraia este ZIP inteiro em uma pasta nova.
+3. Execute `ABRIR_JOGO_WINDOWS.bat` (requer Python 3). Abra `http://127.0.0.1:8820/index.html?v=0.20.0` no mesmo navegador em que jogava. Não abra apenas o index.html para migrar saves de HTTP.
+4. Entre com sua conta anterior. Se o save estiver em outro navegador/endereço/aparelho, use Segurança → Importar JSON, depois de guardar um backup da conta atual.
+5. Abra Competitivo no menu principal ou Arena → Arena de Picks & Bans e campeonatos. Para entrar, funde uma guilda e inscreva dez personagens recrutados. O modo treino não exige cinco titulares inscritos; os eventos exigem cinco titulares inscritos.
+
+## Atualizações consolidadas
+- Picks & Bans: dez cartas de cada lado, dois bans de cada, cinco picks alternados, 30 segundos por decisão e escolha automática válida. O rival não repete os personagens inscritos do jogador. A carta selecionada mantém nível/evolução reais. Cancelar o draft não custa nada; recarregar cancela draft/combate não concluído, sem conceder recompensas.
+- Sinergias: Chapéus de Palha, Touros Negros, Almas de Karakura, Akatsuki, formação com cinco funções. +3% de ATK/DEF por sinergia, limitado a +6%, para os dois lados. Goku/Vegeta e Naruto/Sasuke não foram incluídos porque estão pausados no elenco atual. Contrajogo: atacante > tanque > assassino > arqueiro > healer > atacante (+8% dano), sem vitória automática. Os bônus são propostas iniciais para ajuste por teste real.
+- IA: cinco estilos de seleção/combate (agressiva, defensiva, estratégica, controladora, adaptativa). A IA leva em conta funções, sinergias e vantagem de papéis. A dificuldade dos adversários usa mediana do nível/evolução dos picks e escala da competição. O resultado depende de atributos e combate real.
+- La-Liga Cup: percurso original, sem bans e inscrição NV 5–30. Campeão agora recruta uma carta ainda não possuída da origem La-Liga. O grupo B continua narrativo. A inscrição original de nível permanece; veteranos acima de NV30 sem inscrição ativa não podem recomeçar essa copa, o que limita o acesso aos cinco recrutamentos exclusivos dela. Isso precisa de decisão de design posterior.
+- Blast Champion, Beat Champion, Seletiva e Cologne Major: três rodadas eliminatórias PvE. Requisitos de Guilda NV 1/3/5/7; cada etapa depois da Blast exige título da anterior. Derrota elimina a inscrição; pode tentar novamente sem pagar. Cada rodada vencedora concede Gold/XP uma vez por mês, e a primeira final vitoriosa por copa/temporada concede um personagem não possuído da origem correta (Comum NV5). Major também concede um item Lenda. A premiação não concede cartas prontas Master/Paladino/Adamantite nem licenças individuais dessas classes: as regras existentes de evolução continuam. O prêmio por título não é vendido na loja.
+- Ranking: classificação dos perfis de guilda do próprio navegador, exclui ADM; não é global. Pontos por primeira vitória de etapa (Blast 20, Beat 30, Seletiva 40, Major 50, chefe 30). Títulos permanentes, histórico das últimas 80 batalhas competitivas e 12 temporadas arquivadas. Não há adversários humanos nem tabela simulada de outros clubes nas copas avançadas.
+- Eventos: 16 chefes ativos como NPCs em desafios 5×5 (1 chefe + 4 rivais); Guilda NV9. Primeira vitória de cada chefe/mês: 180 Gold, 1000 XP e item Chaos; cada quarto chefe diferente vencido concede Nêmesis em vez de Chaos. Não são recrutáveis.
+- Temporada: mês civil UTC, virada no dia 1 à 00:00 UTC. Recomeçam pontos, inscrições e limites de recompensa; títulos, inventário, Gold, evolução e dados anteriores permanecem. Metas de 100/250 pontos concedem 300/600 Gold uma vez por temporada, por coleta manual. A troca é avaliada ao entrar no Competitivo; relógio e dados locais não têm antifraude online. Treino não altera vitórias, Gold, XP ou títulos.
+
+## Segurança e limitações
+Chave nova `bruno_reborn_v0200_competitivo_save`; lê a V0.16.3, V0.16.2 e chaves anteriores sem sobrescrevê-las. O backup JSON continua disponível. A conta ADM de teste continua local: não exponha o servidor à internet. O ZIP original está intacto. Não há alteração nas imagens, molduras ou dados de catálogo.
+
+A versão foi testada com Node e Chromium headless, não em um Windows real. O ambiente bloqueou navegação HTTP local; os testes de interface usaram JS/HTML/CSS em memória e armazenamento simulado. Validação de servidor real, service worker, Safari e persistência nativa no dispositivo ainda é necessária. O balanceamento é inicial; não equivale à validação de todas as 76 cartas/combinações. Leia RELATORIO_TESTES_V0200.md.

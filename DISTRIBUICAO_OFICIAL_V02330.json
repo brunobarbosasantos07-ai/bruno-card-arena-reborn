@@ -1,0 +1,204 @@
+{
+  "founders": [
+    {
+      "id": "d-goten",
+      "name": "Goten",
+      "potential": 46
+    },
+    {
+      "id": "n-rock-lee",
+      "name": "Rock Lee",
+      "potential": 54
+    },
+    {
+      "id": "n-tenten",
+      "name": "Tenten",
+      "potential": 15
+    },
+    {
+      "id": "sango",
+      "name": "Sango",
+      "potential": 36
+    },
+    {
+      "id": "nami",
+      "name": "Nami",
+      "potential": 30
+    },
+    {
+      "id": "d-chiaotzu",
+      "name": "Chaos (Chiaotzu)",
+      "potential": 25
+    },
+    {
+      "id": "hinata",
+      "name": "Hinata",
+      "potential": 39
+    },
+    {
+      "id": "miroku",
+      "name": "Miroku",
+      "potential": 43
+    },
+    {
+      "id": "n-kiba-inuzuka",
+      "name": "Kiba Inuzuka",
+      "potential": 25
+    },
+    {
+      "id": "d-tapion",
+      "name": "Tapion",
+      "potential": 49
+    }
+  ],
+  "boxes": {
+    "Box Elite · La-Liga": [
+      "Enmu",
+      "Neji",
+      "Yushiro",
+      "Mestre Kame",
+      "Tamayo",
+      "Kibito",
+      "Kagome Higurashi",
+      "Koga",
+      "Shikamaru",
+      "Inosuke Hashibira",
+      "Shinobu Kocho",
+      "Bardock",
+      "Zenitsu Agatsuma",
+      "Tengen Uzui",
+      "Nezuko Kamado",
+      "Konan",
+      "Kakuzu",
+      "Mitsuri Kanroji"
+    ],
+    "Box Master · Blast": [
+      "Sasori",
+      "C18",
+      "Deidara",
+      "Magatsuhi",
+      "Renji Abarai",
+      "Baek Yoonho",
+      "Giyu Tomioka",
+      "Sakura Haruno",
+      "Muichiro Tokito",
+      "Choi Jong-In",
+      "Grimmjow Jaegerjaquez",
+      "Tanjiro Kamado",
+      "Kikyo",
+      "Gaara",
+      "Cha Hae-In",
+      "Kaioshin do Leste",
+      "Obanai Iguro",
+      "Sanemi Shinazugawa"
+    ],
+    "Box Paladino · Beat": [
+      "Kisame",
+      "Rukia Kuchiki",
+      "Tsunade",
+      "Jiraiya",
+      "Portgas D. Ace",
+      "Gyomei Himejima",
+      "Eto Yoshimura",
+      "Trunks",
+      "C17",
+      "Inuyasha",
+      "Orochimaru",
+      "Sanji",
+      "Ken Kaneki",
+      "Ulquiorra Cifer",
+      "Tobi",
+      "Kabuto"
+    ],
+    "Box Adamantite · Seletiva": [
+      "Noelle Silva",
+      "Liebe",
+      "Tōshirō Hitsugaya",
+      "Cell",
+      "Igris",
+      "Byakuya Kuchiki",
+      "Tobirama",
+      "Naraku",
+      "Roronoa Zoro",
+      "Orihime Inoue",
+      "Yami Sukehiro",
+      "Pain",
+      "Majin Boo",
+      "Dante Zogratis"
+    ],
+    "Box Legend · Major": [
+      "Piccolo",
+      "Sesshomaru",
+      "Beru",
+      "Maito Gai",
+      "Uryū Ishida",
+      "Jugram Haschwalth",
+      "Kenpachi Zaraki",
+      "Zorc Necrophades",
+      "Kaido",
+      "Hashirama",
+      "Shanks",
+      "Yuno"
+    ],
+    "Box Chaos": [
+      "Asta",
+      "Sasuke Uchiha",
+      "Broly",
+      "Naruto Uzumaki",
+      "Son Gohan",
+      "Vegeta",
+      "Son Goku",
+      "Freeza",
+      "Jiren"
+    ],
+    "Box Nêmesis": [
+      "Antares",
+      "Ichigo Kurosaki",
+      "Sōsuke Aizen",
+      "Vegetto",
+      "Sung Jin-Woo",
+      "Bills",
+      "Whis"
+    ]
+  },
+  "tournament_exclusives": {
+    "laliga": [
+      "Kyojuro Rengoku"
+    ],
+    "blast": [
+      "Kakashi Hatake"
+    ],
+    "beat": [
+      "Itachi"
+    ],
+    "seletiva": [
+      "Monkey D. Luffy"
+    ],
+    "major": [
+      "Gogeta"
+    ],
+    "war": [
+      "Goku Black",
+      "Shisui Uchiha"
+    ]
+  },
+  "event_exclusives": [
+    "Mago Negro",
+    "Mago das Crônicas",
+    "Maga Negra",
+    "Mago Negro da Destruição",
+    "Mago Paladino Negro",
+    "Mago do Quinteto",
+    "Madara",
+    "Obito",
+    "Minato",
+    "Nagato",
+    "Kokushibo",
+    "Doma",
+    "Akaza",
+    "Hantengu",
+    "Gyokko",
+    "Gyutaro e Daki",
+    "Muzan Kibutsuji"
+  ]
+}

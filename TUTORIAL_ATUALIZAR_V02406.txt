@@ -1,0 +1,11 @@
+BRUNO CARD ARENA REBORN V0.24.06 — Recompensas da Jornada
+
+1. Exporte os backups JSON na Central de Segurança em cada aparelho. Guarde os saves existentes. Não apague dados do Safari/Chrome nem desinstale o app.
+2. Extraia o ZIP completo em uma pasta nova, por exemplo C:\Bruno card\V0.24.06.
+3. Feche o Prompt da versão anterior. Execute ABRIR_JOGO_WINDOWS.bat. Use Ctrl+F5 se o navegador mostrar recursos antigos.
+4. Confira V0.24.06. Em conta de teste, compare o saldo antes/depois da fase Portões de Lysor: vitória = 60 Gold, 750 XP para cada carta que tiver espaço para progredir, 600 XP de perfil (até NV 200). Repita: os mesmos valores. Primeira vitória também concede 2 Cristais do Despertar. Derrota/empate: 15 Gold, 187 XP por carta, 150 XP de perfil, sujeitos aos tetos de nível.
+5. Veja o comprovante de XP individual. Cartas no teto da classe mostram zero XP ou somente a parcela que coube até o teto.
+6. Se tudo estiver correto, execute PUBLICAR_IPHONE.bat da pasta nova. Nome: bruno-card-arena-reborn (ENTER se esse for o nome padrão). Criar novo projeto? N. Publicar ou atualizar? S.
+7. Depois de Deployment complete, use https://bruno-card-arena-reborn.pages.dev (não o link de prévia). No iPhone: Mobile & Offline > Verificar > Aplicar atualização, se oferecida. Confira a versão e o progresso.
+
+Nenhuma mudança na chave de save ou no formato de conta. Os saves continuam locais; não há nuvem nesta atualização. A correção vale para as batalhas futuras; não há compensação automática de recompensas anteriores.

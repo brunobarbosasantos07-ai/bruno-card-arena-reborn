@@ -1,0 +1,350 @@
+[
+  {
+    "personagem": "Konan",
+    "classe": "elite",
+    "arquivo": "assets/v617/v660_n_konan_rara_v02317.webp",
+    "anterior": "assets/v617/v660_n_konan_rara.webp",
+    "origem": "konan_quatro_faces_da_arte_de_papel.png",
+    "pixels_originais": [
+      617,
+      617
+    ],
+    "sha256": "b442bc9693e075c1af649e57fcf43e8e09c7f058254f0b9afe2a42cc6b1b3031"
+  },
+  {
+    "personagem": "Konan",
+    "classe": "paladino",
+    "arquivo": "assets/v617/v660_n_konan_gold_v02317.webp",
+    "anterior": "assets/v617/v660_n_konan_gold.webp",
+    "origem": "konan_quatro_faces_da_arte_de_papel.png",
+    "pixels_originais": [
+      617,
+      617
+    ],
+    "sha256": "e5bc58ae3100d4e0b95826535bb16981f320cee06a34e716c39ec0c2516ae64b"
+  },
+  {
+    "personagem": "Konan",
+    "classe": "legend",
+    "arquivo": "assets/v617/v660_n_konan_legend_v02317.webp",
+    "anterior": "assets/v617/v660_n_konan_legend.webp",
+    "origem": "konan_quatro_faces_da_arte_de_papel.png",
+    "pixels_originais": [
+      617,
+      617
+    ],
+    "sha256": "f8a585f8df824d92dc8ae9f5343e75ba55ff71c6364685e4a10bba6e351cd523"
+  },
+  {
+    "personagem": "Konan",
+    "classe": "nemesis",
+    "arquivo": "assets/v617/v660_n_konan_nemesis_v02317.webp",
+    "anterior": "assets/v617/v660_n_konan_nemesis.webp",
+    "origem": "konan_quatro_faces_da_arte_de_papel.png",
+    "pixels_originais": [
+      617,
+      617
+    ],
+    "sha256": "7ad72e17a3e38d532b427375fb347c63f73b3bab14cd5dad66489e4681e6db2a"
+  },
+  {
+    "personagem": "Pain",
+    "classe": "comum",
+    "arquivo": "assets/v617/v660_n_pain_comum_v02317.webp",
+    "anterior": "assets/v617/v660_n_pain_comum.webp",
+    "origem": "cartela_de_poder_do_pain_em_oito_formas.png",
+    "pixels_originais": [
+      434,
+      434
+    ],
+    "sha256": "5de8d74cd1a3f236d38595770be6cb9b4ba8f3a6dfefb4ede0435d67e24c597c"
+  },
+  {
+    "personagem": "Pain",
+    "classe": "elite",
+    "arquivo": "assets/v617/v660_n_pain_rara_v02317.webp",
+    "anterior": "assets/v617/v660_n_pain_rara.webp",
+    "origem": "cartela_de_poder_do_pain_em_oito_formas.png",
+    "pixels_originais": [
+      433,
+      434
+    ],
+    "sha256": "39afd4221c2745af4dcb06e1209a3cf7f77288e582464bb23c6d2f56f493cfa5"
+  },
+  {
+    "personagem": "Pain",
+    "classe": "master",
+    "arquivo": "assets/v617/v660_n_pain_epica_v02317.webp",
+    "anterior": "assets/v617/v660_n_pain_epica.webp",
+    "origem": "cartela_de_poder_do_pain_em_oito_formas.png",
+    "pixels_originais": [
+      433,
+      434
+    ],
+    "sha256": "418ef6c7f38a193ab0774acd8a7d8d5324f764a363b29006e5a8ffd38b3454bc"
+  },
+  {
+    "personagem": "Pain",
+    "classe": "paladino",
+    "arquivo": "assets/v617/v660_n_pain_gold_v02317.webp",
+    "anterior": "assets/v617/v660_n_pain_gold.webp",
+    "origem": "cartela_de_poder_do_pain_em_oito_formas.png",
+    "pixels_originais": [
+      434,
+      434
+    ],
+    "sha256": "78e4a200e7457d23c1d4d9df6faf2ed28de5c9b589be32e9f3ad3da84bbeed91"
+  },
+  {
+    "personagem": "Pain",
+    "classe": "adamantite",
+    "arquivo": "assets/v617/v660_n_pain_master_v02317.webp",
+    "anterior": "assets/v617/v660_n_pain_master.webp",
+    "origem": "cartela_de_poder_do_pain_em_oito_formas.png",
+    "pixels_originais": [
+      434,
+      433
+    ],
+    "sha256": "2fdb780e888a68fc351fbddb011b8e6ad48fdae79608b9fc6883493f8aed3d30"
+  },
+  {
+    "personagem": "Pain",
+    "classe": "legend",
+    "arquivo": "assets/v617/v660_n_pain_legend_v02317.webp",
+    "anterior": "assets/v617/v660_n_pain_legend.webp",
+    "origem": "cartela_de_poder_do_pain_em_oito_formas.png",
+    "pixels_originais": [
+      433,
+      433
+    ],
+    "sha256": "8ae3ca1e2a6dfcc1ddcb0f6621bbf10041c1a6303abd618ec1577ed8ab46d68b"
+  },
+  {
+    "personagem": "Pain",
+    "classe": "chaos",
+    "arquivo": "assets/v617/v660_n_pain_chaos_v02317.webp",
+    "anterior": "assets/v617/v660_n_pain_chaos.webp",
+    "origem": "cartela_de_poder_do_pain_em_oito_formas.png",
+    "pixels_originais": [
+      433,
+      433
+    ],
+    "sha256": "ec43e0d617c29569cf1b557eb65ef32dadf77dc58f4eadf834b9de81c0a3c68c"
+  },
+  {
+    "personagem": "Pain",
+    "classe": "nemesis",
+    "arquivo": "assets/v617/v660_n_pain_nemesis_v02317.webp",
+    "anterior": "assets/v617/v660_n_pain_nemesis.webp",
+    "origem": "cartela_de_poder_do_pain_em_oito_formas.png",
+    "pixels_originais": [
+      434,
+      433
+    ],
+    "sha256": "5cc3fd4ba61bf4ee94f629b82ed499ec9e07af048b0b11366fb99a0354911623"
+  },
+  {
+    "personagem": "Shikamaru",
+    "classe": "comum",
+    "arquivo": "assets/v617/v453_n_shikamaru_comum_v02317.webp",
+    "anterior": "assets/v617/v453_n_shikamaru_comum.webp",
+    "origem": "cartas_épicas_de_shikamaru_e_sombras.png",
+    "pixels_originais": [
+      434,
+      434
+    ],
+    "sha256": "37cda9a473b6f263fc664735bfd37506fa4cf649b6789b905d72d30b6c694f9f"
+  },
+  {
+    "personagem": "Shikamaru",
+    "classe": "elite",
+    "arquivo": "assets/v617/v453_n_shikamaru_rara_v02317.webp",
+    "anterior": "assets/v617/v453_n_shikamaru_rara.webp",
+    "origem": "cartas_épicas_de_shikamaru_e_sombras.png",
+    "pixels_originais": [
+      433,
+      434
+    ],
+    "sha256": "90d1d63ebc9a7b1e7041abfa5974d3b8a3237de2475408ef25917758d62ba330"
+  },
+  {
+    "personagem": "Shikamaru",
+    "classe": "master",
+    "arquivo": "assets/v617/v453_n_shikamaru_epica_v02317.webp",
+    "anterior": "assets/v617/v453_n_shikamaru_epica.webp",
+    "origem": "cartas_épicas_de_shikamaru_e_sombras.png",
+    "pixels_originais": [
+      433,
+      434
+    ],
+    "sha256": "0674d3e602d2725b92c34a2b431cf95000f1dabd5b920595228ccee6b5cefafb"
+  },
+  {
+    "personagem": "Shikamaru",
+    "classe": "paladino",
+    "arquivo": "assets/v617/v453_n_shikamaru_gold_v02317.webp",
+    "anterior": "assets/v617/v453_n_shikamaru_gold.webp",
+    "origem": "cartas_épicas_de_shikamaru_e_sombras.png",
+    "pixels_originais": [
+      434,
+      434
+    ],
+    "sha256": "bb589e7ea07d6659dcb125fcbdcdfa298be6b6f70562513cc04f47dcb0273b79"
+  },
+  {
+    "personagem": "Shikamaru",
+    "classe": "adamantite",
+    "arquivo": "assets/v617/v453_n_shikamaru_master_v02317.webp",
+    "anterior": "assets/v617/v453_n_shikamaru_master.webp",
+    "origem": "cartas_épicas_de_shikamaru_e_sombras.png",
+    "pixels_originais": [
+      434,
+      433
+    ],
+    "sha256": "6eac806d423f4aa6cd999f28590b88ab820e1ef7ad090c412d082d14ece89f26"
+  },
+  {
+    "personagem": "Shikamaru",
+    "classe": "legend",
+    "arquivo": "assets/v617/v453_n_shikamaru_legend_v02317.webp",
+    "anterior": "assets/v617/v453_n_shikamaru_legend.webp",
+    "origem": "cartas_épicas_de_shikamaru_e_sombras.png",
+    "pixels_originais": [
+      433,
+      433
+    ],
+    "sha256": "4e233420ca49823ed9b3cafe11ada3d9b330c1c015990efabf3d811abc7d9d70"
+  },
+  {
+    "personagem": "Shikamaru",
+    "classe": "chaos",
+    "arquivo": "assets/v617/v453_n_shikamaru_chaos_v02317.webp",
+    "anterior": "assets/v617/v453_n_shikamaru_chaos.webp",
+    "origem": "cartas_épicas_de_shikamaru_e_sombras.png",
+    "pixels_originais": [
+      433,
+      433
+    ],
+    "sha256": "de0f5911f4651532dc9c53d82f0b4e37665fe06afa2f3b2713e40981b64f6823"
+  },
+  {
+    "personagem": "Shikamaru",
+    "classe": "nemesis",
+    "arquivo": "assets/v617/v453_n_shikamaru_nemesis_v02317.webp",
+    "anterior": "assets/v617/v453_n_shikamaru_nemesis.webp",
+    "origem": "cartas_épicas_de_shikamaru_e_sombras.png",
+    "pixels_originais": [
+      434,
+      433
+    ],
+    "sha256": "7985dd57a3890c26b49ef8e9ec62ac0b7fe2a8aecbedef6d01462cf9b4ddeec5"
+  },
+  {
+    "personagem": "Tenten",
+    "classe": "comum",
+    "arquivo": "assets/naruto/n-tenten_comum_v02317.webp",
+    "anterior": "assets/naruto/n-tenten_comum.webp",
+    "origem": "tenten_mestra_suprema_das_armas.png",
+    "pixels_originais": [
+      502,
+      503
+    ],
+    "sha256": "feb444112c49b0c884611643e6b7a58f10153f6c05dc4c79ba7e5f1c628aee8a"
+  },
+  {
+    "personagem": "Tenten",
+    "classe": "elite",
+    "arquivo": "assets/naruto/n-tenten_elite_v02317.webp",
+    "anterior": "assets/naruto/n-tenten_elite.webp",
+    "origem": "tenten_mestra_suprema_das_armas.png",
+    "pixels_originais": [
+      502,
+      503
+    ],
+    "sha256": "3d4fb15a02f7632cbeb79d6bf3c6b26fe52991042a3b683bfb788847353098f1"
+  },
+  {
+    "personagem": "Tenten",
+    "classe": "master",
+    "arquivo": "assets/naruto/n-tenten_master_v02317.webp",
+    "anterior": "assets/naruto/n-tenten_master.webp",
+    "origem": "tenten_mestra_suprema_das_armas.png",
+    "pixels_originais": [
+      502,
+      503
+    ],
+    "sha256": "8661d291f5c29e816b809ae9ab53fbe01644852885e9061db87eb2d521a1b9c4"
+  },
+  {
+    "personagem": "Tenten",
+    "classe": "paladino",
+    "arquivo": "assets/naruto/n-tenten_paladino_v02317.webp",
+    "anterior": "assets/naruto/n-tenten_paladino.webp",
+    "origem": "tenten_mestra_suprema_das_armas.png",
+    "pixels_originais": [
+      758,
+      503
+    ],
+    "sha256": "abb055abff3715b623dff9ff005b6080d3bdab41cb9b6674c8aa38c319106d9d"
+  },
+  {
+    "personagem": "Tenten",
+    "classe": "adamantite",
+    "arquivo": "assets/naruto/n-tenten_adamantite_v02317.webp",
+    "anterior": "assets/naruto/n-tenten_adamantite.webp",
+    "origem": "tenten_mestra_suprema_das_armas.png",
+    "pixels_originais": [
+      758,
+      503
+    ],
+    "sha256": "f86c5b564ac9336119d38514ffa75ae60cd00b91c4e85d96dc9a28cc662a2df6"
+  },
+  {
+    "personagem": "Kisame",
+    "classe": "nemesis",
+    "arquivo": "assets/v617/v453_n_kisame_nemesis_v02317.webp",
+    "anterior": "assets/v617/v453_n_kisame_nemesis.webp",
+    "origem": "kisame_no_vórtice_carmesim.png",
+    "pixels_originais": [
+      1086,
+      1448
+    ],
+    "sha256": "3c4623446b1f4b3de6f5ef75411f1b1c442185518c3e144266258cfc3623dd57"
+  },
+  {
+    "personagem": "Sasuke Uchiha",
+    "classe": "elite",
+    "arquivo": "assets/naruto/n-sasuke-uchiha_elite_v02317.webp",
+    "anterior": "assets/naruto/n-sasuke-uchiha_elite.webp",
+    "origem": "sasuke_em_transformação_amaldiçoada.png",
+    "pixels_originais": [
+      1086,
+      1448
+    ],
+    "sha256": "d3ac17f37d39f248f91eaea0d927a83488817e4011e2ff61bf799bb221a8fbe5"
+  },
+  {
+    "personagem": "Naruto Uzumaki",
+    "classe": "elite",
+    "arquivo": "assets/naruto/n-naruto-uzumaki_elite_v02317.webp",
+    "anterior": "assets/naruto/n-naruto-uzumaki_elite.webp",
+    "origem": "naruto_em_fúria_da_nove_caudas.png",
+    "pixels_originais": [
+      1086,
+      1448
+    ],
+    "sha256": "4d668cf0dde466921aa2bfe9c12c80dc7b98a416eece770accb67b2306c49ed1"
+  },
+  {
+    "personagem": "Tobi",
+    "classe": "elite",
+    "arquivo": "assets/v617/v453_n_tobi_rara_v02317.webp",
+    "anterior": "assets/v617/v453_n_tobi_rara.webp",
+    "origem": "tobi_no_vórtice_esmeralda.png",
+    "pixels_originais": [
+      1086,
+      1448
+    ],
+    "sha256": "58f9c057de973241eca5b005e99eb6f5a15402690c8429d5799e54b4035abfee"
+  }
+]

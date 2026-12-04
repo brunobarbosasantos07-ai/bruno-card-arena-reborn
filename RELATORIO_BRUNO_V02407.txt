@@ -1,0 +1,14 @@
+BRUNO CARD ARENA REBORN — V0.24.07 CLOUD PILOTO
+Base: ZIP completo V0.24.06.
+
+Alterações: painel Bruno Arena Cloud; chave aleatória de 256 bits; API Pages Functions com hash SHA-256 da chave; armazenamento D1 com revisão monotônica, atualização condicional e histórico de 3 versões anteriores; sincronização opt-in após ações salvas, na reconexão e ao voltar ao aplicativo; vínculo e recuperação em outro aparelho; escolha explícita em conflitos; checkpoint local antes de substituir o perfil; bloqueio de ADM; cache offline versionado; publicador inclui API e inicialização do banco.
+
+Testes executados e aprovados:
+- node tests/test_v02407_cloud.mjs: API real em SQLite local com adaptador D1; autorização por chave, origem cruzada negada, isolamento, criação duplicada, CAS, conflito, limite 1,5 MB, histórico de três versões, sem cache; dois clientes simulados com ida e volta, conflito local/nuvem e bloqueio em batalha.
+- node tests/test_v02407_migration.js: motor real V0.24.06 -> V0.24.07, cinco perfis sintéticos preservados; bridge real do jogo aplicou cópia com checkpoint, rejeitou quota, perfil incompatível e ADM, recuperou conta local com PBKDF2 e preservou outras contas.
+- node tests/test_v02406_journey.js: recompensas de vitória, repetição, derrota, XP de perfil e das cartas, outros modos.
+- node tests/test_v02407_regression.js: regressão de economia, elenco, premiações, menus e 1192 artes.
+- node tests/test_v02407_worker.js: 2161 imagens por hash e shell versionado offline.
+- Validação de sintaxe JS e Python.
+
+Limitações: Chromium bloqueou a navegação (ERR_BLOCKED_BY_ADMINISTRATOR); teste visual/integral no iPhone e execução na Cloudflare real não foram realizados. O D1 e seu binding precisam ser criados na conta do proprietário. O publicador não foi executado na conta real. Versão piloto; testar primeiro com conta fictícia, manter backups reais. Não há recuperação por e-mail, revogação de chave, interface para restaurar histórico remoto, merge automático ou validação competitiva do servidor. O servidor não recebe senhas locais; recebe o perfil completo. Não há ranking global ou PvP real. A sincronização é para o endereço oficial HTTPS, não localhost. Se dois aparelhos forem usados ao mesmo tempo, pode haver conflito; escolha explícita não mescla progresso.

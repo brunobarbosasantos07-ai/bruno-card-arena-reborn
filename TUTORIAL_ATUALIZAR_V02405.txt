@@ -1,0 +1,12 @@
+ATUALIZAR BRUNO REBORN V0.24.05
+
+1. Peça aos jogadores para exportarem o backup JSON na Central de Segurança; guarde os arquivos. Não desinstale o jogo nem limpe os dados do navegador.
+2. Baixe o ZIP V0.24.05 e extraia em pasta nova, por exemplo C:\Bruno card\V0.24.05. Não sobreponha versões.
+3. Feche o prompt da versão anterior. Execute ABRIR_JOGO_WINDOWS.bat na pasta nova. Pressione Ctrl+F5 se as imagens antigas estiverem em cache.
+4. Confira versão 0.24.05. Teste em uma conta local de teste: Inventário > Minhas cartas, abrir confirmação, cancelar e verificar que a carta continua. Depois confirme a conversão de uma carta dispensável. Confira saldo e custo de evolução.
+5. Se o teste estiver correto, execute PUBLICAR_IPHONE.bat da pasta nova.
+6. Nome do projeto: bruno-card-arena-reborn (ENTER somente se esse for o nome mostrado). Criar novo projeto? N. Publicar ou atualizar? S.
+7. Após Deployment complete, use https://bruno-card-arena-reborn.pages.dev. No iPhone, Mobile & Offline > Verificar > Aplicar atualização, se oferecida; complete o download offline.
+8. Confira inventário, saldo, equipe e versão antes de jogar. Se houver qualquer anomalia, não importe um save antigo sem proteger o atual.
+
+Outro Wi-Fi não altera o projeto ou os saves locais. O armazenamento ainda não sincroniza entre aparelhos.

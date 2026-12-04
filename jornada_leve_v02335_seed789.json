@@ -1,0 +1,534 @@
+{
+  "founders": [
+    "Goten",
+    "Sango",
+    "Nami",
+    "Miroku",
+    "Kiba Inuzuka"
+  ],
+  "day": 7,
+  "battles": 22,
+  "turns": 883,
+  "events": [
+    {
+      "event": "guild founded",
+      "day": 1,
+      "battles": 4,
+      "profile": 12,
+      "gold": 40
+    },
+    {
+      "event": "primeira Legend",
+      "day": 5,
+      "battles": 16,
+      "profile": 14,
+      "owned": 6
+    },
+    {
+      "event": "primeira Chaos",
+      "day": 6,
+      "battles": 19,
+      "profile": 14,
+      "owned": 6
+    },
+    {
+      "event": "primeira Nemesis",
+      "day": 7,
+      "battles": 22,
+      "profile": 15,
+      "owned": 6
+    }
+  ],
+  "modes": {
+    "campaign": {
+      "n": 22,
+      "w": 22,
+      "turns": 883,
+      "timeout": 0,
+      "gold": 610,
+      "xp": 7878
+    }
+  },
+  "milestones": [],
+  "daily": [
+    {
+      "day": 1,
+      "battles": 4,
+      "total": 4,
+      "profile": 12,
+      "gold": 40,
+      "owned": 6,
+      "tower": 0,
+      "classes": [
+        5,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "levels": [
+        21,
+        13,
+        13,
+        13,
+        13
+      ],
+      "route": {
+        "id": "d-goten",
+        "steps": 1,
+        "lastDay": "2026-11-30",
+        "lastWins": 4,
+        "done": false
+      },
+      "focus": {
+        "level": 21,
+        "xp": 0,
+        "stage": 1,
+        "owned": true
+      },
+      "wins": 4
+    },
+    {
+      "day": 2,
+      "battles": 3,
+      "total": 7,
+      "profile": 12,
+      "gold": 85,
+      "owned": 6,
+      "tower": 0,
+      "classes": [
+        5,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "levels": [
+        46,
+        14,
+        14,
+        14,
+        14
+      ],
+      "route": {
+        "id": "d-goten",
+        "steps": 2,
+        "lastDay": "2026-12-01",
+        "lastWins": 7,
+        "done": false
+      },
+      "focus": {
+        "level": 46,
+        "xp": 0,
+        "stage": 2,
+        "owned": true
+      },
+      "wins": 3
+    },
+    {
+      "day": 3,
+      "battles": 3,
+      "total": 10,
+      "profile": 13,
+      "gold": 130,
+      "owned": 6,
+      "tower": 0,
+      "classes": [
+        5,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "levels": [
+        61,
+        14,
+        14,
+        14,
+        14
+      ],
+      "route": {
+        "id": "d-goten",
+        "steps": 3,
+        "lastDay": "2026-12-02",
+        "lastWins": 10,
+        "done": false
+      },
+      "focus": {
+        "level": 61,
+        "xp": 0,
+        "stage": 3,
+        "owned": true
+      },
+      "wins": 3
+    },
+    {
+      "day": 4,
+      "battles": 3,
+      "total": 13,
+      "profile": 14,
+      "gold": 175,
+      "owned": 6,
+      "tower": 0,
+      "classes": [
+        5,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "levels": [
+        80,
+        15,
+        15,
+        15,
+        15
+      ],
+      "route": {
+        "id": "d-goten",
+        "steps": 4,
+        "lastDay": "2026-12-03",
+        "lastWins": 13,
+        "done": false
+      },
+      "focus": {
+        "level": 80,
+        "xp": 0,
+        "stage": 4,
+        "owned": true
+      },
+      "wins": 3
+    },
+    {
+      "day": 5,
+      "battles": 3,
+      "total": 16,
+      "profile": 14,
+      "gold": 220,
+      "owned": 6,
+      "tower": 0,
+      "classes": [
+        5,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "levels": [
+        101,
+        16,
+        16,
+        16,
+        16
+      ],
+      "route": {
+        "id": "d-goten",
+        "steps": 5,
+        "lastDay": "2026-12-04",
+        "lastWins": 16,
+        "done": false
+      },
+      "focus": {
+        "level": 101,
+        "xp": 0,
+        "stage": 5,
+        "owned": true
+      },
+      "wins": 3
+    },
+    {
+      "day": 6,
+      "battles": 3,
+      "total": 19,
+      "profile": 14,
+      "gold": 265,
+      "owned": 6,
+      "tower": 0,
+      "classes": [
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "levels": [
+        151,
+        16,
+        16,
+        16,
+        16
+      ],
+      "route": {
+        "id": "d-goten",
+        "steps": 6,
+        "lastDay": "2026-12-05",
+        "lastWins": 19,
+        "done": false
+      },
+      "focus": {
+        "level": 151,
+        "xp": 0,
+        "stage": 6,
+        "owned": true
+      },
+      "wins": 3
+    },
+    {
+      "day": 7,
+      "battles": 3,
+      "total": 22,
+      "profile": 15,
+      "gold": 310,
+      "owned": 6,
+      "tower": 0,
+      "classes": [
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "levels": [
+        181,
+        17,
+        17,
+        17,
+        17
+      ],
+      "route": {
+        "id": "d-goten",
+        "steps": 7,
+        "lastDay": "2026-12-06",
+        "lastWins": 22,
+        "done": true
+      },
+      "focus": {
+        "level": 181,
+        "xp": 0,
+        "stage": 7,
+        "owned": true
+      },
+      "wins": 3
+    }
+  ],
+  "final": {
+    "firstAsc": {
+      "id": "d-goten",
+      "steps": 7,
+      "lastDay": "2026-12-06",
+      "lastWins": 22,
+      "done": true
+    },
+    "guild": {
+      "name": "Jornada teste",
+      "founded": true,
+      "roster": [
+        "d-goten",
+        "sango",
+        "nami",
+        "miroku",
+        "n-kiba-inuzuka",
+        "n-tenten"
+      ],
+      "wins": 18,
+      "createdAt": "2026-11-30T03:00:39.900Z",
+      "pcg": {
+        "season": "2026-12",
+        "points": 0,
+        "wins": 0,
+        "total": 0,
+        "totalWins": 0,
+        "archive": [
+          {
+            "season": "2026-11",
+            "points": 0,
+            "wins": 0
+          }
+        ]
+      },
+      "dailyDate": "2026-12-06",
+      "dailyWins": 3
+    },
+    "classes": [
+      5,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "collection": [
+      {
+        "name": "Sango",
+        "level": 17,
+        "xp": 156,
+        "stage": 0,
+        "owned": true
+      },
+      {
+        "name": "Nami",
+        "level": 17,
+        "xp": 156,
+        "stage": 0,
+        "owned": true
+      },
+      {
+        "name": "Miroku",
+        "level": 17,
+        "xp": 156,
+        "stage": 0,
+        "owned": true
+      },
+      {
+        "name": "Goten",
+        "level": 181,
+        "xp": 0,
+        "stage": 7,
+        "owned": true
+      },
+      {
+        "name": "Kiba Inuzuka",
+        "level": 17,
+        "xp": 156,
+        "stage": 0,
+        "owned": true
+      },
+      {
+        "name": "Tenten",
+        "level": 5,
+        "xp": 0,
+        "stage": 0,
+        "owned": true
+      }
+    ],
+    "arena": {
+      "fragments": {
+        "lenda": 0,
+        "caos": 0,
+        "nemesis": 0
+      },
+      "titles": {
+        "lenda": 0,
+        "caos": 0,
+        "nemesis": 0
+      },
+      "lastHour": -1,
+      "day": "2026-12-06",
+      "uses": 0,
+      "tower": []
+    },
+    "profile": 15,
+    "gold": 310,
+    "wins": 22,
+    "losses": 0,
+    "owned": 6,
+    "tower": 0,
+    "liga": {
+      "paid": [],
+      "championships": 0,
+      "best": null
+    },
+    "titles": {},
+    "items": {
+      "lenda": 0,
+      "caos": 0,
+      "nemesis": 0,
+      "despertar": 8,
+      "espiritual": 0,
+      "sagrado": 0,
+      "adamantina": 0
+    },
+    "team": [
+      [
+        "Goten",
+        {
+          "level": 181,
+          "xp": 0,
+          "stage": 7,
+          "owned": true
+        }
+      ],
+      [
+        "Sango",
+        {
+          "level": 17,
+          "xp": 156,
+          "stage": 0,
+          "owned": true
+        }
+      ],
+      [
+        "Nami",
+        {
+          "level": 17,
+          "xp": 156,
+          "stage": 0,
+          "owned": true
+        }
+      ],
+      [
+        "Miroku",
+        {
+          "level": 17,
+          "xp": 156,
+          "stage": 0,
+          "owned": true
+        }
+      ],
+      [
+        "Kiba Inuzuka",
+        {
+          "level": 17,
+          "xp": 156,
+          "stage": 0,
+          "owned": true
+        }
+      ]
+    ]
+  },
+  "notices": [
+    "Vitória! +184 XP e +15 Gold.",
+    "Vitória! +173 XP e +15 Gold.",
+    "Vitória! +173 XP e +15 Gold.",
+    "Etapa 3/7 concluída: Paladino.",
+    "Vitória! +173 XP e +15 Gold.",
+    "Vitória! +173 XP e +15 Gold.",
+    "Vitória! +173 XP e +15 Gold.",
+    "Etapa 4/7 concluída: Adamantite.",
+    "Vitória! +161 XP e +15 Gold.",
+    "Vitória! +161 XP e +15 Gold.",
+    "Vitória! +161 XP e +15 Gold.",
+    "Etapa 5/7 concluída: Legend.",
+    "Vitória! +161 XP e +15 Gold.",
+    "Vitória! +161 XP e +15 Gold.",
+    "Vitória! +161 XP e +15 Gold.",
+    "Etapa 6/7 concluída: Chaos.",
+    "Vitória! +161 XP e +15 Gold.",
+    "Vitória! +150 XP e +15 Gold.",
+    "Vitória! +150 XP e +15 Gold.",
+    "Primeira Nêmesis conquistada!"
+  ]
+}

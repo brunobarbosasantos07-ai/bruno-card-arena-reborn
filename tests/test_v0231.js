@@ -1,0 +1,57 @@
+const fs=require('fs'), vm=require('vm'), path=require('path'), assert=require('assert');
+const root=path.resolve(__dirname,'..');
+const cat=JSON.parse(fs.readFileSync(root+'/CATALOGO_V617.json','utf8'));
+const bal=JSON.parse(fs.readFileSync(root+'/BALANCEAMENTO_116_PERSONAGENS.json','utf8'));
+const storage={}, session={};const app={innerHTML:'',addEventListener:()=>{}};
+const ctx={
+ window:{BRUNO_V617_CATALOG:cat,BRUNO_ROSTER_BALANCE:bal,BrunoSafety:{checkpoint:()=>({ok:true}),status:()=>({count:0}),list:()=>[],makeExport:()=>({}),markExport:()=>{}},scrollTo:()=>{},addEventListener:()=>{}},
+ location:{protocol:'http:',hostname:'127.0.0.1'},
+ document:{getElementById:id=>id==='app'?app:null,querySelector:()=>null,querySelectorAll:()=>[]},
+ localStorage:{getItem:k=>storage[k]??null,setItem:(k,v)=>{storage[k]=String(v)},removeItem:k=>delete storage[k]},
+ sessionStorage:{getItem:k=>session[k]??null,setItem:(k,v)=>{session[k]=String(v)},removeItem:k=>delete session[k]},
+ console,setTimeout:()=>1,clearTimeout:()=>{},confirm:()=>true,alert:()=>{},crypto:require('crypto').webcrypto,TextEncoder,TextDecoder
+};
+const old={name:'Veterano',completedIntro:true,playerLevel:42,playerXp:155,
+ gold:575,gems:3,wins:6,losses:2,arenaWins:4,heroes:{},
+ squad:['n-naruto-uzumaki','n-sasuke-uchiha','renji','nami','miroku'],
+ guild:{name:'Fênix',founded:true,level:5,xp:189,wins:20,dailyDate:'',dailyWins:0,roster:['n-naruto-uzumaki','n-sasuke-uchiha','renji','nami','miroku','sanji','sango','kagome','asta','noelle']},
+ essence:{'n-naruto-uzumaki':22,renji:8},journeyBoxes:0,journeyHistory:[],missions:[],battleLog:[],recruits:{},items:{lenda:0,caos:0,nemesis:0},arenaBonusDay:'',arenaBonusWins:0,starterBox:null,liga:{paid:[],run:{results:[{won:true,at:'2026-11-28'}],status:'active'}}};
+for(const [id,stage,lv] of [['n-naruto-uzumaki',5,140],['n-sasuke-uchiha',7,200],['renji',7,200],['nami',3,75],['miroku',7,200],['sanji',0,5],['sango',0,5],['kagome',0,5],['asta',0,5],['noelle',0,5]])old.heroes[id]={stage,level:lv,xp:0,owned:true};
+storage['bruno_reborn_v0161_evolucoes_guilda_save']=JSON.stringify({version:'0.16.1',profiles:{veterano:old}});
+old.competitive20={season:new Date().toISOString().slice(0,7),titles:{blast:2},runs:{},claimed:{},bossWins:{},points:123,wins:4,losses:1,archive:[],history:[]};
+storage['bruno_reborn_v0200_competitivo_save']=JSON.stringify({version:'0.20.0',profiles:{veterano:old}});
+old.items={lenda:3,caos:4,nemesis:5};old.rewards21={boxes:{blast:4},fragments:{blast:130},daily:{}};storage['bruno_reborn_v0211_inventario_save']=JSON.stringify({version:'0.21.1',profiles:{veterano:old}}); storage['bruno_reborn_v0210_guildas_save']=JSON.stringify({version:'0.21.0',profiles:{veterano:old}});const old21=storage['bruno_reborn_v0210_guildas_save'];
+const old20=storage['bruno_reborn_v0200_competitivo_save'];
+old.adventure22={day:new Date().toISOString().slice(0,10),balls:[2,1,1,1,1,1],trophies:3,wishes:2,cupUses:0,run:null,history:[]};storage["bruno_reborn_v0220_dungeons_save"]=JSON.stringify({version:"0.22.0",profiles:{veterano:old}});const old22=storage["bruno_reborn_v0220_dungeons_save"];
+old.cups23={naruto:{day:new Date().toISOString().slice(0,10),balls:[1,4,0,0,0,0],trophies:2,wishes:1,cupUses:0,history:[]}};storage["bruno_reborn_v0230_cups_save"]=JSON.stringify({version:"0.23.0",profiles:{veterano:old}});const old23=storage["bruno_reborn_v0230_cups_save"];
+vm.createContext(ctx);
+vm.runInContext(fs.readFileSync(root+'/box-matrix.js','utf8'),ctx,{timeout:10000});
+vm.runInContext(fs.readFileSync(root+'/app.js','utf8'),ctx,{timeout:10000});
+const run=s=>vm.runInContext(s,ctx,{timeout:10000});
+
+run('logged="veterano"');
+assert(run('VERSION==="0.23.1"&&state22(p()).balls[0]===2&&state22(p()).trophies===3&&state22(p()).wishes===2&&p().items.lenda===3&&rewards21(p()).boxes.blast===4'));
+assert(run('save()'));assert.equal(storage['bruno_reborn_v0220_dungeons_save'],old22);assert.equal(storage['bruno_reborn_v0230_cups_save'],old23);assert(storage['bruno_reborn_v0231_cups_save']);assert(run('cupState23(p(),"naruto").balls[1]===4&&cupState23(p(),"naruto").trophies===2&&cupState23(p(),"inuyasha").balls.every(n=>n===0)&&cupState23(p(),"clover").balls.every(n=>n===0)'));
+const ids=run('Object.keys(cupDefs23())');assert.equal(ids.length,8);
+for(const id of ids){
+ const setup=`(()=>{const pr=p();pr.completedIntro=true;const pool=cupPool23('${id}'),others=HEROES.filter(h=>!pool.includes(h)).slice(0,5);pr.guild={...newGuild(),founded:true,level:10,roster:[...pool.slice(0,5),...others].map(h=>h.id)};pr.squad=pr.guild.roster.slice(0,5);for(const h of HEROES)pr.heroes[h.id]={owned:pr.guild.roster.includes(h.id),stage:0,level:5,xp:0};for(const k of Object.keys(cupDefs23()))cupState23(pr,k).cupUses=0;const s=cupState23(pr,'${id}');s.balls=[0,0,0,0,0,0];s.trophies=0;s.run=null;ui.fight=null;return eligible23(pr,'${id}');})()`;
+ assert(run(setup),id+' eligibility');
+ for(const [place,outcomes] of [[1,[true,true,true]],[2,[true,true,false]],[3,[true,false,true]],[4,[true,false,false]],[5,[false]]]){
+  assert(run(setup));run(`registerCup23('${id}')`);assert(run(`cupState23(p(),'${id}').run.bracket.teams.length===8`));
+  for(const won of outcomes){run(`playCup23('${id}')`);assert(run(`ui.fight.foes.length===5&&ui.fight.foes.every(u=>cupPool23('${id}').some(h=>h.id===u.id))`));run(`ui.fight.${won?'foes':'allies'}.forEach(u=>u.hp=0);finishFight()`);}
+  assert(run(`(()=>{const s=cupState23(p(),'${id}');return s.run.place===${place}&&s.run.paid&&Object.values(s.run.bracket).slice(1).reduce((n,a)=>n+a.length,0)===8&&s.balls.reduce((a,b)=>a+b,0)===${place===1?2:place<4?1:0}&&s.history[0].balls.every(n=>n<=${place===1?6:place===2?4:place===3?3:0});})()`),id+' place '+place);
+  assert(run(`(()=>{const g=p().gold;finishFight();return p().gold===g})()`));
+ }
+ assert(run(setup));assert(run(`(()=>{const pr=p(),s=cupState23(pr,'${id}');s.balls=[2,1,1,1,1,1];const old=pr.gold;redeemCup23('${id}','gold');return pr.gold===old+2000&&s.balls.join(',')==='1,0,0,0,0,0';})()`));
+ assert(run(`(()=>{const pr=p(),s=cupState23(pr,'${id}');s.balls=[1,1,1,1,1,1];const before=HEROES.filter(h=>pr.heroes[h.id].owned).length;redeemCup23('${id}','legend');return HEROES.filter(h=>pr.heroes[h.id].owned).length===before+1&&HEROES.filter(h=>pr.heroes[h.id].stage===5).every(h=>cupPool23('${id}').includes(h))&&s.balls.every(n=>n===0);})()`));
+ assert(run(`(()=>{const pr=p(),s=cupState23(pr,'${id}');s.balls=[1,1,1,1,1,1];const other=pr.guild.roster.find(h=>!cupPool23('${id}').some(x=>x.id===h));redeemCup23('${id}','essence',other);return s.balls.every(n=>n===1);})()`));
+ assert(run(`(()=>{const pr=p(),s=cupState23(pr,'${id}');const h=cupMembers23(pr,'${id}')[0],n=pr.essence[h]||0;redeemCup23('${id}','essence',h);return pr.essence[h]===n+120&&s.balls.every(n=>n===0);})()`));
+ console.log('PASS',id,'all placements, universe opponents, gold, legend, essences');
+}
+assert(run(`(()=>{const pr=p();const s=cupState23(pr,'demon');s.balls=[1,1,1,1,1,1];const n=rewards21(pr).fragments.blast;redeemCup23('demon','fragments','blast');return rewards21(pr).fragments.blast===n+300&&s.balls.every(n=>n===0);})()`));
+assert(run(`(()=>{const pr=p();const s=cupState23(pr,'demon');s.balls=[1,1,1,1,1,1];pr.playerLevel=5;pr.playerXp=0;pr.guild.level=1;pr.guild.xp=0;redeemCup23('demon','xp');return pr.playerLevel>5&&pr.guild.level>1&&s.balls.every(n=>n===0);})()`));
+assert(run(`(()=>{const pr=p();const s=cupState23(pr,'demon');s.cupUses=0;s.run=null;cupState23(pr,'dragon').cupUses=1;cupState23(pr,'solo').cupUses=1;registerCup23('demon');return !s.run&&s.cupUses===0;})()`));
+assert(run(`(()=>{const pr=p();const s=state22(pr);s.run={id:'legacy',phase:'semi',paid:false,roster:pr.guild.roster};return cupState23(pr,'dragon').run.bracket.quarter.length===4;})()`));
+assert(run('cupsView23().includes("Campeonatos")&&inventoryView211().includes("scroll6.svg")&&dungeonsView22().includes("Dimensão Nêmesis")'));
+for(const id of ids){for(let i=0;i<6;i++)assert(fs.existsSync(root+'/'+run(`cupArt23('${id}',${i})`)));}
+console.log('PASS migration, eight collections, all five rewards, daily cap, legacy in-progress run, inventory');

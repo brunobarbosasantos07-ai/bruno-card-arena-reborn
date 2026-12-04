@@ -1,0 +1,30 @@
+const fs=require('fs'), vm=require('vm'), path=require('path'), assert=require('assert');
+const root=path.resolve(__dirname,'..');
+const cat=JSON.parse(fs.readFileSync(root+'/CATALOGO_V617.json','utf8'));
+const bal=JSON.parse(fs.readFileSync(root+'/BALANCEAMENTO_116_PERSONAGENS.json','utf8'));
+const storage={}, session={};const app={innerHTML:'',addEventListener:()=>{}};
+const ctx={
+ window:{BRUNO_V617_CATALOG:cat,BRUNO_ROSTER_BALANCE:bal,BrunoSafety:{checkpoint:()=>({ok:true}),status:()=>({count:0}),list:()=>[],makeExport:()=>({}),markExport:()=>{}},scrollTo:()=>{},addEventListener:()=>{}},
+ location:{protocol:'http:',hostname:'127.0.0.1'},
+ document:{getElementById:id=>id==='app'?app:null,querySelector:()=>null,querySelectorAll:()=>[]},
+ localStorage:{getItem:k=>storage[k]??null,setItem:(k,v)=>{storage[k]=String(v)},removeItem:k=>delete storage[k]},
+ sessionStorage:{getItem:k=>session[k]??null,setItem:(k,v)=>{session[k]=String(v)},removeItem:k=>delete session[k]},
+ console,setTimeout:()=>1,clearTimeout:()=>{},confirm:()=>true,alert:()=>{},crypto:require('crypto').webcrypto,TextEncoder,TextDecoder
+};
+
+vm.createContext(ctx);
+vm.runInContext(fs.readFileSync(root+'/box-matrix.js','utf8'),ctx);
+vm.runInContext(fs.readFileSync(root+'/app.js','utf8'),ctx);
+const run=s=>vm.runInContext(s,ctx,{timeout:10000});
+assert(run('VERSION==="0.23.26"&&HEROES.length===105&&BOSS_NPCS.length===16&&COMPLETE_ARCHIVE_IDS.size===121&&PAUSED_ARCHIVE_IDS.size===10&&STARTERS.length===10&&cupPool23("dragon").length===24'));
+const roles={'d-mestre-kame':'Suporte','d-chiaotzu':'Suporte','d-bills':'Atacante','d-gogeta':'Atacante','d-kibito':'Healer','d-kaioshin-leste':'Suporte','d-son-goku':'Atacante','d-vegeta':'Atacante','d-majin-boo':'Tanque','d-tapion':'Tanque','d-cell':'Tanque','d-c17':'Tanque','d-c18':'Atacante','d-trunks':'Atacante','d-goku-black':'Assassino','d-piccolo':'Tanque','d-vegetto':'Atacante','d-whis':'Healer','d-jiren':'Tanque','d-son-gohan':'Atacante','n-jiraiya':'Atacante'};
+for(const [id,role] of Object.entries(roles)){
+ assert(run(`HERO_BY_ID['${id}'].role==='${role}'&&makeProfile('Novo').heroes['${id}'].owned===false`),id);
+ assert(run(`cupPool23('${id.startsWith('d-')?'dragon':'naruto'}').some(h=>h.id==='${id}')`),id);
+ const hashes=new Set(); for(let i=0;i<8;i++){const a=run(`art('${id}',${i})`);assert(a.endsWith('_v02326.webp')&&fs.existsSync(root+'/'+a),a); assert(run(`hasExclusiveArt(HERO_BY_ID['${id}'],${i})`)); hashes.add(require('crypto').createHash('sha256').update(fs.readFileSync(root+'/'+a)).digest('hex'));assert(fs.readFileSync(root+'/service-worker.js','utf8').includes('./'+a));}assert.equal(hashes.size,8);
+}
+assert(run(`(()=>{const pr=makeProfile('Teste');pr.heroes['d-son-gohan']={owned:true,stage:4,level:100,xp:20};normalizeProfile(pr);return pr.heroes['d-son-gohan'].stage===4&&pr.heroes['d-son-gohan'].level===100&&pr.heroes['d-son-gohan'].xp===20})()`));
+console.log('PASS 121 active, 105 playable, 24 Dragon Ball, 168 new arts, roles, Cup, save and cache references');
+
+assert(run(`(()=>{const u=makeUnit(HERO_BY_ID['d-kibito'],0,5,'ally'), a=makeUnit(HERO_BY_ID['d-gogeta'],0,5,'ally');a.hp=Math.round(a.max/2);a.burn=3;a.slow=2;a.marked=2;const before=a.hp;const e=genericUltimate(u,{friends:[u,a],heal:(x,n)=>{const old=x.hp;x.hp=Math.min(x.max,x.hp+Math.round(n));return x.hp-old}});return e.healing&&a.hp>before&&a.burn===0&&a.slow===0&&a.marked===0})()`));
+console.log('PASS Kibito heal and cleanse');

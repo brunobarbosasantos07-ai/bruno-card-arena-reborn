@@ -1,0 +1,80 @@
+{
+  "versao": "0.23.27",
+  "total": 5,
+  "personagens": [
+    {
+      "id": "n-kaguya",
+      "name": "Kaguya",
+      "anime": "Naruto Clássico",
+      "universe": "naruto",
+      "element": "Dimensão",
+      "skill": "Restauração Celestial",
+      "bossOnly": true,
+      "playableId": null,
+      "arts": {
+        "nemesis": "assets/v617/v453_n_kaguya_nemesis.webp"
+      },
+      "artCount": 1
+    },
+    {
+      "id": "y-mago-caos",
+      "name": "Mago do Caos",
+      "anime": "Yu-Gi-Oh!",
+      "universe": "yugioh",
+      "element": "Caos",
+      "skill": "Explosão do Caos",
+      "bossOnly": true,
+      "playableId": null,
+      "arts": {
+        "adamantite": "assets/v617/acb70362e3f7f9085f.webp",
+        "legend": "assets/v617/acb70362e3f7f9085f.webp"
+      },
+      "artCount": 1
+    },
+    {
+      "id": "y-mago-tempo",
+      "name": "Mago do Tempo",
+      "anime": "Yu-Gi-Oh!",
+      "universe": "yugioh",
+      "element": "Tempo",
+      "skill": "Relógio Místico",
+      "bossOnly": true,
+      "playableId": null,
+      "arts": {
+        "adamantite": "assets/v617/1374279bb40c147172.webp",
+        "legend": "assets/v617/1374279bb40c147172.webp"
+      },
+      "artCount": 1
+    },
+    {
+      "id": "y-exodia",
+      "name": "Êxodia",
+      "anime": "Yu-Gi-Oh!",
+      "universe": "yugioh",
+      "element": "Proibido",
+      "skill": "Obliteração",
+      "bossOnly": true,
+      "playableId": null,
+      "arts": {
+        "legend": "assets/v617/c2b7e35c1c3c8b72c6.webp",
+        "chaos": "assets/v617/c2b7e35c1c3c8b72c6.webp"
+      },
+      "artCount": 1
+    },
+    {
+      "id": "bl-yhwach",
+      "name": "Yhwach",
+      "anime": "Bleach",
+      "universe": "bleach",
+      "element": "Quincy Supremo",
+      "skill": "The Almighty",
+      "bossOnly": true,
+      "playableId": null,
+      "arts": {
+        "legend": "assets/v617/v613_yhwach_boss.webp",
+        "nemesis": "assets/v617/v613_yhwach_boss.webp"
+      },
+      "artCount": 1
+    }
+  ]
+}

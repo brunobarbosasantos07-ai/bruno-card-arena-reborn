@@ -1,0 +1,94 @@
+{
+  "personagem": "op-shanks",
+  "status": "selecao de artes para integracao; jogo nao modificado",
+  "artes": [
+    {
+      "classe": "comum",
+      "origem": "antiga",
+      "posicao_original": 1,
+      "arquivo": "assets/v617/v411_shanks_comum.webp",
+      "sha256": "abad4526b0bcb22d3eb55616f5f2c2a2dcfa92da3c1c5129f9375c384e2c106f",
+      "dimensoes": [
+        223,
+        311
+      ]
+    },
+    {
+      "classe": "elite",
+      "origem": "nova",
+      "posicao_original": 2,
+      "arquivo": "assets/v617/v411_shanks_rara.webp",
+      "sha256": "517397aab9d02126eb3b57ac78f2b9809eeb94b076377415bdcd6e75bfad00b0",
+      "dimensoes": [
+        384,
+        512
+      ]
+    },
+    {
+      "classe": "master",
+      "origem": "nova",
+      "posicao_original": 7,
+      "arquivo": "assets/v617/v411_shanks_epica.webp",
+      "sha256": "8792fdd3d14d5b7da0c191e35e3c576d47b1afff8b31caa597a7c594203ea322",
+      "dimensoes": [
+        384,
+        512
+      ]
+    },
+    {
+      "classe": "paladino",
+      "origem": "nova",
+      "posicao_original": 5,
+      "arquivo": "assets/v617/v411_shanks_gold.webp",
+      "sha256": "9aea1cd1b22ea49ba076f3dfd793fafdc2959298c1c7eb8559b0390cae5e1ead",
+      "dimensoes": [
+        384,
+        512
+      ]
+    },
+    {
+      "classe": "adamantite",
+      "origem": "antiga",
+      "posicao_original": 5,
+      "arquivo": "assets/v617/v411_shanks_master.webp",
+      "sha256": "279b7ada1b7a2abe1710f6804d8a58705ee03349e36335f0ad9e9108bd8ec037",
+      "dimensoes": [
+        223,
+        311
+      ]
+    },
+    {
+      "classe": "legend",
+      "origem": "nova",
+      "posicao_original": 4,
+      "arquivo": "assets/v617/v411_shanks_legend.webp",
+      "sha256": "d6220192c9adeb223e84b801407420acd9d1d707338e9dcd33f5d51f61cdde38",
+      "dimensoes": [
+        384,
+        512
+      ]
+    },
+    {
+      "classe": "chaos",
+      "origem": "nova",
+      "posicao_original": 3,
+      "arquivo": "assets/v617/v411_shanks_chaos.webp",
+      "sha256": "e2ce7561ea93da72386ea237436cb5843584cd21c9e4c68b26fdf6b0b2de354b",
+      "dimensoes": [
+        384,
+        512
+      ]
+    },
+    {
+      "classe": "nemesis",
+      "origem": "nova",
+      "posicao_original": 8,
+      "arquivo": "assets/v617/v411_shanks_nemesis.webp",
+      "sha256": "fa1e41182b583272a0c83dc711017440774a811824c466ae6bbf62a8270cf84b",
+      "dimensoes": [
+        384,
+        512
+      ]
+    }
+  ]
+}

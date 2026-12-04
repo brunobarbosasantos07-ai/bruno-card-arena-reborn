@@ -1,0 +1,11 @@
+BRUNO CARD ARENA REBORN — V0.24.10 CLOUD PILOTO
+
+1. Exporte o backup do progresso mais recente (celular) e também do notebook, por segurança. Não apague dados do navegador, nem reinstale o PWA.
+2. Extraia o ZIP em pasta nova. Para testar localmente: ABRIR_JOGO_WINDOWS.bat e Ctrl+F5. O endereço 127.0.0.1 não sincroniza.
+3. Para publicar: PUBLICAR_IPHONE.bat, ENTER (projeto bruno-card-arena-reborn), N (não criar novo projeto), S (publicar), S (D1 existente e BRUNO_DB em Production). Não é necessário criar outro banco. Confira o resultado do publicador.
+4. No notebook e iPhone abra https://bruno-card-arena-reborn.pages.dev; em Mobile & Offline, verifique/aplique atualização e confira V0.24.10. No notebook, Ctrl+F5 se necessário. Use apenas uma aba do jogo por navegador.
+5. Se já vinculou ambos à mesma chave, não altere a chave. Antes de jogar no outro aparelho, confira Sincronizado. Não sobrescreva o progresso do celular em caso de conflito; compare os dois saves.
+6. Teste XP: anote nível e XP de perfil; vença uma fase da Jornada. O comprovante mostra +XP, nível e saldo antes/depois. O Primeiro Portal paga 300 Gold, 2880 XP de perfil e até 3600 XP por carta, respeitando os tetos. XP usado ao subir de nível é descontado da barra. Perfil mostra a última recompensa da Jornada registrada nesta versão. Não há alteração retroativa.
+7. Teste perfil: escolha personagem e evolução; confira a prévia; clique Usar como foto ou Usar como fundo. Veja a foto/fundo atual e reabra o perfil. A seleção permanece após redesenho. Ao editar, a sincronização automática é adiada até aplicar, cancelar seleção ou sair do perfil.
+
+LIMITES: verificações de código, eventos simulados, migração e API com SQLite passaram. Chromium bloqueou navegação de teste (ERR_BLOCKED_BY_ADMINISTRATOR); ainda não validado no iPhone ou Cloudflare real. Não foi publicada nenhuma alteração diretamente pelo assistente.
