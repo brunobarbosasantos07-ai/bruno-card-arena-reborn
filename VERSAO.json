@@ -1,7 +1,7 @@
 {
-  "version": "0.24.37",
-  "baseCode": "0.24.36",
-  "status": "Correção de inicialização iPhone e recuperação sem apagar saves",
+  "version": "0.24.38",
+  "baseCode": "0.24.37",
+  "status": "Artes oficiais do catálogo e ranking global Top 10",
   "published": false,
   "newFeatures": [
     "Picks & Bans 5x5",
@@ -135,7 +135,8 @@
     "XP excedente por personagem preservado no teto da classe; uso automático após evolução, recibo da Jornada com XP guardado, saldo visível em Heróis, recuperação única de perdas comprovadas nos últimos 20 registros da Jornada. 16 testes simulados de XP e migração aprovados.",
     "V0.24.35: recrutamento premium em diamantes; boxes de classes altas e mercado reajustados; reformular guilda e equipar 5 melhores; força dos rivais por fase; notificações com arte; ranking de contas cloud opt-in online.",
     "V0.24.36: Box Legend 200 diamantes, Chaos 400 e Nêmesis 800; três cartas distintas, arte própria; diamantes por pódio em todos os campeonatos, até 150 no Major.",
-    "V0.24.37: inicialização após todas as declarações, compatibilidade Safari, proteção contra falha de nuvem e entrada alternativa reparar.html sem alterar saves."
+    "V0.24.37: inicialização após todas as declarações, compatibilidade Safari, proteção contra falha de nuvem e entrada alternativa reparar.html sem alterar saves.",
+    "V0.24.38: 149 personagens/1.192 artes oficiais compartilhadas pelo catálogo e combate; 168 referências substituídas retiradas do cache; Top 10 players e clãs reais com inscrição permanente, snapshot horário, rota Cloudflare corrigida e destaque de fogo."
   ],
   "knownLimits": [
     "Sem multiplayer ou ranking global",
