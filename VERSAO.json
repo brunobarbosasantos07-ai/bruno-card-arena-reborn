@@ -1,7 +1,7 @@
 {
-  "version": "0.24.13",
-  "baseCode": "0.24.12",
-  "status": "Recuperação de Gold comprovado e correção de recibos",
+  "version": "0.24.14",
+  "baseCode": "0.24.13",
+  "status": "Auditoria funcional e estabilidade",
   "published": false,
   "newFeatures": [
     "Picks & Bans 5x5",
@@ -111,7 +111,8 @@
     "Carta livre mais forte selecionada automaticamente; cópia antiga preservada com XP; venda voluntária por Gold.",
     "Recompensas de batalha crescentes por nível do perfil; Gold sem teto diário na Torre; recompensas normais em etapas repetidas; perfil até NV 1000.",
     "Layout responsivo mobile, navegação por toque, duelos 5×5 proporcionais, áreas seguras e modais adaptáveis.",
-    "Restituição automática e única de Gold registrado como zero ou parcial na Torre; recuperação de vitórias registradas em outros modos quando identificáveis; recibos de chefes e prêmios de Cups corrigidos."
+    "Restituição automática e única de Gold registrado como zero ou parcial na Torre; recuperação de vitórias registradas em outros modos quando identificáveis; recibos de chefes e prêmios de Cups corrigidos.",
+    "Auditoria funcional: acesso à Primeira Nêmesis, medalha Tokyo Ghoul com arte existente, comparação de poder real de duplicatas, rollback de compras recusadas ou com falha, cadastro protegido contra gravação incompleta e clique duplo, retorno seguro ao entrar, recibos e avisos de recompensa coerentes, bloqueio de compra de XP indisponível. 31 telas renderizadas e 9 verificações específicas aprovadas em ambiente simulado."
   ],
   "knownLimits": [
     "Sem multiplayer ou ranking global",
