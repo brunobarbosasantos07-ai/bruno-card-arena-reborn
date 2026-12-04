@@ -1,6 +1,6 @@
-/* Bruno Reborn 0.24.27: shell atômico, recursos por hash, sem tocar nos saves. */
+/* Bruno Reborn 0.24.28: shell atômico, recursos por hash, sem tocar nos saves. */
 'use strict';
-const VERSION='0.24.27';
+const VERSION='0.24.28';
 const SHELL='bruno-reborn-mobile-shell-'+VERSION;
 const ASSET_CACHE='bruno-reborn-mobile-assets-v1';
 const root=new URL('./',self.location.href);
@@ -15,6 +15,7 @@ self.addEventListener('install',event=>event.waitUntil((async()=>{
  await cache.addAll(core.map(p=>new Request(abs(p),{cache:'reload'})));
  const page=await cache.match(abs('./'));if(!page||!(await page.text()).includes('app.js?v='+VERSION))throw Error('Publicação do novo shell ainda incompleta');
  const game=await cache.match(abs('app.js?v='+VERSION));if(!game||!(await game.text()).includes("const VERSION='"+VERSION+"';"))throw Error('Código do jogo ainda não atualizado');
+ const emblems=BRUNO_OFFLINE_ASSETS.filter(a=>a[0].startsWith('assets/guild-emblems/'));if(emblems.length!==20)throw Error('Manifesto de emblemas ainda incompleto');
  if(!self.registration.active)await self.skipWaiting();
 })()));
 self.addEventListener('activate',event=>event.waitUntil((async()=>{
