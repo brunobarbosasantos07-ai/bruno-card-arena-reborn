@@ -1,6 +1,6 @@
-/* Bruno Reborn 0.24.44: shell atômico, recursos por hash, sem tocar nos saves. */
+/* Bruno Reborn 0.24.45: shell atômico, recursos por hash, sem tocar nos saves. */
 'use strict';
-const VERSION='0.24.44';
+const VERSION='0.24.45';
 const SHELL='bruno-reborn-mobile-shell-'+VERSION;
 const ASSET_CACHE='bruno-reborn-mobile-assets-v1';
 const root=new URL('./',self.location.href);
@@ -8,6 +8,7 @@ const abs=p=>new URL(p,root).href;
 importScripts('./offline-assets.js?v='+VERSION);
 const assets=new Map(BRUNO_OFFLINE_ASSETS.map(([path,hash,size])=>[new URL(path,root).pathname,{path,hash,size}]));
 const core=['./','manifest.webmanifest',...['style.css','v617-catalog.js','roster-balance.js','box-matrix.js','security.js','app.js','cloud.js','offline-assets.js','offline.js','offline.css'].map(p=>p+'?v='+VERSION)];
+core.push(...Array.from({length:8},(_,i)=>'assets/ranked-hd/rank-'+i+'.svg?v='+VERSION));
 const assetKey=a=>abs(a.path)+'?bruno_sha256='+a.hash;
 const hex=buf=>Array.from(new Uint8Array(buf),n=>n.toString(16).padStart(2,'0')).join('');
 self.addEventListener('install',event=>event.waitUntil((async()=>{

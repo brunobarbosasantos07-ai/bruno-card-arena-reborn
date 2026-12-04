@@ -1,7 +1,7 @@
 {
-  "version": "0.24.44",
-  "baseCode": "0.24.43",
-  "status": "Ranked revisada, menu principal e patente no perfil",
+  "version": "0.24.45",
+  "baseCode": "0.24.44",
+  "status": "Ranked competitiva revisada, emblemas vetoriais HD e promoção animada",
   "published": false,
   "newFeatures": [
     "Picks & Bans 5x5",
@@ -142,7 +142,8 @@
     "Dificuldade gradual por campeonato, teto de nível exclusivo da IA, sem redução das cartas do jogador, limites de escudo e cura, mitigação proporcional e 70 verificações simuladas de atributos e dano.",
     "Ranked com PR, rebaixamento, rivais por patente, cartas e bônus únicos por promoção, Gold e XP, 2 diamantes por vitória até 15/dia, Top 10 local e global opt-in, emblemas recortados da imagem enviada. Cups temáticas sem trava diária, intervalo individual de 40 minutos por inscrição. 33 verificações simuladas de pontos, recompensas e intervalo aprovadas.",
     "Cups: três inscrições diárias por torneio, sem teto global, intervalo de 40 minutos e taxa única de 10 diamantes. Dungeons: sete destinos acessíveis com cinco titulares, três duelos independentes por destino, prêmio de material e Gold somente em 3V, XP em todos os duelos, IA ajustada ao time. 51 verificações simuladas aprovadas.",
-    "Atalho Ranked no menu principal e lateral, patente com emblema e PR abaixo do nome e no perfil, ajuste de dificuldade validado em 160 duelos finais simulados no motor real com contas de teste, consulta Top 10 validada em SQLite, aviso quando API Ranked antiga ou indisponível."
+    "Atalho Ranked no menu principal e lateral, patente com emblema e PR abaixo do nome e no perfil, ajuste de dificuldade validado em 160 duelos finais simulados no motor real com contas de teste, consulta Top 10 validada em SQLite, aviso quando API Ranked antiga ou indisponível.",
+    "Oito emblemas SVG individuais, cache offline, promoção animada após salvamento, PR reduzido nas patentes superiores e rivais adaptados à classe do time. 320 duelos na bateria final, 21 duelos de Dungeon, testes de inscrições, XP, promoção e backup; 36 telas geradas sem exceção em ambiente de teste. Servidor oficial e visual em dispositivos reais não verificados."
   ],
   "knownLimits": [
     "Sem multiplayer ou ranking global",
