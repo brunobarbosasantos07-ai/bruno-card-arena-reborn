@@ -1,6 +1,6 @@
 /* BRUNO CARD ARENA REBORN V0.16.2 — Elenco ativo apenas com 8 artes de evolução exclusivas. */
 'use strict';
-const VERSION='0.24.24';
+const VERSION='0.24.25';
 // Dia de jogo: 09:00 de Brasília (UTC-03), equivalente a 12:00 UTC.
 function dailyKey2422(now=Date.now()){return new Date(Number(now)-43200000).toISOString().slice(0,10);}
 function dailyNext2422(now=Date.now()){return Date.parse(dailyKey2422(now)+'T12:00:00.000Z')+86400000;}
@@ -21,8 +21,9 @@ function refreshDaily2423(pr,now=Date.now()){
  const key=dailyKey2422(now),launch='2026-12-04';
  const first=pr.dailySchedule2423!==1;
  if(first&&key<launch)return false;
- const relaunch=first&&key===launch&&!!pr.dailySchedule2422;
- let changed=first;
+ // Liberação extraordinária independente dos marcadores das versões anteriores.
+ const relaunch=key===launch&&pr.dailyRelease2425!==launch;
+ let changed=first||relaunch;
  const roll=(obj,field,reset)=>{if(!obj||typeof obj!=='object')return;if(relaunch||obj[field]!==key){obj[field]=key;reset(obj);changed=true;}};
  roll(pr.rewards21,'day',o=>o.daily={});
  roll(pr.guild,'dailyDate',o=>o.dailyWins=0);
@@ -38,10 +39,11 @@ function refreshDaily2423(pr,now=Date.now()){
  roll(pr.training2333,'day',o=>{o.used=false;o.guildUsed=false;});
  // A etapa Nêmesis já concluída hoje não é repetida; mantém as três vitórias exigidas.
  pr.dailySchedule2423=1;
+ if(relaunch)pr.dailyRelease2425=launch;
  return changed;
 }
 let displayedDaily2422='';
-function dailyMarkup2422(){const next=new Date(dailyNext2422()).toLocaleDateString('pt-BR',{timeZone:'America/Sao_Paulo'});return '<section class="daily-reset2422" aria-label="Renovação diária"><strong>⏱ Renovação diária · 09:00 (Brasília)</strong><span>Próxima liberação: '+next+' às 09:00 · <b id="daily-clock2422">--:--:--</b></span></section>';}
+function dailyMarkup2422(){const current=new Date(dailyNext2422()-86400000).toLocaleDateString('pt-BR',{timeZone:'America/Sao_Paulo'}),next=new Date(dailyNext2422()).toLocaleDateString('pt-BR',{timeZone:'America/Sao_Paulo'});return '<section class="daily-reset2422" aria-label="Renovação diária"><strong>⏱ Renovação diária · 09:00 (Brasília)</strong><span>Ciclo liberado: '+current+' às 09:00</span><span>Próxima liberação: '+next+' às 09:00 · <b id="daily-clock2422">--:--:--</b></span></section>';}
 function dailyScreen2422(tab){return ['home','campaignHub','campaign','firstJourney','dungeons','tower','heroes','guild','duels','circuit','liga','tournaments','competitive','cups','shenlong','events','warDetail','ascDetail','pvp','guildPvp','freePvp'].includes(tab);}
 
 const PROFILE_CAP2411=1000;
@@ -358,7 +360,7 @@ function teamEdit2424(pr,index,ids){
  if(valid.length!==ids.length||index===t.active&&valid.length!==5)return false;
  t.slots[index]=valid;if(index===t.active)pr.squad=valid.slice();return true;
 }
-function normalizeProfile(pr){if(!pr)return null;refreshDaily2423(pr);migrateDaily2422(pr);
+function normalizeProfile(pr){if(!pr)return null;migrateDaily2422(pr);refreshDaily2423(pr);
  if(!validAvatar235(pr.avatar235))delete pr.avatar235;
  if(!validCatalogPortrait2342(pr.avatarCard2342))delete pr.avatarCard2342;
  if(!validCatalogPortrait2342(pr.coverCard2342))delete pr.coverCard2342;
