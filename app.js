@@ -609,12 +609,12 @@ function startRanked2442(){
  for(const role of ['tanque','atacante','assassino','arqueiro','healer']){const options=pool.filter(h=>ROLE_ID(h.role)===role&&!chosen.includes(h));const h=options.length?options[randomIndex(options.length)]:pool.find(h=>!chosen.includes(h));if(h)chosen.push(h);}
  if(chosen.length!==5)return notify('Rival indisponível.');
  const median=median20(allies.map(u=>u.level)),medianStage=allies.map(u=>u.stage).sort((a,b)=>a-b)[Math.floor(allies.length/2)]??0;
- const rivalStage=Math.max(i,Math.min(7,Math.round(medianStage)-(i<2?2:i<4?1:0)));
+ const rivalStage=Math.max(i,Math.min(7,Math.round(medianStage)-(i<2?2:0)));
  const min=STAGES[rivalStage].min,max=STAGES[rivalStage].max,lv=Math.min(max,Math.max(min,Math.round(median*(.88+i*.015))));
  const scale=[.90,.98,1.02,1.05,1.07,1.08,1.09,1.09][i],foes=chosen.map(h=>scaledUnit20(h,rivalStage,lv,scale));
  // A patente define a base; esquadrões muito evoluídos não enfrentam rivais desproporcionalmente fracos.
  const avg=(t,k)=>t.reduce((n,u)=>n+(k==='hp'?u.max:u.stats[k]),0)/t.length;
- const floor=[.67,.77,.85,.91,.94,.96,.97,.98][i];
+ const floor=[.67,.77,.91,.94,.94,.96,.97,.98][i];
  for(const k of ['atk','def','hp','spd']){
   const target=avg(allies,k)*(k==='spd'?Math.min(1,floor+.06):floor);
   const factor=Math.max(1,target/Math.max(1,avg(foes,k)));
