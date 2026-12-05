@@ -1,7 +1,7 @@
 {
-  "version": "0.24.55",
-  "baseCode": "0.24.54",
-  "status": "Cups temáticas competitivas, sem teto artificial de nível",
+  "version": "0.24.56",
+  "baseCode": "0.24.55",
+  "status": "Diamantes por colocação inclusive na derrota",
   "published": false,
   "newFeatures": [
     "Picks & Bans 5x5",
@@ -152,7 +152,8 @@
     "Saldo de fragmentos por personagem, recompensas e resgate isolados. Saldo universal anterior ou comprado separado e destinado manualmente, sem duplicar valores. Removido bônus de essências universais dos chefes. Gold, XP e custos mantidos.",
     "Legend sorteia 0–2 Chaos, Chaos sorteia 0–2 Nêmesis, Nêmesis sorteia 3–5 Nêmesis (35%/50%/15%), restantes Chaos. Posições e níveis variados, apenas limites naturais de cada classe, sem bônus de atributos por time do jogador. Demais patentes, pontos PR, recompensas e Dungeons mantidos.",
     "20 retratos individuais WebP de 480×640, sem molduras ou textos: oito Rengoku, quatro Tsunade a partir de Adamantite, oito Sung Jinwoo com Comum da primeira temporada e Legend de adagas cruzadas. Catálogo e cache offline atualizados; artes anteriores e regras preservadas.",
-    "Dez Cups: adversários com funções variadas e potencial original, nível mediano +2 a +8 conforme fase, até uma carta superior nas eliminatórias e duas na final quando a mediana do jogador estiver na segunda metade da classe; ATK/DEF/HP naturais na fase suíça e +2% a +8% no mata-mata; cura e escudos simétricos. Inscrição, regras, recompensas e outros modos preservados."
+    "Dez Cups: adversários com funções variadas e potencial original, nível mediano +2 a +8 conforme fase, até uma carta superior nas eliminatórias e duas na final quando a mediana do jogador estiver na segunda metade da classe; ATK/DEF/HP naturais na fase suíça e +2% a +8% no mata-mata; cura e escudos simétricos. Inscrição, regras, recompensas e outros modos preservados.",
+    "V0.24.56: crédito de diamantes de pódio separado da vitória e das cartas, comprovante e histórico, proteção contra duplicidade. Mantém limites de campanhas premiadas."
   ],
   "knownLimits": [
     "Sem multiplayer ou ranking global",
