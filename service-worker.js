@@ -1,6 +1,6 @@
-/* Bruno Reborn 0.26.2: shell atômico, recursos por hash, sem tocar nos saves. */
+/* Bruno Reborn 0.26.3: shell atômico, recursos por hash, sem tocar nos saves. */
 'use strict';
-const VERSION='0.26.2';
+const VERSION='0.26.3';
 const SHELL='bruno-reborn-mobile-shell-'+VERSION;
 const ASSET_CACHE='bruno-reborn-mobile-assets-v1';
 const root=new URL('./',self.location.href);
@@ -17,6 +17,7 @@ self.addEventListener('install',event=>event.waitUntil((async()=>{
  await cache.addAll(core.map(p=>new Request(abs(p),{cache:'reload'})));
  const page=await cache.match(abs('./'));if(!page||!(await page.text()).includes('app.js?v='+VERSION))throw Error('Publicação do novo shell ainda incompleta');
  const game=await cache.match(abs('app.js?v='+VERSION));if(!game||!(await game.text()).includes("const VERSION='"+VERSION+"';"))throw Error('Código do jogo ainda não atualizado');
+ for(const path of core.filter(p=>/\.(js|css)\?/.test(p))){const response=await cache.match(abs(path));if(!response||!(await response.text()).includes('BRUNO_RELEASE_0263'))throw Error('Arquivo divergente: '+path);}
  const emblems=BRUNO_OFFLINE_ASSETS.filter(a=>a[0].startsWith('assets/guild-emblems/'));if(emblems.length!==20)throw Error('Manifesto de emblemas ainda incompleto');
  if(!self.registration.active)await self.skipWaiting();
 })()));

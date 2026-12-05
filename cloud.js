@@ -87,7 +87,7 @@ const rankNum=n=>Math.max(0,Math.floor(Number(n)||0)).toLocaleString('pt-BR');
 const rankBadge=x=>/^[a-z0-9-]{1,50}$/.test(x.emblem||'')?'<img src="assets/guild-emblems/'+rankEscape(x.emblem)+'.webp" alt="">':'<span class="rank-shield2438">♜</span>';
 const rankNames2447=['Comum','Elite','Master','Paladino','Adamantite','Legend','Chaos','Nêmesis','Suprema'],rankBounds2447=[0,200,450,800,1200,1700,2300,3000,4500];
 const tier2447=points=>rankBounds2447.reduce((n,b,j)=>Number(points)>=b?j:n,0);
-const tierImg2447=i=>'<img class="rank-icon2447" src="assets/ranked-hd/rank-'+i+(i===8?'.webp':'.svg')+'?v=0.26.2" alt="">';
+const tierImg2447=i=>'<img class="rank-icon2447" src="assets/ranked-hd/rank-'+i+(i===8?'.webp':'.svg')+'?v=0.26.3" alt="">';
 const tierLine2447=points=>{const i=tier2447(points);return '<small class="rank-tier2447">'+tierImg2447(i)+rankNames2447[i]+' · '+rankNum(points)+' PR</small>';};
 function rankedItems2447(r){
  if(!Array.isArray(r?.ranked))return '<p>Top Ranked ainda não confirmado pelo servidor. Consulte novamente após a publicação.</p>';
@@ -113,3 +113,5 @@ if(supported){setInterval(()=>rankRefresh(),60000);window.addEventListener('onli
 window.BrunoCloud={rankingMarkup,busySync:()=>running,walletReady:()=>!running&&!conflict&&lastStatus==='Sincronizado',saved:()=>{if(bridge.user()&&readMeta(bridge.user())&&!conflict){show('Alterações locais','Aguardando sincronização.');schedule();}},changedUser};
 window.addEventListener('offline',()=>{if(bridge.user()&&readMeta(bridge.user())&&!conflict)show('Offline · salvo no aparelho','A sincronização será retomada ao conectar.');});window.addEventListener('online',()=>schedule(100));window.addEventListener('focus',()=>{changedUser();schedule(100);});document.addEventListener('visibilitychange',()=>{if(!document.hidden){changedUser();schedule(100);}});setInterval(()=>{changedUser();const u=bridge.user();if(u&&readMeta(u)&&!running&&!conflict&&navigator.onLine&&!bridge.busy())run(()=>sync(u));},20000);changedUser();draw();rankRefresh();
 })();
+
+/* BRUNO_RELEASE_0263 */

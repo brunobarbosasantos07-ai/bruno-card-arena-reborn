@@ -1,7 +1,7 @@
 /* Indicador real de instalação e atualização. Nenhum acesso aos dados de conta. */
 (()=>{
  'use strict';
- const VERSION='0.26.2', ASSET_CACHE='bruno-reborn-mobile-assets-v1';
+ const VERSION='0.26.3', ASSET_CACHE='bruno-reborn-mobile-assets-v1';
  const rows=window.BRUNO_OFFLINE_ASSETS, root=new URL('./',location.href);
  const panel=document.getElementById('bruno-offline');
  const status=panel.querySelector('[data-status]'), detail=panel.querySelector('[data-detail]'), progress=panel.querySelector('progress'), download=panel.querySelector('[data-download]'), update=panel.querySelector('[data-update]'), check=panel.querySelector('[data-check]');
@@ -11,12 +11,12 @@
  function set(t,d){status.textContent=t;detail.textContent=d;}
  async function workerVersion(){const worker=navigator.serviceWorker.controller;if(!worker)return null;return new Promise(resolve=>{const ch=new MessageChannel();const timer=setTimeout(()=>{ch.port1.close();resolve(null)},1800);ch.port1.onmessage=e=>{clearTimeout(timer);ch.port1.close();resolve(e.data?.version)};worker.postMessage({type:'BRUNO_VERSION'},[ch.port2]);});}
  async function inspect(){const c=await caches.open(ASSET_CACHE),keys=new Set((await c.keys()).map(r=>r.url));let count=0,size=0;const missing=[];for(const a of rows){if(keys.has(key(a))){count++;size+=a[2]}else missing.push(a);}progress.max=bytes;progress.value=size;return {count,size,missing};}
- async function shellReady(){const c=await caches.open('bruno-reborn-mobile-shell-'+VERSION);const paths=['./','manifest.webmanifest',...['style.css','v617-catalog.js','roster-balance.js','box-matrix.js','security.js','app.js','cloud.js','offline-assets.js','offline.js','offline.css'].map(p=>p+'?v='+VERSION)];return (await Promise.all(paths.map(p=>c.match(new URL(p,root).href)))).every(Boolean);}
+ async function shellReady(){const c=await caches.open('bruno-reborn-mobile-shell-'+VERSION);const paths=['./','manifest.webmanifest',...['style.css','v617-catalog.js','roster-balance.js','box-matrix.js','security.js','app.js','cloud.js','offline-assets.js','offline.js','offline.css'].map(p=>p+'?v='+VERSION)];const responses=await Promise.all(paths.map(p=>c.match(new URL(p,root).href)));if(!responses.every(Boolean))return false;for(let i=2;i<paths.length;i++){if(!(await responses[i].text()).includes('BRUNO_RELEASE_0263'))return false;}return true;}
  async function checkRemote262(){if(!reg||!navigator.onLine||busy||applying)return;try{await reg.update();if(reg.waiting){await refresh();return;}const r=await fetch(new URL('VERSAO.json?check='+Date.now(),root),{cache:'no-store'});if(r.ok){const remote=await r.json();if(remote.version&&remote.version!==VERSION){set('Versão nova encontrada','Site: V'+remote.version+' · aplicativo: V'+VERSION+'. Reabra conectado e toque em Verificar.');}}}catch{}}
  async function refresh(){if(busy||refreshing||applying)return;refreshing=true;try{
   if(reg?.waiting){if(!window.BrunoBootReady&&navigator.onLine){applying=true;reg.waiting.postMessage({type:'BRUNO_ACTIVATE'});set('Recuperando inicialização','Atualização de arquivos do jogo, sem apagar dados.');return;}set('Atualização disponível','Toque em Aplicar atualização fora de uma batalha para sair da versão antiga. Não apague os dados do navegador.');update.hidden=false;download.hidden=true;return;}
   update.hidden=true;
-  if(window.BrunoGameVersion&&window.BrunoGameVersion!==VERSION){set('Arquivos de versões diferentes','Toque em Verificar e aplique a atualização fora de uma batalha. Não apague os dados do navegador.');download.hidden=true;return;}
+  if(window.BrunoBootReady&&window.BrunoGameVersion!==VERSION){set('Arquivos divergentes','Versão do jogo diferente da interface. Faça backup, toque em Verificar e aplique a atualização.');download.hidden=true;return;}
   if(await workerVersion()!==VERSION){set('Preparando o aplicativo','Se estiver online, aguarde a ativação ou toque em verificar.');download.hidden=true;return;}
   const i=await inspect(),shell=await shellReady();
   if(i.count===rows.length&&shell){set('Pronto para jogar offline','Todos os '+rows.length.toLocaleString('pt-BR')+' recursos e o jogo estão salvos neste aparelho. Faça backups do progresso.');download.hidden=true;}
@@ -30,7 +30,7 @@
  }catch(e){set('Download interrompido','Libere espaço e tente novamente. O que já foi baixado será reaproveitado.');}
  finally{busy=false;check.disabled=false;download.disabled=false;await refresh();}}
  download.addEventListener('click',start);
- update.addEventListener('click',()=>{if(!reg?.waiting||busy||applying)return;if(!confirm('Aplicar atualização agora? Faça isso fora de uma batalha, após salvar ou exportar seu progresso.'))return;applying=true;update.disabled=true;reg.waiting.postMessage({type:'BRUNO_ACTIVATE'});set('Aplicando atualização','O jogo será reaberto no mesmo endereço.');});
+ update.addEventListener('click',()=>{if(!reg?.waiting||busy||applying)return;if(window.BrunoCloudBridge?.busy?.()||window.BrunoCloud?.busySync?.()){set('Finalize a batalha','Conclua o duelo ou a sincronização antes de atualizar.');return;}if(!confirm('Aplicar atualização agora? Faça isso fora de uma batalha, após salvar ou exportar seu progresso.'))return;applying=true;update.disabled=true;reg.waiting.postMessage({type:'BRUNO_ACTIVATE'});set('Aplicando atualização','O jogo será reaberto no mesmo endereço.');});
  check.addEventListener('click',async()=>{if(busy||applying)return;try{if(navigator.onLine){await reg?.update();const r=await fetch(new URL('VERSAO.json?check='+Date.now(),root),{cache:'no-store'});if(r.ok){const remote=await r.json();if(remote.version&&remote.version!==VERSION&&!reg?.waiting){set('Versão nova encontrada','Site: V'+remote.version+' · aplicativo: V'+VERSION+'. Reabra conectado e verifique novamente.');return;}}}}catch{}await refresh();});
  if(!('serviceWorker'in navigator)||!window.isSecureContext||!('caches'in window)){set('Offline precisa de HTTPS','A versão por IP do computador continua disponível, mas a instalação offline exige o endereço HTTPS (ou localhost no PC).');download.hidden=true;check.hidden=true;return;}
  navigator.serviceWorker.addEventListener('controllerchange',()=>{if(applying){location.reload();return;}refresh();});
@@ -38,3 +38,5 @@
  window.addEventListener('online',()=>{refresh();checkRemote262();});window.addEventListener('offline',refresh);document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!busy){refresh();if(navigator.onLine)checkRemote262();}});
  panel.addEventListener('toggle',()=>{if(panel.open)refresh();});
 })();
+
+/* BRUNO_RELEASE_0263 */
