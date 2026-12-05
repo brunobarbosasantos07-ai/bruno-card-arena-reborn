@@ -1,7 +1,7 @@
 {
-  "version": "0.24.54",
-  "baseCode": "0.24.53",
-  "status": "Artes aprovadas de Rengoku, Tsunade e Sung Jinwoo",
+  "version": "0.24.55",
+  "baseCode": "0.24.54",
+  "status": "Cups temáticas competitivas, sem teto artificial de nível",
   "published": false,
   "newFeatures": [
     "Picks & Bans 5x5",
@@ -151,7 +151,8 @@
     "Dungeons mantêm cinco inimigos da classe do material, com níveis inicial, 25% e 50% da faixa e redução de ATK/DEF/HP de 22%, 18% e 14%; velocidade reduzida em 10%, 7% e 4%. Ranked usa exclusivamente classe da patente atual e nível dentro da faixa, sem bônus de atributos por esquadrão. Pontos PR, entradas, recompensas e cartas do jogador preservados.",
     "Saldo de fragmentos por personagem, recompensas e resgate isolados. Saldo universal anterior ou comprado separado e destinado manualmente, sem duplicar valores. Removido bônus de essências universais dos chefes. Gold, XP e custos mantidos.",
     "Legend sorteia 0–2 Chaos, Chaos sorteia 0–2 Nêmesis, Nêmesis sorteia 3–5 Nêmesis (35%/50%/15%), restantes Chaos. Posições e níveis variados, apenas limites naturais de cada classe, sem bônus de atributos por time do jogador. Demais patentes, pontos PR, recompensas e Dungeons mantidos.",
-    "20 retratos individuais WebP de 480×640, sem molduras ou textos: oito Rengoku, quatro Tsunade a partir de Adamantite, oito Sung Jinwoo com Comum da primeira temporada e Legend de adagas cruzadas. Catálogo e cache offline atualizados; artes anteriores e regras preservadas."
+    "20 retratos individuais WebP de 480×640, sem molduras ou textos: oito Rengoku, quatro Tsunade a partir de Adamantite, oito Sung Jinwoo com Comum da primeira temporada e Legend de adagas cruzadas. Catálogo e cache offline atualizados; artes anteriores e regras preservadas.",
+    "Dez Cups: adversários com funções variadas e potencial original, nível mediano +2 a +8 conforme fase, até uma carta superior nas eliminatórias e duas na final quando a mediana do jogador estiver na segunda metade da classe; ATK/DEF/HP naturais na fase suíça e +2% a +8% no mata-mata; cura e escudos simétricos. Inscrição, regras, recompensas e outros modos preservados."
   ],
   "knownLimits": [
     "Sem multiplayer ou ranking global",
@@ -178,7 +179,7 @@
     "Publicação HTTPS depende da conta do jogador; sem validação em iPhone físico. Cache local sujeito às políticas do iOS; backup JSON manual."
   ],
   "assetsPreserved": 2089,
-  "assetsAdded": 20,
+  "assetsAdded": 0,
   "limitations": [
     "Sem servidor multiplayer; convite online ainda não funcional.",
     "Boxes e recrutamento mantidos exatamente como na V0.23.42 até aprovação da lista."
