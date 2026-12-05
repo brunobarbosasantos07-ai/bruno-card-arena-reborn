@@ -1,7 +1,7 @@
 {
-  "version": "0.24.61",
-  "baseCode": "0.24.60",
-  "status": "Boxes rebalanceadas por classe",
+  "version": "0.25.00",
+  "baseCode": "0.24.61",
+  "status": "105 artes aprovadas, IA multiverso rotativa e Dungeons a cada 10 minutos",
   "published": false,
   "newFeatures": [
     "Picks & Bans 5x5",
@@ -158,7 +158,8 @@
     "Rodízio por uso e função em Ranked, Cups, La-Liga, drafts, guerra e Dungeons, mantendo classes das Dungeons. Entrada a cada dez minutos por destino, sem limite diário, com ciclos de três duelos e recompensa após três vitórias. Enquadramento CSS Tanjiro e Yushiro.",
     "Oito artes aprovadas da Cha Hae-In e Adamantite do Sung Jinwoo, WebP 480×640; catálogo e manifesto offline atualizados.",
     "V0.24.60: força dos guardiões limitada a 1,12× após andar 99, defesa proporcional, cura e escudos equilibrados; artes aprovadas, recompensas e recordes preservados.",
-    "Boxes da loja: Adamantite, Legend e Chaos com duas cartas distintas; Nêmesis com uma; demais com três. Preços e níveis mantidos."
+    "Boxes da loja: Adamantite, Legend e Chaos com duas cartas distintas; Nêmesis com uma; demais com três. Preços e níveis mantidos.",
+    "96 retratos adicionais de Choi Jong-In, Baek Yoonho, Sakura Haruno e nove personagens de Inuyasha. Total de 105 novas artes WebP 480×640, incluindo Cha Hae-In e Jinwoo Adamantite. Mantém as alterações de boxes da versão 0.24.61."
   ],
   "knownLimits": [
     "Sem multiplayer ou ranking global",
@@ -185,7 +186,7 @@
     "Publicação HTTPS depende da conta do jogador; sem validação em iPhone físico. Cache local sujeito às políticas do iOS; backup JSON manual."
   ],
   "assetsPreserved": 2089,
-  "assetsAdded": 0,
+  "assetsAdded": 96,
   "limitations": [
     "Sem servidor multiplayer; convite online ainda não funcional.",
     "Boxes e recrutamento mantidos exatamente como na V0.23.42 até aprovação da lista."
