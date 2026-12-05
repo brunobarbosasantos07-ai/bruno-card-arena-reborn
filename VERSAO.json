@@ -1,7 +1,7 @@
 {
-  "version": "0.24.60",
-  "baseCode": "0.24.59",
-  "status": "Torre da Ascensão equilibrada a partir do andar 100",
+  "version": "0.24.61",
+  "baseCode": "0.24.60",
+  "status": "Boxes rebalanceadas por classe",
   "published": false,
   "newFeatures": [
     "Picks & Bans 5x5",
@@ -157,7 +157,8 @@
     "V0.24.57: diamantes de pódio do circuito principal independentes do limite de cinco campanhas; recuperação de pódio atual bloqueado quando o histórico comprova falta de crédito; recibo persistente.",
     "Rodízio por uso e função em Ranked, Cups, La-Liga, drafts, guerra e Dungeons, mantendo classes das Dungeons. Entrada a cada dez minutos por destino, sem limite diário, com ciclos de três duelos e recompensa após três vitórias. Enquadramento CSS Tanjiro e Yushiro.",
     "Oito artes aprovadas da Cha Hae-In e Adamantite do Sung Jinwoo, WebP 480×640; catálogo e manifesto offline atualizados.",
-    "V0.24.60: força dos guardiões limitada a 1,12× após andar 99, defesa proporcional, cura e escudos equilibrados; artes aprovadas, recompensas e recordes preservados."
+    "V0.24.60: força dos guardiões limitada a 1,12× após andar 99, defesa proporcional, cura e escudos equilibrados; artes aprovadas, recompensas e recordes preservados.",
+    "Boxes da loja: Adamantite, Legend e Chaos com duas cartas distintas; Nêmesis com uma; demais com três. Preços e níveis mantidos."
   ],
   "knownLimits": [
     "Sem multiplayer ou ranking global",
@@ -184,7 +185,7 @@
     "Publicação HTTPS depende da conta do jogador; sem validação em iPhone físico. Cache local sujeito às políticas do iOS; backup JSON manual."
   ],
   "assetsPreserved": 2089,
-  "assetsAdded": 9,
+  "assetsAdded": 0,
   "limitations": [
     "Sem servidor multiplayer; convite online ainda não funcional.",
     "Boxes e recrutamento mantidos exatamente como na V0.23.42 até aprovação da lista."
