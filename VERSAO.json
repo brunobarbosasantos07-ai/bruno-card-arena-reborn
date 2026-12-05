@@ -1,7 +1,7 @@
 {
-  "version": "0.24.59",
-  "baseCode": "0.24.58",
-  "status": "Cha Hae-In e Jinwoo Adamantite",
+  "version": "0.24.60",
+  "baseCode": "0.24.59",
+  "status": "Torre da Ascensão equilibrada a partir do andar 100",
   "published": false,
   "newFeatures": [
     "Picks & Bans 5x5",
@@ -156,7 +156,8 @@
     "V0.24.56: crédito de diamantes de pódio separado da vitória e das cartas, comprovante e histórico, proteção contra duplicidade. Mantém limites de campanhas premiadas.",
     "V0.24.57: diamantes de pódio do circuito principal independentes do limite de cinco campanhas; recuperação de pódio atual bloqueado quando o histórico comprova falta de crédito; recibo persistente.",
     "Rodízio por uso e função em Ranked, Cups, La-Liga, drafts, guerra e Dungeons, mantendo classes das Dungeons. Entrada a cada dez minutos por destino, sem limite diário, com ciclos de três duelos e recompensa após três vitórias. Enquadramento CSS Tanjiro e Yushiro.",
-    "Oito artes aprovadas da Cha Hae-In e Adamantite do Sung Jinwoo, WebP 480×640; catálogo e manifesto offline atualizados."
+    "Oito artes aprovadas da Cha Hae-In e Adamantite do Sung Jinwoo, WebP 480×640; catálogo e manifesto offline atualizados.",
+    "V0.24.60: força dos guardiões limitada a 1,12× após andar 99, defesa proporcional, cura e escudos equilibrados; artes aprovadas, recompensas e recordes preservados."
   ],
   "knownLimits": [
     "Sem multiplayer ou ranking global",
