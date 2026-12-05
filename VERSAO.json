@@ -1,7 +1,7 @@
 {
-  "version": "0.24.58",
-  "baseCode": "0.24.57",
-  "status": "IA rotativa e Dungeons a cada 10 minutos",
+  "version": "0.24.59",
+  "baseCode": "0.24.58",
+  "status": "Torre da Ascensão equilibrada a partir do andar 100",
   "published": false,
   "newFeatures": [
     "Picks & Bans 5x5",
@@ -155,7 +155,8 @@
     "Dez Cups: adversários com funções variadas e potencial original, nível mediano +2 a +8 conforme fase, até uma carta superior nas eliminatórias e duas na final quando a mediana do jogador estiver na segunda metade da classe; ATK/DEF/HP naturais na fase suíça e +2% a +8% no mata-mata; cura e escudos simétricos. Inscrição, regras, recompensas e outros modos preservados.",
     "V0.24.56: crédito de diamantes de pódio separado da vitória e das cartas, comprovante e histórico, proteção contra duplicidade. Mantém limites de campanhas premiadas.",
     "V0.24.57: diamantes de pódio do circuito principal independentes do limite de cinco campanhas; recuperação de pódio atual bloqueado quando o histórico comprova falta de crédito; recibo persistente.",
-    "Rodízio por uso e função em Ranked, Cups, La-Liga, drafts, guerra e Dungeons, mantendo classes das Dungeons. Entrada a cada dez minutos por destino, sem limite diário, com ciclos de três duelos e recompensa após três vitórias. Enquadramento CSS Tanjiro e Yushiro."
+    "Rodízio por uso e função em Ranked, Cups, La-Liga, drafts, guerra e Dungeons, mantendo classes das Dungeons. Entrada a cada dez minutos por destino, sem limite diário, com ciclos de três duelos e recompensa após três vitórias. Enquadramento CSS Tanjiro e Yushiro.",
+    "V0.24.59: força de guardiões limitada a 1,12× após o andar 99, fórmula de defesa proporcional, limite de cura e escudo; recompensas e recordes mantidos."
   ],
   "knownLimits": [
     "Sem multiplayer ou ranking global",
