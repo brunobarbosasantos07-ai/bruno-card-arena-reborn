@@ -1,6 +1,6 @@
-/* Bruno Reborn 0.26.7: shell atômico, recursos por hash, sem tocar nos saves. */
+/* Bruno Reborn 0.26.8: shell atômico, recursos por hash, sem tocar nos saves. */
 'use strict';
-const VERSION='0.26.7';
+const VERSION='0.26.8';
 const SHELL='bruno-reborn-mobile-shell-'+VERSION;
 const ASSET_CACHE='bruno-reborn-mobile-assets-v1';
 const root=new URL('./',self.location.href);
@@ -18,7 +18,10 @@ self.addEventListener('install',event=>event.waitUntil((async()=>{
  const page=await cache.match(abs('./'));if(!page||!(await page.text()).includes('app.js?v='+VERSION))throw Error('Publicação do novo shell ainda incompleta');
  const game=await cache.match(abs('app.js?v='+VERSION));if(!game||!(await game.text()).includes("const VERSION='"+VERSION+"';"))throw Error('Código do jogo ainda não atualizado');
  for(const path of core.filter(p=>/\.(js|css)\?/.test(p))){const response=await cache.match(abs(path));if(!response||!(await response.text()).includes('BRUNO_RELEASE_0263'))throw Error('Arquivo divergente: '+path);}
+ for(const path of ['cloud.js','offline.js','style.css']){const res=await cache.match(abs(path+'?v='+VERSION));if(!res||!(await res.text()).includes(VERSION))throw Error('Versão divergente: '+path);}
  const emblems=BRUNO_OFFLINE_ASSETS.filter(a=>a[0].startsWith('assets/guild-emblems/'));if(emblems.length!==20)throw Error('Manifesto de emblemas ainda incompleto');
+ const pass=BRUNO_OFFLINE_ASSETS.filter(a=>a[0].startsWith('assets/pass266/'));if(pass.length!==12)throw Error('Manifesto do passe incompleto');
+ for(const [path] of pass){const a=assets.get(new URL(path,root).pathname),response=await getAsset(new Request(abs(path)),a);if(!response.ok)throw Error('Arte do passe indisponível: '+path);}
  if(!self.registration.active)await self.skipWaiting();
 })()));
 self.addEventListener('activate',event=>event.waitUntil((async()=>{

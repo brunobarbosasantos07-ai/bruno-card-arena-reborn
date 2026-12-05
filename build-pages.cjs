@@ -1,3 +1,12 @@
 const fs = require('node:fs');
+const vm = require('node:vm');
+const crypto = require('node:crypto');
+const sandbox={self:{}};
+vm.runInNewContext(fs.readFileSync('offline-assets.js','utf8'),sandbox);
+const pass=sandbox.self.BRUNO_OFFLINE_ASSETS.filter(a=>a[0].startsWith('assets/pass266/'));
+if(pass.length!==12)throw Error('Manifesto do passe incompleto');
+for(const [path,hash,size] of pass){const bytes=fs.readFileSync(path);if(bytes.length!==size||crypto.createHash('sha256').update(bytes).digest('hex')!==hash)throw Error('Arte divergente: '+path);}
+const version=JSON.parse(fs.readFileSync('VERSAO.json','utf8')).version;
+for(const path of ['index.html','reparar.html','app.js','offline.js','cloud.js','service-worker.js','style.css'])if(!fs.readFileSync(path,'utf8').includes(version))throw Error('Arquivo desatualizado: '+path);
 fs.mkdirSync('dist', {recursive:true});
 for (const f of ['index.html','reparar.html','VERSAO.json','404.html','app.js','security.js','cloud.js','v617-catalog.js','roster-balance.js','box-matrix.js','arena-audio24.js','arena-fx-signatures.js','style.css','manifest.webmanifest','service-worker.js','offline-assets.js','offline.js','offline.css','_headers','_routes.json','assets']) fs.cpSync(f,'dist/'+f,{recursive:true});

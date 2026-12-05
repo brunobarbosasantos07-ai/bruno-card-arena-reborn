@@ -3,9 +3,10 @@
 'use strict';
 const PREFIX='bruno_cloud_v1_',bridge=window.BrunoCloudBridge,panel=document.getElementById('bruno-cloud');
 if(!panel)return;if(!bridge||!window.BrunoBootReady){const st=panel.querySelector('[data-cloud-status]'),dt=panel.querySelector('[data-cloud-detail]');if(st)st.textContent='Jogo não inicializado';if(dt)dt.textContent='Acesse a versão de recuperação sem apagar os dados locais.';return;}
+const CLIENT_VERSION='0.26.8';
 const supported=location.protocol==='https:'&&location.hostname==='bruno-card-arena-reborn.pages.dev';
 const $=s=>panel.querySelector(s),status=$('[data-cloud-status]'),detail=$('[data-cloud-detail]'),buttons=$('[data-cloud-actions]');
-let running=false,timer=null,conflict=null,lastUser='',message='', lastStatus='';
+let running=false,timer=null,conflict=null,lastUser='',message='',lastStatus='',queued=false,upgradeRequired=false;
 const normalizeKey=s=>String(s||'').trim().toLowerCase().replace(/[\s-]/g,'');
 const readMeta=user=>{try{const m=JSON.parse(localStorage.getItem(PREFIX+user)||'null');return m&&/^[a-f0-9]{64}$/.test(m.token)?m:null}catch{return null}};
 const setMeta=(user,m)=>localStorage.setItem(PREFIX+user,JSON.stringify(m));
@@ -21,13 +22,14 @@ function draw(){const u=bridge.user(),m=u&&readMeta(u);buttons.replaceChildren()
  button('Sincronizar agora',()=>sync(u));button('Alterar vinculação da nuvem',()=>link(true));button('Mostrar chave privada',()=>{prompt('Guarde esta chave em local seguro. Não envie a outras pessoas. Ela permite acessar seu save.',m.token);});
  if(conflict?.user===u){button('Resolver conflito',()=>sync(u,true));}
 }
-function changedUser(){const u=bridge.user();if(u!==lastUser){lastUser=u;conflict=null;lastStatus='';draw();if(u&&readMeta(u))schedule(200);}}
-function schedule(delay=2500){if(!supported)return;clearTimeout(timer);timer=setTimeout(()=>{const u=bridge.user();if(u&&readMeta(u)&&!conflict&&!running)run(()=>sync(u));},delay);}
-async function api(token,action,body={}){if(!supported)throw Error('Use o endereço oficial.');const ctrl=new AbortController(),t=setTimeout(()=>ctrl.abort(),15000);try{const r=await fetch('/api/cloud',{method:'POST',headers:{'Content-Type':'application/json','Authorization':'Bearer '+token},body:JSON.stringify({action,...body}),cache:'no-store',credentials:'same-origin',signal:ctrl.signal});let data;try{data=await r.json()}catch{throw Error('Servidor da nuvem ainda não disponível.');}if(!r.ok){const e=Error(data.error||'Falha da nuvem');e.status=r.status;throw e;}if(!data.profile||!Number.isSafeInteger(data.revision))throw Error('Resposta inválida da nuvem.');return data;}finally{clearTimeout(t);}}
-async function run(fn){if(running)return;running=true;draw();try{await fn();}catch(e){show('Nuvem: atenção',e?.message||'Sem conexão. Seu progresso local foi mantido.');}finally{running=false;draw();if(!conflict)bridge.recoverGold?.();}}
+function changedUser(){const u=bridge.user();if(u!==lastUser){lastUser=u;conflict=null;lastStatus='';queued=false;draw();if(u&&readMeta(u))schedule(200);}}
+function schedule(delay=2500){if(!supported||upgradeRequired)return;clearTimeout(timer);timer=setTimeout(()=>{const u=bridge.user();if(!u||!readMeta(u)||conflict||!navigator.onLine)return;if(running||bridge.busy()){queued=true;return;}queued=false;run(()=>sync(u));},delay);}
+async function api(token,action,body={}){if(!supported)throw Error('Use o endereço oficial.');const ctrl=new AbortController(),t=setTimeout(()=>ctrl.abort(),15000);try{const r=await fetch('/api/cloud',{method:'POST',headers:{'Content-Type':'application/json','Authorization':'Bearer '+token},body:JSON.stringify({action,clientVersion:CLIENT_VERSION,...body}),cache:'no-store',credentials:'same-origin',signal:ctrl.signal});let data;try{data=await r.json()}catch{throw Error('Servidor da nuvem ainda não disponível.');}if(!r.ok){const e=Error(data.error||'Falha da nuvem');e.status=r.status;throw e;}if(!data.profile||!Number.isSafeInteger(data.revision))throw Error('Resposta inválida da nuvem.');return data;}finally{clearTimeout(t);}}
+async function run(fn){if(running)return;running=true;draw();try{await fn();}catch(e){if(e?.status===426){upgradeRequired=true;show('Atualização obrigatória',e.message+' Seu save local está preservado.');}else if(e?.status===409){conflict=null;queued=true;show('Nuvem atualizada por outro aparelho','Uma nova revisão será consultada. Nenhum save foi sobrescrito.');}else show('Nuvem: atenção',e?.message||'Sem conexão. Seu progresso local foi mantido.');}finally{running=false;draw();if(!conflict&&!upgradeRequired)bridge.recoverGold?.();if(queued&&!conflict&&!upgradeRequired){queued=false;schedule(1200);}}}
 function capture(u){if(bridge.user()!==u||bridge.busy())throw Error('Finalize a batalha, seleção ou personalização do perfil antes de sincronizar.');return bridge.snapshot();}
 async function unchanged(u,snap){return bridge.user()===u&&!bridge.busy()&&JSON.stringify(bridge.snapshot())===JSON.stringify(snap);}
-async function record(u,token,r,local){setMeta(u,{token,revision:r.revision,base:await hash(r.profile),baseLocal:await hash(local),updated:r.updated});}
+const comparableHash268=p=>hash(bridge.migrationComparable(p));
+async function record(u,token,r,local){setMeta(u,{token,revision:r.revision,base:await hash(r.profile),baseLocal:await hash(local),baseLocalComparable:await comparableHash268(local),updated:r.updated});}
 function success(r){conflict=null;show('Sincronizado','Última versão na nuvem: '+new Date(r.updated).toLocaleString('pt-BR'));}
 async function create(){const u=bridge.user(),s=capture(u);if(readMeta(u))return sync(u);if(!confirm('Ativar a nuvem usando o progresso deste aparelho? Faça isso somente no aparelho que tem seu save correto.'))return;const token=Array.from(crypto.getRandomValues(new Uint8Array(32)),x=>x.toString(16).padStart(2,'0')).join('');
  // Persist the key first, so a lost response cannot orphan the cloud save.
@@ -65,7 +67,7 @@ async function link(replace=false){
  success(r);
 }
 async function restore(){if(bridge.user())return;const token=normalizeKey(prompt('Cole a chave privada da conta que deseja recuperar.'));if(!token)return;if(!/^[a-f0-9]{64}$/.test(token))throw Error('Chave inválida.');const r=await api(token,'read');if(bridge.user())return;if(bridge.exists(r.player))throw Error('Já existe uma conta local com esse nome. Entre nela e use Vincular outro aparelho.');if(!confirm('Recuperar '+r.profile.name+'?\n'+summary(r.profile)))return;const pass=document.getElementById('authPass')?.value||'';if(pass.length<8)throw Error('Use pelo menos 8 caracteres.');if(!await bridge.restore(r.player,r.profile,pass))throw Error('Não foi possível criar a conta local.');await record(r.player,token,r,bridge.snapshot());lastUser=r.player;success(r);}
-async function sync(u,resolve=false){const m=readMeta(u);if(!m)return;const s=capture(u),localHash=await hash(s);let remote;try{remote=await api(m.token,'read');}catch(e){if(e.status===404&&m.revision===0&&m.base===null){remote=await api(m.token,'create',{player:u,profile:s});await record(u,m.token,remote,s);success(remote);return;}throw e;}
+async function sync(u,resolve=false){const m=readMeta(u);if(!m)return;if(upgradeRequired){show('Atualização obrigatória','Atualize o jogo nos dois aparelhos antes de sincronizar. Seu save local está preservado.');return;}const s=capture(u),localHash=await hash(s),localComparable=await comparableHash268(s);let remote;try{remote=await api(m.token,'read');}catch(e){if(e.status===404&&m.revision===0&&m.base===null){remote=await api(m.token,'create',{player:u,profile:s});await record(u,m.token,remote,s);success(remote);return;}throw e;}
  if(remote.player!==u)throw Error('A chave não corresponde a esta conta.');if(!await unchanged(u,s)){schedule(1000);return;}
  const rh=await hash(remote.profile);if(localHash===rh){await record(u,m.token,remote,s);success(remote);return;}
  if(!await unchanged(u,s))return;
@@ -75,13 +77,14 @@ async function sync(u,resolve=false){const m=readMeta(u);if(!m)return;const s=ca
   if(!await unchanged(u,s))return;const r=await api(m.token,'write',{player:u,revision:remote.revision,profile:s});await record(u,m.token,r,s);success(r);return;
  }
  // Same confirmed server revision: upload local changes, including normalized recovery data.
- if(m.revision===remote.revision&&m.base){if(!await unchanged(u,s))return;const r=await api(m.token,'write',{player:u,revision:m.revision,profile:s});await record(u,m.token,r,s);success(r);return;}
- if(m.base&&(m.baseLocal||m.base)===localHash){if(!await unchanged(u,s))return;if(!bridge.apply(u,remote.profile))throw Error('Não foi possível proteger ou gravar a cópia local.');await record(u,m.token,remote,bridge.snapshot());success(remote);return;}
+ const localUnchanged=!!m.base&&((m.baseLocal||m.base)===localHash||!!m.baseLocalComparable&&m.baseLocalComparable===localComparable);
+ if(m.revision===remote.revision&&m.base){if(localUnchanged&&m.base===rh){success(remote);return;}if(!await unchanged(u,s))return;const r=await api(m.token,'write',{player:u,revision:m.revision,profile:s});await record(u,m.token,r,s);success(r);return;}
+ if(localUnchanged){if(!await unchanged(u,s))return;if(!bridge.apply(u,remote.profile))throw Error('Não foi possível proteger ou gravar a cópia local.');await record(u,m.token,remote,bridge.snapshot());success(remote);return;}
  conflict={user:u};show('Conflito: escolha necessária','Local: '+summary(s)+' | Nuvem: '+summary(remote.profile)+'. Nenhum progresso foi substituído.');if(!resolve)return;
  const choice=prompt('Os dois aparelhos têm alterações diferentes. Não somamos moedas ou cartas automaticamente.\nLOCAL: '+summary(s)+'\nNUVEM: '+summary(remote.profile)+'\nDigite LOCAL para manter o aparelho ou NUVEM para recuperar a cópia remota. Cancelar mantém ambos.');
  if(choice===null)return;const c=choice.trim().toUpperCase();if(!['LOCAL','NUVEM'].includes(c))return;
  if(!await unchanged(u,s))throw Error('O progresso mudou. Tente novamente.');
- if(c==='LOCAL'){if(!bridge.checkpoint(u))throw Error('Não foi possível guardar a cópia local.');const r=await api(m.token,'write',{player:u,revision:remote.revision,profile:s});await record(u,m.token,r,s);success(r);}else{if(!bridge.apply(u,remote.profile))throw Error('Não foi possível guardar a cópia local.');await record(u,m.token,remote,bridge.snapshot());success(remote);}}
+ if(c==='LOCAL'){if(!bridge.checkpoint(u)||!bridge.checkpointRemote(u,remote.profile))throw Error('Não foi possível guardar as duas cópias. Nenhum progresso será substituído. Exporte um backup e tente novamente.');const r=await api(m.token,'write',{player:u,revision:remote.revision,profile:s});await record(u,m.token,r,s);success(r);}else{if(!bridge.apply(u,remote.profile))throw Error('Não foi possível guardar a cópia local.');await record(u,m.token,remote,bridge.snapshot());success(remote);}}
 
 // V0.24.38: persistent Top 10, never dependent on online presence.
 const RANK_CACHE2438='bruno_rank_public_v2438',RANK_HOUR2438=3600000;
@@ -92,7 +95,7 @@ const rankNum=n=>Math.max(0,Math.floor(Number(n)||0)).toLocaleString('pt-BR');
 const rankBadge=x=>/^[a-z0-9-]{1,50}$/.test(x.emblem||'')?'<img src="assets/guild-emblems/'+rankEscape(x.emblem)+'.webp" alt="">':'<span class="rank-shield2438">♜</span>';
 const rankNames2447=['Comum','Elite','Master','Paladino','Adamantite','Legend','Chaos','Nêmesis','Suprema'],rankBounds2447=[0,200,450,800,1200,1700,2300,3000,4500];
 const tier2447=points=>rankBounds2447.reduce((n,b,j)=>Number(points)>=b?j:n,0);
-const tierImg2447=i=>'<img class="rank-icon2447" src="assets/ranked-hd/rank-'+i+(i===8?'.webp':'.svg')+'?v=0.26.7" alt="">';
+const tierImg2447=i=>'<img class="rank-icon2447" src="assets/ranked-hd/rank-'+i+(i===8?'.webp':'.svg')+'?v=0.26.8" alt="">';
 const tierLine2447=points=>{const i=tier2447(points);return '<small class="rank-tier2447">'+tierImg2447(i)+rankNames2447[i]+' · '+rankNum(points)+' PR</small>';};
 function rankedItems2447(r){
  if(!Array.isArray(r?.ranked))return '<p>Top Ranked ainda não confirmado pelo servidor. Consulte novamente após a publicação.</p>';
@@ -115,8 +118,8 @@ async function rankRefresh(force=false){if(!supported||rankingBusy||document.hid
 document.addEventListener('click',async e=>{const b=e.target.closest('[data-rank-action]');if(!b||rankingBusy)return;if(b.dataset.rankAction==='refresh'){await rankRefresh(true);return;}if(b.dataset.rankAction!=='toggle')return;const u=bridge.user(),m=u&&readMeta(u);if(!m||bridge.admin())return;const enrolled=rankUser2438===u&&rankEnrolled2438;if(!enrolled&&!confirm('Participar do Top 10 global mesmo quando estiver offline? Seu nome no jogo, nível, XP, vitórias, clã, escudo, PCG, pontos da Ranked e vitórias rankeadas poderão aparecer na classificação pública. Senhas, chaves e inventário não são publicados.'))return;rankingBusy=true;b.disabled=true;try{const r=await rankRequest(enrolled?'leave':'join',m.token);if(bridge.user()===u)acceptRank2438(r,u);}catch(e){rankingError=String(e?.message||'Servidor do ranking indisponível');}finally{rankingBusy=false;b.disabled=false;refreshRankUI();}});
 if(supported){setInterval(()=>rankRefresh(),60000);window.addEventListener('online',()=>rankRefresh(true));window.addEventListener('focus',()=>rankRefresh());document.addEventListener('visibilitychange',()=>{if(!document.hidden)rankRefresh()});}
 
-window.BrunoCloud={rankingMarkup,busySync:()=>running,walletReady:()=>!running&&!conflict&&lastStatus==='Sincronizado',saved:()=>{if(bridge.user()&&readMeta(bridge.user())&&!conflict){show('Alterações locais','Aguardando sincronização.');schedule();}},changedUser};
-window.addEventListener('offline',()=>{if(bridge.user()&&readMeta(bridge.user())&&!conflict)show('Offline · salvo no aparelho','A sincronização será retomada ao conectar.');});window.addEventListener('online',()=>schedule(100));window.addEventListener('focus',()=>{changedUser();schedule(100);});document.addEventListener('visibilitychange',()=>{if(!document.hidden){changedUser();schedule(100);}});setInterval(()=>{changedUser();const u=bridge.user();if(u&&readMeta(u)&&!running&&!conflict&&navigator.onLine&&!bridge.busy())run(()=>sync(u));},20000);changedUser();draw();rankRefresh();
+window.BrunoCloud={rankingMarkup,busySync:()=>running,walletReady:()=>!running&&!conflict&&!upgradeRequired&&lastStatus==='Sincronizado',saved:()=>{if(bridge.user()&&readMeta(bridge.user())&&!conflict){show('Alterações locais','Aguardando sincronização.');schedule();}},changedUser};
+window.addEventListener('offline',()=>{if(bridge.user()&&readMeta(bridge.user())&&!conflict)show('Offline · salvo no aparelho','A sincronização será retomada ao conectar.');});window.addEventListener('online',()=>schedule(100));window.addEventListener('focus',()=>{changedUser();schedule(100);});document.addEventListener('visibilitychange',()=>{if(!document.hidden){changedUser();schedule(100);}});setInterval(()=>{changedUser();const u=bridge.user();if(u&&readMeta(u)&&!running&&!conflict&&!upgradeRequired&&navigator.onLine&&!bridge.busy()){queued=false;run(()=>sync(u));}},20000);changedUser();draw();rankRefresh();
 })();
 
 /* BRUNO_RELEASE_0263 */
