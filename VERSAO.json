@@ -1,7 +1,7 @@
 {
-  "version": "0.26.0",
-  "baseCode": "0.25.6",
-  "status": "Missões, passe, coleção, MVP, Torre e ranked sazonal",
+  "version": "0.26.1",
+  "baseCode": "0.26.0",
+  "status": "Patente Suprema e níveis de carta sem teto",
   "published": false,
   "newFeatures": [
     "Picks & Bans 5x5",
@@ -171,7 +171,8 @@
     "Aba Atualizações com notas da versão atual e histórico recente",
     "Touka Kirishima e Juuzou Suzuya: 16 novas artes, oito por personagem",
     "Seis efeitos complementares de combate, distribuição automática por personagem, sem remover os anteriores",
-    "V0.26.0: missões, passe gratuito, coleção, garantia de boxes, estatísticas, expansão da Torre e ranking sazonal separado; multiplayer real pendente"
+    "V0.26.0: missões, passe gratuito, coleção, garantia de boxes, estatísticas, expansão da Torre e ranking sazonal separado; multiplayer real pendente",
+    "Suprema 4.500 PR com arte aprovada; níveis e poder de cartas sem teto de jogo, reservas XP aplicadas"
   ],
   "knownLimits": [
     "Sem multiplayer ou ranking global",
