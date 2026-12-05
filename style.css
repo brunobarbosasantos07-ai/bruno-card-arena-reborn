@@ -1203,3 +1203,6 @@ img[src*="/k-tamayo_"][src$="_v02415.svg"]{
 
 /* V0.24.50: artes de evolução de 512px, sem deformação. */
 .inv211-card img.item22[src*='assets/items/'][src*='?v=']{width:min(100%,180px);height:auto;aspect-ratio:1;object-fit:contain;background:none;border-radius:10px}.d235-drop img[src*='?v=']{width:48px;height:48px;border-radius:6px;object-fit:contain;flex-shrink:0}@media(max-width:600px){.d235-drop img[src*='?v=']{width:36px;height:36px}}
+
+/* Retratos de Demon Slayer sem cortes. */
+img[src*='/k-tanjiro-kamado_'],img[src*='/k-yushiro_']{object-fit:contain!important;object-position:center!important;}
