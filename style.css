@@ -1205,4 +1205,7 @@ img[src*="/k-tamayo_"][src$="_v02415.svg"]{
 .inv211-card img.item22[src*='assets/items/'][src*='?v=']{width:min(100%,180px);height:auto;aspect-ratio:1;object-fit:contain;background:none;border-radius:10px}.d235-drop img[src*='?v=']{width:48px;height:48px;border-radius:6px;object-fit:contain;flex-shrink:0}@media(max-width:600px){.d235-drop img[src*='?v=']{width:36px;height:36px}}
 
 /* Retratos de Demon Slayer sem cortes. */
-img[src*='/k-tanjiro-kamado_'],img[src*='/k-yushiro_']{object-fit:contain!important;object-position:center!important;}
+:is(.universe-card-art,.archive-art-frame,.archive-character-art,.inv211-hero,.evo-thumb,.premium-catalog-art,.combat-img,.lobby-team-card) :is(img[src*='/k-tanjiro-kamado_'],img[src*='/k-yushiro_']){object-fit:cover!important;object-position:50% 16%!important;}
+
+/* Filtros por classe */
+.rarity252-filter{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:10px 0 14px;color:#e8d29c;font-weight:700;font-size:13px}.rarity252-filter select{min-height:40px;max-width:100%;padding:8px 12px;border:1px solid #7867a6;border-radius:9px;background:#10192d;color:#f6e5ba;font:inherit}.catalog-controls2340 .rarity252-filter{margin:0;flex:1;min-width:150px}

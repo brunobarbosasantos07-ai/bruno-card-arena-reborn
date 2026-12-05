@@ -1,7 +1,7 @@
 {
-  "version": "0.25.1",
-  "baseCode": "0.25.00",
-  "status": "105 artes aprovadas vinculadas ao catálogo",
+  "version": "0.25.2",
+  "baseCode": "0.25.1",
+  "status": "Dungeons, filtros por classe, ranked e enquadramento",
   "published": false,
   "newFeatures": [
     "Picks & Bans 5x5",
@@ -160,7 +160,11 @@
     "V0.24.60: força dos guardiões limitada a 1,12× após andar 99, defesa proporcional, cura e escudos equilibrados; artes aprovadas, recompensas e recordes preservados.",
     "Boxes da loja: Adamantite, Legend e Chaos com duas cartas distintas; Nêmesis com uma; demais com três. Preços e níveis mantidos.",
     "96 retratos adicionais de Choi Jong-In, Baek Yoonho, Sakura Haruno e nove personagens de Inuyasha. Total de 105 novas artes WebP 480×640, incluindo Cha Hae-In e Jinwoo Adamantite. Mantém as alterações de boxes da versão 0.24.61.",
-    "Todas as 105 artes aprovadas verificadas no catálogo e manifesto offline: Cha Hae-In, Choi Jong-In, Baek Yoonho, Sesshomaru, Naraku, Sakura, Inuyasha, Magatsuhi, Koga, Sango, Kikyo, Miroku, Kagome e Sung Jinwoo Adamantite. 480×640 WebP; molduras, atributos e regras mantidos."
+    "Todas as 105 artes aprovadas verificadas no catálogo e manifesto offline: Cha Hae-In, Choi Jong-In, Baek Yoonho, Sesshomaru, Naraku, Sakura, Inuyasha, Magatsuhi, Koga, Sango, Kikyo, Miroku, Kagome e Sung Jinwoo Adamantite. 480×640 WebP; molduras, atributos e regras mantidos.",
+    "Três duelos consecutivos por Dungeon; espera de 10 minutos após o terceiro",
+    "Filtros de classe em Meus Heróis, Inventário e Catálogo",
+    "Ranked com progressão mais exigente e rivais adaptados à classe do esquadrão",
+    "Enquadramento 3:4 padronizado de Tanjiro e Yushiro nas cartas"
   ],
   "knownLimits": [
     "Sem multiplayer ou ranking global",
