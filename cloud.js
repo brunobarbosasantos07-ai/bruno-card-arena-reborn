@@ -27,7 +27,7 @@ async function api(token,action,body={}){if(!supported)throw Error('Use o endere
 async function run(fn){if(running)return;running=true;draw();try{await fn();}catch(e){show('Nuvem: atenção',e?.message||'Sem conexão. Seu progresso local foi mantido.');}finally{running=false;draw();if(!conflict)bridge.recoverGold?.();}}
 function capture(u){if(bridge.user()!==u||bridge.busy())throw Error('Finalize a batalha, seleção ou personalização do perfil antes de sincronizar.');return bridge.snapshot();}
 async function unchanged(u,snap){return bridge.user()===u&&!bridge.busy()&&JSON.stringify(bridge.snapshot())===JSON.stringify(snap);}
-async function record(u,token,r,base){setMeta(u,{token,revision:r.revision,base:await hash(base),updated:r.updated});}
+async function record(u,token,r,local){setMeta(u,{token,revision:r.revision,base:await hash(r.profile),baseLocal:await hash(local),updated:r.updated});}
 function success(r){conflict=null;show('Sincronizado','Última versão na nuvem: '+new Date(r.updated).toLocaleString('pt-BR'));}
 async function create(){const u=bridge.user(),s=capture(u);if(readMeta(u))return sync(u);if(!confirm('Ativar a nuvem usando o progresso deste aparelho? Faça isso somente no aparelho que tem seu save correto.'))return;const token=Array.from(crypto.getRandomValues(new Uint8Array(32)),x=>x.toString(16).padStart(2,'0')).join('');
  // Persist the key first, so a lost response cannot orphan the cloud save.
@@ -69,9 +69,14 @@ async function sync(u,resolve=false){const m=readMeta(u);if(!m)return;const s=ca
  if(remote.player!==u)throw Error('A chave não corresponde a esta conta.');if(!await unchanged(u,s)){schedule(1000);return;}
  const rh=await hash(remote.profile);if(localHash===rh){await record(u,m.token,remote,s);success(remote);return;}
  if(!await unchanged(u,s))return;
- if(m.revision===remote.revision&&m.base===localHash){success(remote);return;}
- if(m.revision===remote.revision&&m.base){const r=await api(m.token,'write',{player:u,revision:m.revision,profile:s});await record(u,m.token,r,s);success(r);return;}
- if(m.base&&m.base===localHash){if(!bridge.apply(u,remote.profile))throw Error('Não foi possível proteger ou gravar a cópia local.');await record(u,m.token,remote,bridge.snapshot());success(remote);return;}
+ // Equivalence is limited to the approved level migration and its incidental timestamp.
+ if(bridge.migrationComparable(s)===bridge.migrationComparable(remote.profile)){
+  if(remote.profile.levelReset266?.done){await record(u,m.token,remote,s);success(remote);return;}
+  if(!await unchanged(u,s))return;const r=await api(m.token,'write',{player:u,revision:remote.revision,profile:s});await record(u,m.token,r,s);success(r);return;
+ }
+ // Same confirmed server revision: upload local changes, including normalized recovery data.
+ if(m.revision===remote.revision&&m.base){if(!await unchanged(u,s))return;const r=await api(m.token,'write',{player:u,revision:m.revision,profile:s});await record(u,m.token,r,s);success(r);return;}
+ if(m.base&&(m.baseLocal||m.base)===localHash){if(!await unchanged(u,s))return;if(!bridge.apply(u,remote.profile))throw Error('Não foi possível proteger ou gravar a cópia local.');await record(u,m.token,remote,bridge.snapshot());success(remote);return;}
  conflict={user:u};show('Conflito: escolha necessária','Local: '+summary(s)+' | Nuvem: '+summary(remote.profile)+'. Nenhum progresso foi substituído.');if(!resolve)return;
  const choice=prompt('Os dois aparelhos têm alterações diferentes. Não somamos moedas ou cartas automaticamente.\nLOCAL: '+summary(s)+'\nNUVEM: '+summary(remote.profile)+'\nDigite LOCAL para manter o aparelho ou NUVEM para recuperar a cópia remota. Cancelar mantém ambos.');
  if(choice===null)return;const c=choice.trim().toUpperCase();if(!['LOCAL','NUVEM'].includes(c))return;
@@ -87,7 +92,7 @@ const rankNum=n=>Math.max(0,Math.floor(Number(n)||0)).toLocaleString('pt-BR');
 const rankBadge=x=>/^[a-z0-9-]{1,50}$/.test(x.emblem||'')?'<img src="assets/guild-emblems/'+rankEscape(x.emblem)+'.webp" alt="">':'<span class="rank-shield2438">♜</span>';
 const rankNames2447=['Comum','Elite','Master','Paladino','Adamantite','Legend','Chaos','Nêmesis','Suprema'],rankBounds2447=[0,200,450,800,1200,1700,2300,3000,4500];
 const tier2447=points=>rankBounds2447.reduce((n,b,j)=>Number(points)>=b?j:n,0);
-const tierImg2447=i=>'<img class="rank-icon2447" src="assets/ranked-hd/rank-'+i+(i===8?'.webp':'.svg')+'?v=0.26.6" alt="">';
+const tierImg2447=i=>'<img class="rank-icon2447" src="assets/ranked-hd/rank-'+i+(i===8?'.webp':'.svg')+'?v=0.26.7" alt="">';
 const tierLine2447=points=>{const i=tier2447(points);return '<small class="rank-tier2447">'+tierImg2447(i)+rankNames2447[i]+' · '+rankNum(points)+' PR</small>';};
 function rankedItems2447(r){
  if(!Array.isArray(r?.ranked))return '<p>Top Ranked ainda não confirmado pelo servidor. Consulte novamente após a publicação.</p>';

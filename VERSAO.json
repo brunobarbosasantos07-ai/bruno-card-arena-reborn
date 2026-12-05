@@ -1,7 +1,7 @@
 {
-  "version": "0.26.6",
-  "baseCode": "0.26.5",
-  "status": "Passe ilustrado, treino e equilíbrio de níveis",
+  "version": "0.26.7",
+  "baseCode": "0.26.6",
+  "status": "Correções de auditoria",
   "published": false,
   "newFeatures": [
     "Picks & Bans 5x5",
@@ -177,7 +177,8 @@
     "V0.26.3: passe com trilha, cinco cartas e sete tipos de materiais; limites de Nêmesis por patente, efeitos completos/reduzidos e verificação do shell",
     "V0.26.4: 15 essências universais por 1.500 Gold na Loja e Mercado Negro; evoluções Legend/Chaos/Nêmesis exigem 3/4/5 materiais; saldos preservados.",
     "V0.26.5: IA adaptativa com pareamento individual e níveis sem teto de classe; Ranked preserva classes por patente.",
-    "V0.26.6: artes do passe, Campo de Treinamento, migração única de NV >201 para NV 181, XP de cartas quadrático e campanha/Ranked mais competitivas."
+    "V0.26.6: artes do passe, Campo de Treinamento, migração única de NV >201 para NV 181, XP de cartas quadrático e campanha/Ranked mais competitivas.",
+    "V0.26.7: correções de preço de essências, XP competitivo, informação de XP na campanha, sinergias da IA, limite do passe e sincronização da migração."
   ],
   "knownLimits": [
     "Sem multiplayer ou ranking global",
