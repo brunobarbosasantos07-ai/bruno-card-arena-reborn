@@ -1,7 +1,7 @@
 {
-  "version": "0.26.3",
-  "baseCode": "0.26.2",
-  "status": "Passe aprimorado, Ranked por patente, efeitos compatíveis iPhone e verificação de atualização",
+  "version": "0.26.4",
+  "baseCode": "0.26.3",
+  "status": "Economia e materiais de evolução",
   "published": false,
   "newFeatures": [
     "Picks & Bans 5x5",
@@ -174,7 +174,8 @@
     "V0.26.0: missões, passe gratuito, coleção, garantia de boxes, estatísticas, expansão da Torre e ranking sazonal separado; multiplayer real pendente",
     "Suprema 4.500 PR com arte aprovada; níveis e poder de cartas sem teto de jogo, reservas XP aplicadas",
     "V0.26.2: XP novo das cartas reduzido em 35%; classes da Ranked por patente; nome dos novos poderes no modo reduzido e verificação de atualização mobile.",
-    "V0.26.3: passe com trilha, cinco cartas e sete tipos de materiais; limites de Nêmesis por patente, efeitos completos/reduzidos e verificação do shell"
+    "V0.26.3: passe com trilha, cinco cartas e sete tipos de materiais; limites de Nêmesis por patente, efeitos completos/reduzidos e verificação do shell",
+    "V0.26.4: 15 essências universais por 1.500 Gold na Loja e Mercado Negro; evoluções Legend/Chaos/Nêmesis exigem 3/4/5 materiais; saldos preservados."
   ],
   "knownLimits": [
     "Sem multiplayer ou ranking global",
