@@ -1,7 +1,7 @@
 {
-  "version": "0.25.3",
-  "baseCode": "0.25.2",
-  "status": "Yushiro com oito retratos recortados e premiação das Dungeons conferida",
+  "version": "0.25.4",
+  "baseCode": "0.25.3",
+  "status": "Seletiva e Major competitivos, aba Atualizações",
   "published": false,
   "newFeatures": [
     "Picks & Bans 5x5",
@@ -166,7 +166,9 @@
     "Ranked com progressão mais exigente e rivais adaptados à classe do esquadrão",
     "Enquadramento 3:4 padronizado de Tanjiro e Yushiro nas cartas",
     "Yushiro: recorte individual nas oito artes, sem faixas desfocadas",
-    "Dungeon: Gold e XP calculados na entrada do duelo, comprovante por carta, recuperação de Gold isolado desativada"
+    "Dungeon: Gold e XP calculados na entrada do duelo, comprovante por carta, recuperação de Gold isolado desativada",
+    "Seletiva e Major: rivais calibrados por força e fase, IA adaptativa no mata-mata, sem restrição de cartas",
+    "Aba Atualizações com notas da versão atual e histórico recente"
   ],
   "knownLimits": [
     "Sem multiplayer ou ranking global",
