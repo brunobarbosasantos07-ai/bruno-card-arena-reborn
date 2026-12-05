@@ -1,7 +1,7 @@
 {
-  "version": "0.25.2",
-  "baseCode": "0.25.1",
-  "status": "Dungeons, filtros por classe, ranked e enquadramento",
+  "version": "0.25.3",
+  "baseCode": "0.25.2",
+  "status": "Yushiro com oito retratos recortados e premiação das Dungeons conferida",
   "published": false,
   "newFeatures": [
     "Picks & Bans 5x5",
@@ -164,7 +164,9 @@
     "Três duelos consecutivos por Dungeon; espera de 10 minutos após o terceiro",
     "Filtros de classe em Meus Heróis, Inventário e Catálogo",
     "Ranked com progressão mais exigente e rivais adaptados à classe do esquadrão",
-    "Enquadramento 3:4 padronizado de Tanjiro e Yushiro nas cartas"
+    "Enquadramento 3:4 padronizado de Tanjiro e Yushiro nas cartas",
+    "Yushiro: recorte individual nas oito artes, sem faixas desfocadas",
+    "Dungeon: Gold e XP calculados na entrada do duelo, comprovante por carta, recuperação de Gold isolado desativada"
   ],
   "knownLimits": [
     "Sem multiplayer ou ranking global",
