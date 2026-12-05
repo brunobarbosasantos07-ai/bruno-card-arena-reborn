@@ -1,7 +1,7 @@
 {
-  "version": "0.25.4",
-  "baseCode": "0.25.3",
-  "status": "Seletiva e Major competitivos, aba Atualizações",
+  "version": "0.25.5",
+  "baseCode": "0.25.4",
+  "status": "Expansão Tokyo Ghoul: Touka e Juuzou",
   "published": false,
   "newFeatures": [
     "Picks & Bans 5x5",
@@ -168,7 +168,8 @@
     "Yushiro: recorte individual nas oito artes, sem faixas desfocadas",
     "Dungeon: Gold e XP calculados na entrada do duelo, comprovante por carta, recuperação de Gold isolado desativada",
     "Seletiva e Major: rivais calibrados por força e fase, IA adaptativa no mata-mata, sem restrição de cartas",
-    "Aba Atualizações com notas da versão atual e histórico recente"
+    "Aba Atualizações com notas da versão atual e histórico recente",
+    "Touka Kirishima e Juuzou Suzuya: 16 novas artes, oito por personagem"
   ],
   "knownLimits": [
     "Sem multiplayer ou ranking global",
