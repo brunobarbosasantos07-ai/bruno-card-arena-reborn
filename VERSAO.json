@@ -1,7 +1,7 @@
 {
-  "version": "0.26.10",
-  "baseCode": "0.26.9",
-  "status": "Calibração fina da Ranked",
+  "version": "0.26.11",
+  "baseCode": "0.26.10",
+  "status": "Campeonatos e Dungeons equilibrados",
   "published": false,
   "newFeatures": [
     "Picks & Bans 5x5",
@@ -181,7 +181,8 @@
     "V0.26.7: correções de preço de essências, XP competitivo, informação de XP na campanha, sinergias da IA, limite do passe e sincronização da migração.",
     "V0.26.8: pré-cache e verificação das 12 artes do passe, recuperação online, proteção contra gravações de versões antigas e resolução de conflitos com backup.",
     "V0.26.9: combate Ranked com cura, escudos, provocação e pressão progressiva recalibrados.",
-    "V0.26.10: calibração de cura, velocidade, iniciativa e estratégia dos dois lados da Ranked."
+    "V0.26.10: calibração de cura, velocidade, iniciativa e estratégia dos dois lados da Ranked.",
+    "V0.26.11: balanceamento competitivo dos campeonatos e Dungeons com recompensas e cooldown preservados."
   ],
   "knownLimits": [
     "Sem multiplayer ou ranking global",
