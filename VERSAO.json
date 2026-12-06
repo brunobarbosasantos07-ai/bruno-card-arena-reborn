@@ -1,7 +1,7 @@
 {
-  "version": "0.27.3",
-  "baseCode": "0.27.2",
-  "status": "Top 10 Players — fotos de perfil",
+  "version": "0.27.4",
+  "baseCode": "0.27.3",
+  "status": "Jujutsu Cup — premiação confirmada",
   "published": false,
   "newFeatures": [
     "Picks & Bans 5x5",
@@ -188,7 +188,8 @@
     "V0.27.0: Jujutsu Kaisen, 17 personagens, 136 artes, novo passe de 500 diamantes, Jujutsu Cup, 4 troféus e drops de lançamento exclusivos até 01/01/2027.",
     "Gojo no início, passe em Mais, visual sazonal e escudo Era das Maldições",
     "Satorinho e duas artes temáticas na trilha do passe",
-    "Avatar no Top 10 Players; Top Guildas e Ranked preservados"
+    "Avatar no Top 10 Players; Top Guildas e Ranked preservados",
+    "Jujutsu Cup: recibo de pódio, carta garantida e recuperação de pagamentos pendentes"
   ],
   "knownLimits": [
     "Sem multiplayer ou ranking global",
