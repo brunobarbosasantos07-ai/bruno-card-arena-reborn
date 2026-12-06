@@ -1,7 +1,7 @@
 {
-  "version": "0.26.12",
-  "baseCode": "0.26.11",
-  "status": "Filtros de coleção e boxes do passe",
+  "version": "0.26.13",
+  "baseCode": "0.26.12",
+  "status": "Combate justo em todos os níveis",
   "published": false,
   "newFeatures": [
     "Picks & Bans 5x5",
@@ -183,7 +183,8 @@
     "V0.26.9: combate Ranked com cura, escudos, provocação e pressão progressiva recalibrados.",
     "V0.26.10: calibração de cura, velocidade, iniciativa e estratégia dos dois lados da Ranked.",
     "V0.26.11: balanceamento competitivo dos campeonatos e Dungeons com recompensas e cooldown preservados.",
-    "V0.26.12: filtros combináveis e ordenação de cartas, oito boxes bônus no passe (Chaos NV49 e Nêmesis NV50)."
+    "V0.26.12: filtros combináveis e ordenação de cartas, oito boxes bônus no passe (Chaos NV49 e Nêmesis NV50).",
+    "V0.26.13: pareamento individual, atributos naturais sem compensação por média, cura e escudos simétricos, dificuldade adaptativa em Dungeons e Torre; saves preservados."
   ],
   "knownLimits": [
     "Sem multiplayer ou ranking global",
