@@ -1,6 +1,6 @@
-/* Bruno Reborn 0.26.13: shell atômico, recursos por hash, sem tocar nos saves. */
+/* Bruno Reborn 0.27.0: shell atômico, recursos por hash, sem tocar nos saves. */
 'use strict';
-const VERSION='0.26.13';
+const VERSION='0.27.0';
 const SHELL='bruno-reborn-mobile-shell-'+VERSION;
 const ASSET_CACHE='bruno-reborn-mobile-assets-v1';
 const root=new URL('./',self.location.href);
@@ -22,6 +22,8 @@ self.addEventListener('install',event=>event.waitUntil((async()=>{
  const emblems=BRUNO_OFFLINE_ASSETS.filter(a=>a[0].startsWith('assets/guild-emblems/'));if(emblems.length!==20)throw Error('Manifesto de emblemas ainda incompleto');
  const pass=BRUNO_OFFLINE_ASSETS.filter(a=>a[0].startsWith('assets/pass266/'));if(pass.length!==12)throw Error('Manifesto do passe incompleto');
  for(const [path] of pass){const a=assets.get(new URL(path,root).pathname),response=await getAsset(new Request(abs(path)),a);if(!response.ok)throw Error('Arte do passe indisponível: '+path);}
+ const jjk=BRUNO_OFFLINE_ASSETS.filter(a=>a[0].startsWith('assets/jjk/')||a[0].startsWith('assets/trophies273/'));if(jjk.length!==140)throw Error('Manifesto Jujutsu incompleto');
+ for(const [path] of jjk.filter(a=>a[0].startsWith('assets/trophies273/')||/jjk-(gojo|sukuna)_nemesis/.test(a[0]))){const a=assets.get(new URL(path,root).pathname),response=await getAsset(new Request(abs(path)),a);if(!response.ok)throw Error('Arte de lançamento indisponível: '+path);}
  if(!self.registration.active)await self.skipWaiting();
 })()));
 self.addEventListener('activate',event=>event.waitUntil((async()=>{

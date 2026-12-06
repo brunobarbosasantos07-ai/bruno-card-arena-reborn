@@ -1,7 +1,7 @@
 // Private save vault: possession of a cryptographically random key authorizes access.
 // Not a competitive/authoritative game server. No local password or account database is uploaded.
 const LIMIT=1500000;
-const MIN_WRITE_VERSION='0.26.8';
+const MIN_WRITE_VERSION='0.27.0';
 function supportedWriter(version){if(typeof version!=='string'||!/^\d{1,4}\.\d{1,4}\.\d{1,4}$/.test(version))return false;const a=version.split('.').map(Number),b=MIN_WRITE_VERSION.split('.').map(Number);for(let i=0;i<3;i++){if(a[i]!==b[i])return a[i]>b[i];}return true;}
 const json=(value,status=200)=>new Response(JSON.stringify(value),{status,headers:{'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store, private','X-Content-Type-Options':'nosniff','Referrer-Policy':'no-referrer'}});
 const keyHash=async token=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(token))),x=>x.toString(16).padStart(2,'0')).join('');
