@@ -1,7 +1,7 @@
 {
-  "version": "0.28.4",
-  "baseCode": "0.28.3",
-  "status": "Heróis e Guilda — filtros compactos e lupa de evolução",
+  "version": "0.29.0",
+  "baseCode": "0.28.4",
+  "status": "Era dos Multiversos",
   "published": false,
   "newFeatures": [
     "Picks & Bans 5x5",
@@ -197,7 +197,8 @@
     "Kaisel ativa Aura Dracônica: 3% nos quatro atributos da equipe, sem acumular entre dragões; pesos de sorteio existentes mantidos.",
     "Checklist de requisitos de inscrição em La-Liga, circuito e Cups temáticas.",
     "Finral Roulacase: Suporte, PO 70, oito artes; Kaisel: oito imagens com enquadramento mais amplo.",
-    "Filtros compactos da aba de times em Heróis e Guilda; lupa independente em cartas dos times e guilda, ficha de evolução somente leitura com oito prévias."
+    "Filtros compactos da aba de times em Heróis e Guilda; lupa independente em cartas dos times e guilda, ficha de evolução somente leitura com oito prévias.",
+    "Aventura 110 fases, álbum permanente, Deck do Momento, novo menu, Gold -20%, limites de torneios e finais MD1/MD3, Guerra duas vezes por dia, prêmios temáticos."
   ],
   "knownLimits": [
     "Sem multiplayer ou ranking global",
