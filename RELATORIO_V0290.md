@@ -314,3 +314,7 @@ Evoluções Legend → Chaos e Chaos → Nêmesis exigem NV 200 e 230 da própri
 ## Revisão V0.29.5
 
 Cosméticos Jujutsu: nome degradê animado com opção do sistema de movimento reduzido, moldura com coroa dourada e aura violeta, medalha SVG permanente com torii e energia amaldiçoada. Nome/moldura válidos até 01/01/2027 09h Brasília; medalha permanente selecionável nos três destaques. Compras anteriores reconhecidas no save e antes da rotação mensal, sem nova cobrança. SVGs embutidos funcionam offline sem alterar manifesto de artes. Cabeçalho e perfil local atualizados; ranking público remoto não alterado. 13 verificações isoladas e compilação sintática; sem teste visual em navegador/iPhone ou confirmação Cloudflare.
+
+## Revisão V0.29.6
+
+Medalha Jujutsu redesenhada em SVG vetorial (Santuário Amaldiçoado) e usada no novo escudo passe-jujutsu. 22 opções, preço único 10 diamantes, inclusive novo escudo; compra independente do passe, reequipamento grátis, escudos anteriores e saldos preservados. Arte embutida no shell e no renderizador do ranking, portanto sem alterar a lista de 21 arquivos WebP do cache. 34 verificações isoladas, incluindo compra de cada escudo, saldo insuficiente, cancelamento, rollback e reuso gratuito. Sintaxe JS aprovada. Não houve teste visual em iPhone ou confirmação de deploy Cloudflare.

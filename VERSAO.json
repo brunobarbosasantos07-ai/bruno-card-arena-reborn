@@ -1,7 +1,7 @@
 {
-  "version": "0.29.5",
-  "baseCode": "0.29.4",
-  "status": "Identidade premium Jujutsu",
+  "version": "0.29.6",
+  "baseCode": "0.29.5",
+  "status": "Santuário Amaldiçoado e escudos acessíveis",
   "published": false,
   "newFeatures": [
     "Picks & Bans 5x5",
@@ -203,7 +203,8 @@
     "Treinamento 0,027 por nível, PO moderado 0,90–1,10 e pesos relativos 100/55/25/10/4/2 em Boxes e premiações aleatórias; Mestre Kame atualizado.",
     "Evolução Legend → Chaos NV 200 e Chaos → Nêmesis NV 230, com materiais obrigatórios, também na Jornada da Primeira Nêmesis; cartas existentes preservadas.",
     "43 POs revisados; Box Inicial com 36 personagens ativos de PO até 65, cinco distintos por função, peso normal favorecendo PO baixo e exceção de exclusivos nessa abertura única.",
-    "Nome luminoso, moldura com coroa ativa na temporada Jujutsu, medalha permanente de passe selecionável nos três destaques; reconhecimento de compra existente."
+    "Nome luminoso, moldura com coroa ativa na temporada Jujutsu, medalha permanente de passe selecionável nos três destaques; reconhecimento de compra existente.",
+    "Medalha Jujutsu redesenhada, 22 escudos de guilda com preço de 10 diamantes, novo escudo Jujutsu comprável por qualquer jogador e renderizado no ranking; reuso grátis."
   ],
   "knownLimits": [
     "Sem multiplayer ou ranking global",
