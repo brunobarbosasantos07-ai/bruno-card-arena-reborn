@@ -1,7 +1,7 @@
 {
-  "version": "0.29.6",
-  "baseCode": "0.29.5",
-  "status": "Santuário Amaldiçoado e escudos acessíveis",
+  "version": "0.29.7",
+  "baseCode": "0.29.6",
+  "status": "Aventura e artes Jujutsu",
   "published": false,
   "newFeatures": [
     "Picks & Bans 5x5",
@@ -204,7 +204,8 @@
     "Evolução Legend → Chaos NV 200 e Chaos → Nêmesis NV 230, com materiais obrigatórios, também na Jornada da Primeira Nêmesis; cartas existentes preservadas.",
     "43 POs revisados; Box Inicial com 36 personagens ativos de PO até 65, cinco distintos por função, peso normal favorecendo PO baixo e exceção de exclusivos nessa abertura única.",
     "Nome luminoso, moldura com coroa ativa na temporada Jujutsu, medalha permanente de passe selecionável nos três destaques; reconhecimento de compra existente.",
-    "Medalha Jujutsu redesenhada, 22 escudos de guilda com preço de 10 diamantes, novo escudo Jujutsu comprável por qualquer jogador e renderizado no ranking; reuso grátis."
+    "Medalha Jujutsu redesenhada, 22 escudos de guilda com preço de 10 diamantes, novo escudo Jujutsu comprável por qualquer jogador e renderizado no ranking; reuso grátis.",
+    "Aventura Normal: etapa 5 Master/Paladino/Adamantite 55/30/15; etapa 10 Adamantite/Legend 80/20; artes Jujutsu aprovadas na medalha e escudo de 10 diamantes, cache atualizado."
   ],
   "knownLimits": [
     "Sem multiplayer ou ranking global",

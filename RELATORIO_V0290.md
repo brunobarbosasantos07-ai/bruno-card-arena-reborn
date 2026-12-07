@@ -318,3 +318,8 @@ Cosméticos Jujutsu: nome degradê animado com opção do sistema de movimento r
 ## Revisão V0.29.6
 
 Medalha Jujutsu redesenhada em SVG vetorial (Santuário Amaldiçoado) e usada no novo escudo passe-jujutsu. 22 opções, preço único 10 diamantes, inclusive novo escudo; compra independente do passe, reequipamento grátis, escudos anteriores e saldos preservados. Arte embutida no shell e no renderizador do ranking, portanto sem alterar a lista de 21 arquivos WebP do cache. 34 verificações isoladas, incluindo compra de cada escudo, saldo insuficiente, cancelamento, rollback e reuso gratuito. Sintaxe JS aprovada. Não houve teste visual em iPhone ou confirmação de deploy Cloudflare.
+
+## Revisão V0.29.7
+
+Aventura Normal: etapa 5 Master 55%, Paladino 30%, Adamantite 15%; etapa 10 Adamantite 80%, Legend 20%. Seleção de personagem, progresso, Gold, XP, dificuldades, marcos já resgatados e regra de uma carta por marco preservados. 113 verificações isoladas, incluindo primeira vitória, repetição, derrota, dificuldade superior e resgate antigo em 11 universos. Simulação 100.000 sorteios por marco: {"checks":113,"sim5":[0,0,55086,29765,15149,0],"sim10":[0,0,0,0,80085,19915]}
+Artes geradas e aprovadas usadas como WebP de 192px com transparência, em arquivos separados para escudo e medalha; hash SHA-256 e tamanhos registrados no cache. Sem teste integral no iPhone ou confirmação Cloudflare.
