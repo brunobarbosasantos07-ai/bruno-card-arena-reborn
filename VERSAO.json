@@ -1,7 +1,7 @@
 {
-  "version": "0.29.0",
-  "baseCode": "0.28.4",
-  "status": "Era dos Multiversos",
+  "version": "0.29.1",
+  "baseCode": "0.29.0",
+  "status": "Era dos Multiversos — equilíbrio refinado",
   "published": false,
   "newFeatures": [
     "Picks & Bans 5x5",
@@ -198,7 +198,8 @@
     "Checklist de requisitos de inscrição em La-Liga, circuito e Cups temáticas.",
     "Finral Roulacase: Suporte, PO 70, oito artes; Kaisel: oito imagens com enquadramento mais amplo.",
     "Filtros compactos da aba de times em Heróis e Guilda; lupa independente em cartas dos times e guilda, ficha de evolução somente leitura com oito prévias.",
-    "Aventura 110 fases, álbum permanente, Deck do Momento, novo menu, Gold -20%, limites de torneios e finais MD1/MD3, Guerra duas vezes por dia, prêmios temáticos."
+    "Aventura 110 fases, álbum permanente, Deck do Momento, novo menu, Gold -20%, limites de torneios e finais MD1/MD3, Guerra duas vezes por dia, prêmios temáticos.",
+    "Calibração pelo poder geométrico dos atributos do time e objetivos táticos por universo na etapa 8."
   ],
   "knownLimits": [
     "Sem multiplayer ou ranking global",
@@ -223,7 +224,8 @@
     "Quatro jornadas automatizadas de sete dias; duas leves de 22 batalhas e duas competitivas; tempo real depende do jogador.",
     "Visual inspirado no mockup aprovado, adaptado aos componentes existentes. Efeitos sonoros sintetizados, padrão desligado; sem trilha musical. Testes Chromium injetados, sem validação física de áudio, Windows/iPhone ou cache ao vivo.",
     "Publicação HTTPS depende da conta do jogador; sem validação em iPhone físico. Cache local sujeito às políticas do iOS; backup JSON manual.",
-    "Artes Solo Leveling extraídas proporcionalmente das pranchas; habilidades utilizam estilos de combate existentes. Validação de inicialização, catálogo, PO, Aura e checklist em ambiente simulado; partidas completas e Safari real ainda não validados."
+    "Artes Solo Leveling extraídas proporcionalmente das pranchas; habilidades utilizam estilos de combate existentes. Validação de inicialização, catálogo, PO, Aura e checklist em ambiente simulado; partidas completas e Safari real ainda não validados.",
+    "Simulações do motor com cartas Master NV 50 e PO médio; não garantem taxa de vitória em campeonatos completos. Banners usam artes existentes. Sem verificação em iPhone real ou acesso à base privada Cloudflare."
   ],
   "assetsPreserved": 2089,
   "assetsAdded": 0,
