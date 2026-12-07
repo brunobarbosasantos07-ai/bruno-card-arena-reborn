@@ -310,3 +310,7 @@ Evoluções Legend → Chaos e Chaos → Nêmesis exigem NV 200 e 230 da própri
     "Julius Novachrono"
   ]
 }
+
+## Revisão V0.29.5
+
+Cosméticos Jujutsu: nome degradê animado com opção do sistema de movimento reduzido, moldura com coroa dourada e aura violeta, medalha SVG permanente com torii e energia amaldiçoada. Nome/moldura válidos até 01/01/2027 09h Brasília; medalha permanente selecionável nos três destaques. Compras anteriores reconhecidas no save e antes da rotação mensal, sem nova cobrança. SVGs embutidos funcionam offline sem alterar manifesto de artes. Cabeçalho e perfil local atualizados; ranking público remoto não alterado. 13 verificações isoladas e compilação sintática; sem teste visual em navegador/iPhone ou confirmação Cloudflare.
