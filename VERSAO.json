@@ -1,7 +1,7 @@
 {
-  "version": "0.29.3",
-  "baseCode": "0.29.2",
-  "status": "Novos requisitos Chaos e Nêmesis",
+  "version": "0.29.4",
+  "baseCode": "0.29.3",
+  "status": "Revisão de PO e Box Inicial",
   "published": false,
   "newFeatures": [
     "Picks & Bans 5x5",
@@ -201,7 +201,8 @@
     "Aventura 110 fases, álbum permanente, Deck do Momento, novo menu, Gold -20%, limites de torneios e finais MD1/MD3, Guerra duas vezes por dia, prêmios temáticos.",
     "Calibração pelo poder geométrico dos atributos do time e objetivos táticos por universo na etapa 8.",
     "Treinamento 0,027 por nível, PO moderado 0,90–1,10 e pesos relativos 100/55/25/10/4/2 em Boxes e premiações aleatórias; Mestre Kame atualizado.",
-    "Evolução Legend → Chaos NV 200 e Chaos → Nêmesis NV 230, com materiais obrigatórios, também na Jornada da Primeira Nêmesis; cartas existentes preservadas."
+    "Evolução Legend → Chaos NV 200 e Chaos → Nêmesis NV 230, com materiais obrigatórios, também na Jornada da Primeira Nêmesis; cartas existentes preservadas.",
+    "43 POs revisados; Box Inicial com 36 personagens ativos de PO até 65, cinco distintos por função, peso normal favorecendo PO baixo e exceção de exclusivos nessa abertura única."
   ],
   "knownLimits": [
     "Sem multiplayer ou ranking global",
