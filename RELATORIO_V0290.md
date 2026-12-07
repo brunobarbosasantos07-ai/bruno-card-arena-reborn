@@ -7,3 +7,7 @@ Calibração após simulação do motor: Major 100% fase inicial, 104% final, co
 ## Revisão V0.29.1
 
 Preserva os campos da V0.29.0, a marca de economia, os limites de inscrição e as campanhas em andamento. Ajuste de dificuldade pelo poder dos atributos reais, preservando o benefício do Deck do Momento, e objetivos táticos por universo. Cache e metadados renovados.
+
+## Revisão V0.29.2
+
+Treinamento: multiplicador de nível 0,027 (anterior 0,023), classe preservada, PO 0,90 + 0,002 × PO. Índice de poder e atributos usam a mesma progressão; velocidade mantém sua fórmula com efeito reduzido de PO. Sorteios aleatórios de Boxes, vouchers, pódios e desejos aplicam pesos 100/55/25/10/4/2, sem zerar elegibilidade. Garantias, classes e quantidades da V0.29.1 preservadas. Testes isolados extraídos das funções reais: 155 verificações aprovadas, além da compilação sintática dos JS alterados. Sem simulação integral de combate ou validação no iPhone/Cloudflare nesta etapa.
