@@ -1310,3 +1310,6 @@ img[src*="/k-tamayo_"][src$="_v02415.svg"]{
  .page-squad .diorama-plinth{height:13px}
  .page-squad .diorama-heading strong{font-size:14px}
 }
+
+/* V0.28.2 — checklist de inscrição */
+.entry2325 [aria-label='Requisitos de inscrição'] p{margin:.4rem 0;line-height:1.45}

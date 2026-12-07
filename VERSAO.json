@@ -1,7 +1,7 @@
 {
-  "version": "0.28.1",
-  "baseCode": "0.28.0",
-  "status": "Minhas equipes compactas e Cups no equilíbrio da La-Liga",
+  "version": "0.28.2",
+  "baseCode": "0.28.1",
+  "status": "Solo Leveling — Exército das Sombras e requisitos de inscrição",
   "published": false,
   "newFeatures": [
     "Picks & Bans 5x5",
@@ -192,7 +192,10 @@
     "Jujutsu Cup: recibo de pódio, carta garantida e recuperação de pagamentos pendentes",
     "Ajuste leve de 6% exclusivamente nas Cups temáticas",
     "12 personagens Black Clover, 96 artes, POs aprovados; catálogo 180 personagens; Grimoire Cup, loja e Major",
-    "Minhas equipes: busca e filtros, três cartas por linha no celular; Cups com balanceamento da La-Liga"
+    "Minhas equipes: busca e filtros, três cartas por linha no celular; Cups com balanceamento da La-Liga",
+    "Sete personagens Solo Leveling: Tusk, Iron, Min Byung-Gyu, Baruka, Esil Radiru, Baran e Kaisel; 72 novas artes incluindo Igris e Beru.",
+    "Kaisel ativa Aura Dracônica: 3% nos quatro atributos da equipe, sem acumular entre dragões; pesos de sorteio existentes mantidos.",
+    "Checklist de requisitos de inscrição em La-Liga, circuito e Cups temáticas."
   ],
   "knownLimits": [
     "Sem multiplayer ou ranking global",
@@ -216,10 +219,11 @@
     "Interface Chromium simulada, não Windows/iPhone reais.",
     "Quatro jornadas automatizadas de sete dias; duas leves de 22 batalhas e duas competitivas; tempo real depende do jogador.",
     "Visual inspirado no mockup aprovado, adaptado aos componentes existentes. Efeitos sonoros sintetizados, padrão desligado; sem trilha musical. Testes Chromium injetados, sem validação física de áudio, Windows/iPhone ou cache ao vivo.",
-    "Publicação HTTPS depende da conta do jogador; sem validação em iPhone físico. Cache local sujeito às políticas do iOS; backup JSON manual."
+    "Publicação HTTPS depende da conta do jogador; sem validação em iPhone físico. Cache local sujeito às políticas do iOS; backup JSON manual.",
+    "Artes Solo Leveling extraídas proporcionalmente das pranchas; habilidades utilizam estilos de combate existentes. Validação de inicialização, catálogo, PO, Aura e checklist em ambiente simulado; partidas completas e Safari real ainda não validados."
   ],
   "assetsPreserved": 2089,
-  "assetsAdded": 0,
+  "assetsAdded": 72,
   "limitations": [
     "Sem servidor multiplayer; convite online ainda não funcional.",
     "Boxes e recrutamento mantidos exatamente como na V0.23.42 até aprovação da lista."

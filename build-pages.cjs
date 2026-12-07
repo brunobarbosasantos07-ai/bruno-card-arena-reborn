@@ -9,6 +9,9 @@ for(const [path,hash,size] of pass){const bytes=fs.readFileSync(path);if(bytes.l
 const jjk=sandbox.self.BRUNO_OFFLINE_ASSETS.filter(a=>a[0].startsWith('assets/jjk/')||a[0].startsWith('assets/trophies273/'));
 if(jjk.length!==140)throw Error('Coleção Jujutsu incompleta');
 for(const [path,hash,size] of jjk){const bytes=fs.readFileSync(path);if(bytes.length!==size||crypto.createHash('sha256').update(bytes).digest('hex')!==hash)throw Error('Arte divergente: '+path);}
+const solo=sandbox.self.BRUNO_OFFLINE_ASSETS.filter(a=>a[0].startsWith('assets/sololeveling/'));
+if(solo.length!==72)throw Error('Coleção Solo Leveling incompleta');
+for(const [path,hash,size] of solo){const bytes=fs.readFileSync(path);if(bytes.length!==size||crypto.createHash('sha256').update(bytes).digest('hex')!==hash)throw Error('Arte divergente: '+path);}
 const version=JSON.parse(fs.readFileSync('VERSAO.json','utf8')).version;
 for(const path of ['index.html','reparar.html','app.js','offline.js','cloud.js','service-worker.js','style.css'])if(!fs.readFileSync(path,'utf8').includes(version))throw Error('Arquivo desatualizado: '+path);
 fs.mkdirSync('dist', {recursive:true});
