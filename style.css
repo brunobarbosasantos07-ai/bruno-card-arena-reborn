@@ -1366,3 +1366,31 @@ img[src*="assets/sololeveling/sl-kaisel_"][src*="_v0283.webp"]{object-fit:contai
  .inspect284-window .universe-evolution-grid .universe-card strong{font-size:11px}
  .inspect284-window .universe-evolution-grid .universe-card small,.inspect284-window .universe-evolution-grid .universe-status{font-size:9px}
 }
+
+/* 0.29.0 — Era dos Multiversos: navegação compacta, cartões e ícones SVG */
+.bottom-nav290{display:none}
+.tabs290{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.tabs290 button{flex:1;min-width:90px}
+.metrics290{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0}
+.metrics290>div{border:1px solid #344462;background:#14213b;border-radius:14px;padding:14px;display:grid;gap:7px}
+.metrics290 strong{font-size:clamp(22px,4vw,34px);color:#f4e9ff}
+.metrics290 small,.muted290{color:#a8b7d0}
+.filters290{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+.filters290 input{grid-column:1/-1}.filters290 select,.filters290 input{width:100%;min-width:0;padding:12px;background:#1d2944;border:1px solid #526281;border-radius:9px;color:#f2f4ff}
+.album-grid290{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:10px}
+.album-card290{display:flex;flex-direction:column;gap:5px;min-width:0;overflow:hidden;padding:5px 5px 10px;background:#152039;border:1px solid #394a69;border-radius:12px}
+.album-card290 img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:8px}.album-card290 strong{font-size:13px;line-height:1.25;color:#f1f3ff;overflow-wrap:anywhere}.album-card290 small{font-size:11px;color:var(--rare,#c4b1f1)}.album-card290 strong,.album-card290 small{padding:0 5px}
+.moment-grid290{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin-top:14px}.moment-status290{font-size:11px;border-radius:6px;padding:8px;background:#164d43;color:#ccffe8;text-align:center}
+.universe-grid290{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin:15px 0}
+.universe-tile290{min-width:0;overflow:hidden;display:grid;gap:5px;justify-items:center;background:#14213b;border:1px solid #394a69;border-radius:12px;color:#fff;padding:7px;font-size:12px}
+.universe-tile290 img{width:100%;height:clamp(60px,13vw,112px);object-fit:cover;object-position:center 25%;border-radius:7px}
+.universe-tile290.active{border:2px solid #e9c67d;background:#25304b}.universe-tile290 small{color:#a8b7d0}
+.adventure-banner290{position:relative;min-height:250px;overflow:hidden;border-radius:18px;background:#121d34;border:1px solid #4b5775;isolation:isolate;display:flex;align-items:flex-end;margin-bottom:14px}
+.adventure-banner290>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 25%;z-index:-2}
+.adventure-banner290:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#0b1226f5 3%,#0b122685 55%,#0b122610);z-index:-1}
+.adventure-banner290>div{padding:22px;width:100%}.adventure-banner290 h2{font-size:clamp(25px,5vw,40px);margin:8px 0}.adventure-banner290 small,.adventure-stage290 small{color:#efd090}
+.adventure-stage290{display:grid;grid-template-columns:62px minmax(0,1fr) auto;gap:12px;align-items:center;border:1px solid #344462;background:#132039;border-radius:12px;padding:10px;margin:9px 0}
+.adventure-stage290 img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:8px}.adventure-stage290 strong{display:block;font-size:15px;margin:4px 0}.adventure-stage290 p{font-size:12px;color:#aebcd5;margin:4px 0}.adventure-stage290 small{font-size:11px}
+.more-grid290{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:16px 0}
+.more-grid290 button{border:1px solid #425474;background:#192642;padding:16px 10px;min-height:58px;border-radius:12px;color:#edf2ff;display:flex;gap:10px;align-items:center;text-align:left}.more-grid290 svg{width:26px;height:26px;flex:none;color:#b7a3f4}
+@media(max-width:760px){.global-nav.nav2336{display:none!important}.bottom-nav290{position:fixed;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));bottom:0;left:0;right:0;padding:8px 5px calc(8px + env(safe-area-inset-bottom));gap:4px;background:#101b30f7;border-top:1px solid #425474;z-index:45;backdrop-filter:blur(15px)}.bottom-nav290 button{display:grid;justify-items:center;gap:4px;min-height:52px;border:1px solid transparent;border-radius:10px;background:transparent;color:#a8b9d5;font-size:11px;font-weight:700;padding:5px 1px}.bottom-nav290 button.active{background:#293b5d;border-color:#627dad;color:white}.bottom-nav290 svg{width:26px;height:26px;color:#c5b0fb}.bottom-nav290 button.active svg{color:#f3d28e}.app-layout{padding-bottom:90px!important}.footer{padding-bottom:90px!important}.album-grid290{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.moment-grid290{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.universe-grid290{gap:6px}.universe-tile290{font-size:10px;padding:4px}.adventure-stage290{grid-template-columns:52px minmax(0,1fr) auto;gap:8px;padding:8px}.adventure-stage290 button{font-size:11px;padding:8px;min-width:50px}.adventure-banner290{min-height:260px}.more-grid290 button{font-size:13px}.page-adventure290 .screen-title p,.page-album290 .screen-title p{line-height:1.45}}
