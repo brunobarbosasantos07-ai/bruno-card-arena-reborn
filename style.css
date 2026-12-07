@@ -1264,28 +1264,28 @@ img[src*="/k-tamayo_"][src$="_v02415.svg"]{
 .global-ranking2435 .rank-identity2438 .rank-player-placeholder274{display:grid;place-items:center;font-weight:800;color:#e9d6a3;font-size:17px}
 
 /* V0.28.1 — compactação exclusiva da página Minhas equipes */
-.page-squad .team281-filters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:10px 0 12px;padding:10px;border:1px solid #465575;border-radius:10px;background:#0d1830}
-.page-squad .team281-filters label{display:grid;gap:4px;min-width:0;color:#b7c6e1;font-size:12px}
-.page-squad .team281-filters input,.page-squad .team281-filters select{width:100%;min-width:0;max-width:100%;height:42px;padding:6px 8px;background:#091328;color:#f5f7ff;border:1px solid #536783;border-radius:7px;font:inherit;font-size:16px}
-.page-squad .team281-search,.page-squad .team281-filter-foot{grid-column:1/-1}
-.page-squad .team281-filter-foot{display:flex;align-items:center;justify-content:space-between;gap:8px;color:#cbd8ed;font-size:12px}
-.page-squad .team281-filter-foot .solid-btn{min-height:36px;padding:7px 10px;font-size:12px}
-.page-squad .team281-gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(115px,1fr));gap:8px}
-.page-squad .team281-empty{grid-column:1/-1;padding:12px;color:#b8c6de}
-.page-squad .team281-gallery .universe-card{min-width:0;width:100%;max-width:none;padding:5px;gap:4px;border-radius:9px;box-shadow:none}
-.page-squad .team281-gallery .universe-card-art{width:100%;padding:2px;border-width:1px;border-radius:7px}
-.page-squad .team281-gallery .universe-card strong{font-size:12px;line-height:1.2}
-.page-squad .team281-gallery .universe-card small{font-size:10px}
-.page-squad .team281-gallery .universe-status{font-size:10px;min-height:14px;line-height:1.2}
+:is(.page-squad,.page-heroes,.page-guild) .team281-filters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:10px 0 12px;padding:10px;border:1px solid #465575;border-radius:10px;background:#0d1830}
+:is(.page-squad,.page-heroes,.page-guild) .team281-filters label{display:grid;gap:4px;min-width:0;color:#b7c6e1;font-size:12px}
+:is(.page-squad,.page-heroes,.page-guild) .team281-filters input,:is(.page-squad,.page-heroes,.page-guild) .team281-filters select{width:100%;min-width:0;max-width:100%;height:42px;padding:6px 8px;background:#091328;color:#f5f7ff;border:1px solid #536783;border-radius:7px;font:inherit;font-size:16px}
+:is(.page-squad,.page-heroes,.page-guild) .team281-search,:is(.page-squad,.page-heroes,.page-guild) .team281-filter-foot{grid-column:1/-1}
+:is(.page-squad,.page-heroes,.page-guild) .team281-filter-foot{display:flex;align-items:center;justify-content:space-between;gap:8px;color:#cbd8ed;font-size:12px}
+:is(.page-squad,.page-heroes,.page-guild) .team281-filter-foot .solid-btn{min-height:36px;padding:7px 10px;font-size:12px}
+:is(.page-squad,.page-heroes,.page-guild) .team281-gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(115px,1fr));gap:8px}
+:is(.page-squad,.page-heroes,.page-guild) .team281-empty{grid-column:1/-1;padding:12px;color:#b8c6de}
+:is(.page-squad,.page-heroes,.page-guild) .team281-gallery .universe-card{min-width:0;width:100%;max-width:none;padding:5px;gap:4px;border-radius:9px;box-shadow:none}
+:is(.page-squad,.page-heroes,.page-guild) .team281-gallery .universe-card-art{width:100%;padding:2px;border-width:1px;border-radius:7px}
+:is(.page-squad,.page-heroes,.page-guild) .team281-gallery .universe-card strong{font-size:12px;line-height:1.2}
+:is(.page-squad,.page-heroes,.page-guild) .team281-gallery .universe-card small{font-size:10px}
+:is(.page-squad,.page-heroes,.page-guild) .team281-gallery .universe-status{font-size:10px;min-height:14px;line-height:1.2}
 @media(max-width:700px){
- .page-squad .team281-filters{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;padding:8px}
- .page-squad .team281-gallery{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
- .page-squad .team281-gallery .universe-card{padding:4px;gap:3px}
- .page-squad .team281-gallery .universe-card-art img{aspect-ratio:3/4;height:auto;max-height:150px;object-fit:cover}
- .page-squad .team281-gallery .universe-card strong{font-size:11px;line-height:1.2}
- .page-squad .team281-gallery .universe-card small{font-size:9px;line-height:1.15}
- .page-squad .team281-gallery .universe-card .universe-rarity-badge{position:static;max-width:100%;display:block;text-align:center;font-size:10px;padding:2px;margin-top:2px;box-shadow:none}
- .page-squad .team281-gallery .universe-card .archive-character-count{top:3px;right:3px;font-size:9px;padding:2px 3px}
+ :is(.page-squad,.page-heroes,.page-guild) .team281-filters{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;padding:8px}
+ :is(.page-squad,.page-heroes,.page-guild) .team281-gallery{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+ :is(.page-squad,.page-heroes,.page-guild) .team281-gallery .universe-card{padding:4px;gap:3px}
+ :is(.page-squad,.page-heroes,.page-guild) .team281-gallery .universe-card-art img{aspect-ratio:3/4;height:auto;max-height:150px;object-fit:cover}
+ :is(.page-squad,.page-heroes,.page-guild) .team281-gallery .universe-card strong{font-size:11px;line-height:1.2}
+ :is(.page-squad,.page-heroes,.page-guild) .team281-gallery .universe-card small{font-size:9px;line-height:1.15}
+ :is(.page-squad,.page-heroes,.page-guild) .team281-gallery .universe-card .universe-rarity-badge{position:static;max-width:100%;display:block;text-align:center;font-size:10px;padding:2px;margin-top:2px;box-shadow:none}
+ :is(.page-squad,.page-heroes,.page-guild) .team281-gallery .universe-card .archive-character-count{top:3px;right:3px;font-size:9px;padding:2px 3px}
  .page-squad .team2429-editor{padding:7px}
  .page-squad .team2424-card{padding:8px}
  .page-squad .team2424-portraits{max-width:275px;margin-top:6px}
@@ -1316,3 +1316,53 @@ img[src*="/k-tamayo_"][src$="_v02415.svg"]{
 
 /* V0.28.3 — preservar o enquadramento de Kaisel em retratos de proporções diferentes */
 img[src*="assets/sololeveling/sl-kaisel_"][src*="_v0283.webp"]{object-fit:contain!important;object-position:center!important;}
+
+/* V0.28.4 — mesmas coleções compactas e consulta de evolução sem alterar a formação */
+.inspect-card284{position:relative;min-width:0;display:flex;flex-direction:column;align-items:stretch}
+.inspect-card284>.universe-card{width:100%;min-width:0;flex:1}
+.inspect284-trigger{position:absolute;top:34px;left:6px;z-index:6;display:grid;place-items:center;width:38px;height:38px;padding:0;border:1px solid #cfb477;background:#101a30ed;color:#ffe0a7;border-radius:50%;cursor:pointer;box-shadow:0 2px 8px #0009;touch-action:manipulation}
+.inspect284-trigger svg{width:21px;height:21px;pointer-events:none}
+.inspect284-trigger:hover,.inspect284-trigger:focus-visible{background:#4c386d;outline:2px solid #e9cf9c;outline-offset:2px}
+.inspect284-mini{top:3px;left:3px;width:26px;height:26px}
+.inspect284-mini svg{width:16px;height:16px}
+.team2429-slots .inspect-card-mini284>.team2429-slot{width:100%;height:100%;aspect-ratio:3/4}
+.team2429-slots .inspect284-mini{top:auto;bottom:19px;left:2px}
+.diorama-lens284{position:absolute;right:5px;top:15%;z-index:7;color:#ffe0a7;background:#101a30de;border:1px solid #cfb477;border-radius:50%;font-size:20px;line-height:1;width:25px;height:25px;display:grid;place-items:center}
+.page-guild .guild-roster-grid{grid-template-columns:repeat(auto-fill,minmax(115px,1fr));gap:8px}
+.page-guild .guild-slot .universe-card{padding:5px;gap:4px;border-radius:9px;max-width:none;box-shadow:none}
+.page-guild .guild-slot .universe-card strong{font-size:12px;line-height:1.2}
+.page-guild .guild-slot .universe-card small,.page-guild .guild-slot .universe-status{font-size:10px}
+.page-guild .guild-slot .universe-card-art{padding:2px;border-width:1px;border-radius:7px}
+.inspect284-shade{z-index:110;overscroll-behavior:contain;padding:12px}
+.inspect284-window{width:min(1000px,100%);max-width:100%;max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px);overflow:auto;overscroll-behavior:contain;padding:14px}
+.inspect284-heading{position:sticky;top:0;z-index:12;background:#111d36;display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px;border-radius:10px;margin-bottom:10px}
+.inspect284-heading h2{font-size:22px;margin:4px 0}
+.inspect284-heading p{margin:4px 0;font-size:12px}
+.inspect284-close{flex:none;min-height:44px}
+.inspect284-window .hero-stage{min-height:0;height:clamp(300px,52vh,540px)}
+.inspect284-window .heroes-main{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.inspect284-window .hero-details{display:flex;flex-direction:column;min-width:0}
+.inspect284-window .hero-stage>.hero-main-portrait{object-fit:contain!important}
+.inspect284-window .universe-evolution-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+#hero-detail284{scroll-margin-top:70px}
+@media(max-width:700px){
+ .page-guild .guild-roster-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+ .page-guild .guild-empty{min-height:128px;padding:6px}
+ .page-guild .guild-empty small{font-size:10px}
+ .page-guild .guild-slot .universe-card{padding:4px;gap:3px}
+ .page-guild .guild-slot .universe-card-art img{aspect-ratio:3/4;height:auto;max-height:150px;object-fit:cover}
+ .page-guild .guild-slot .universe-card strong{font-size:11px}
+ .page-guild .guild-slot .universe-card small{font-size:9px}
+ .page-guild .guild-slot .universe-card .universe-rarity-badge{position:static;max-width:100%;display:block;text-align:center;font-size:10px;padding:2px;margin-top:2px;box-shadow:none}
+ .page-guild .guild-slot .universe-card .archive-character-count{top:3px;right:3px;font-size:9px;padding:2px 3px}
+ .guild-slot-remove{min-height:40px;line-height:1.2;padding:3px;font-size:10px}
+ .inspect284-trigger:not(.inspect284-mini){top:23px;left:4px;width:36px;height:36px}
+ .inspect284-shade{padding:6px}
+ .inspect284-window{padding:8px;max-height:calc(100dvh - 12px)}
+ .inspect284-window .heroes-main{grid-template-columns:minmax(0,1fr)}
+ .inspect284-window .hero-stage{height:340px;min-height:0}
+ .inspect284-window .universe-evolution-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+ .inspect284-window .universe-evolution-grid .universe-card{min-width:0;padding:4px;gap:3px}
+ .inspect284-window .universe-evolution-grid .universe-card strong{font-size:11px}
+ .inspect284-window .universe-evolution-grid .universe-card small,.inspect284-window .universe-evolution-grid .universe-status{font-size:9px}
+}

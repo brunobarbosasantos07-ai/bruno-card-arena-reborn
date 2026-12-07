@@ -1,7 +1,7 @@
 {
-  "version": "0.28.3",
-  "baseCode": "0.28.2",
-  "status": "Finral Roulacase e correção visual do Kaisel",
+  "version": "0.28.4",
+  "baseCode": "0.28.3",
+  "status": "Heróis e Guilda — filtros compactos e lupa de evolução",
   "published": false,
   "newFeatures": [
     "Picks & Bans 5x5",
@@ -196,7 +196,8 @@
     "Sete personagens Solo Leveling: Tusk, Iron, Min Byung-Gyu, Baruka, Esil Radiru, Baran e Kaisel; 72 novas artes incluindo Igris e Beru.",
     "Kaisel ativa Aura Dracônica: 3% nos quatro atributos da equipe, sem acumular entre dragões; pesos de sorteio existentes mantidos.",
     "Checklist de requisitos de inscrição em La-Liga, circuito e Cups temáticas.",
-    "Finral Roulacase: Suporte, PO 70, oito artes; Kaisel: oito imagens com enquadramento mais amplo."
+    "Finral Roulacase: Suporte, PO 70, oito artes; Kaisel: oito imagens com enquadramento mais amplo.",
+    "Filtros compactos da aba de times em Heróis e Guilda; lupa independente em cartas dos times e guilda, ficha de evolução somente leitura com oito prévias."
   ],
   "knownLimits": [
     "Sem multiplayer ou ranking global",
@@ -224,7 +225,7 @@
     "Artes Solo Leveling extraídas proporcionalmente das pranchas; habilidades utilizam estilos de combate existentes. Validação de inicialização, catálogo, PO, Aura e checklist em ambiente simulado; partidas completas e Safari real ainda não validados."
   ],
   "assetsPreserved": 2089,
-  "assetsAdded": 16,
+  "assetsAdded": 0,
   "limitations": [
     "Sem servidor multiplayer; convite online ainda não funcional.",
     "Boxes e recrutamento mantidos exatamente como na V0.23.42 até aprovação da lista."
