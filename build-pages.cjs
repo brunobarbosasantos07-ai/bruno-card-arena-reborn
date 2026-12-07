@@ -12,6 +12,9 @@ for(const [path,hash,size] of jjk){const bytes=fs.readFileSync(path);if(bytes.le
 const solo=sandbox.self.BRUNO_OFFLINE_ASSETS.filter(a=>a[0].startsWith('assets/sololeveling/'));
 if(solo.length!==72)throw Error('Coleção Solo Leveling incompleta');
 for(const [path,hash,size] of solo){const bytes=fs.readFileSync(path);if(bytes.length!==size||crypto.createHash('sha256').update(bytes).digest('hex')!==hash)throw Error('Arte divergente: '+path);}
+const finral=sandbox.self.BRUNO_OFFLINE_ASSETS.filter(a=>a[0].startsWith('assets/blackclover/bc-finral-roulacase_'));
+if(finral.length!==8)throw Error('Artes Finral incompletas');
+for(const [path,hash,size] of finral){const bytes=fs.readFileSync(path);if(bytes.length!==size||crypto.createHash('sha256').update(bytes).digest('hex')!==hash)throw Error('Arte divergente: '+path);}
 const version=JSON.parse(fs.readFileSync('VERSAO.json','utf8')).version;
 for(const path of ['index.html','reparar.html','app.js','offline.js','cloud.js','service-worker.js','style.css'])if(!fs.readFileSync(path,'utf8').includes(version))throw Error('Arquivo desatualizado: '+path);
 fs.mkdirSync('dist', {recursive:true});

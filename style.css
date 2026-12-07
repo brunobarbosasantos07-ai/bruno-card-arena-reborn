@@ -1313,3 +1313,6 @@ img[src*="/k-tamayo_"][src$="_v02415.svg"]{
 
 /* V0.28.2 — checklist de inscrição */
 .entry2325 [aria-label='Requisitos de inscrição'] p{margin:.4rem 0;line-height:1.45}
+
+/* V0.28.3 — preservar o enquadramento de Kaisel em retratos de proporções diferentes */
+img[src*="assets/sololeveling/sl-kaisel_"][src*="_v0283.webp"]{object-fit:contain!important;object-position:center!important;}
