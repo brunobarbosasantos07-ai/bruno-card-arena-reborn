@@ -1,7 +1,7 @@
 {
-  "version": "0.28.0",
-  "baseCode": "0.27.5",
-  "status": "Ascensão do Rei Mago — Black Clover",
+  "version": "0.28.1",
+  "baseCode": "0.28.0",
+  "status": "Minhas equipes compactas e Cups no equilíbrio da La-Liga",
   "published": false,
   "newFeatures": [
     "Picks & Bans 5x5",
@@ -191,7 +191,8 @@
     "Avatar no Top 10 Players; Top Guildas e Ranked preservados",
     "Jujutsu Cup: recibo de pódio, carta garantida e recuperação de pagamentos pendentes",
     "Ajuste leve de 6% exclusivamente nas Cups temáticas",
-    "12 personagens Black Clover, 96 artes, POs aprovados; catálogo 180 personagens; Grimoire Cup, loja e Major"
+    "12 personagens Black Clover, 96 artes, POs aprovados; catálogo 180 personagens; Grimoire Cup, loja e Major",
+    "Minhas equipes: busca e filtros, três cartas por linha no celular; Cups com balanceamento da La-Liga"
   ],
   "knownLimits": [
     "Sem multiplayer ou ranking global",
