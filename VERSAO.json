@@ -1,7 +1,7 @@
 {
   "version": "0.29.0",
   "baseCode": "0.28.4",
-  "status": "Era dos Multiversos — calibração e histórico em validação",
+  "status": "Era dos Multiversos — candidato final",
   "published": false,
   "newFeatures": [
     "Picks & Bans 5x5",
@@ -200,7 +200,8 @@
     "Filtros compactos da aba de times em Heróis e Guilda; lupa independente em cartas dos times e guilda, ficha de evolução somente leitura com oito prévias.",
     "Balanceamento competitivo, Gold -20%, limites diários e novas regras de finais e recompensas.",
     "Álbum de conquistas persistente, Deck do Momento diário +5%, aventura de dez fases por universo com três dificuldades, navegação móvel inferior com ícones SVG, estatísticas locais ADM.",
-    "Histórico de títulos e aproveitamento por temporada; ajustes de calibração para permitir vitórias com cartas medianas nível 50."
+    "Histórico de títulos e aproveitamento por temporada; ajustes de calibração para permitir vitórias com cartas medianas nível 50.",
+    "Boss Rush diário por universo e troca de fragmentos por cartas Master/Paladino; missões de composição por universo."
   ],
   "knownLimits": [
     "Sem multiplayer ou ranking global",
@@ -227,7 +228,7 @@
     "Publicação HTTPS depende da conta do jogador; sem validação em iPhone físico. Cache local sujeito às políticas do iOS; backup JSON manual.",
     "Artes Solo Leveling extraídas proporcionalmente das pranchas; habilidades utilizam estilos de combate existentes. Validação de inicialização, catálogo, PO, Aura e checklist em ambiente simulado; partidas completas e Safari real ainda não validados.",
     "Banners iniciais usam artes existentes, sem ilustrações horizontais inéditas. Estatísticas administrativas limitadas às contas locais. Histórico de formas já descartadas antes da atualização só pode ser recuperado de registros existentes.",
-    "Ajuste de dificuldade por força total da formação, com simulações do motor de combate; não representa taxa garantida de vitória. Boss Rush e farm dedicado de fragmentos ainda não implementados."
+    "Ajuste de dificuldade por força total da formação, com simulações do motor de combate; não representa taxa garantida de vitória."
   ],
   "assetsPreserved": 2089,
   "assetsAdded": 0,
