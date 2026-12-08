@@ -1,7 +1,7 @@
 /* Indicador real de instalação e atualização. Nenhum acesso aos dados de conta. */
 (()=>{
  'use strict';
- const VERSION='0.30.5', ASSET_CACHE='bruno-reborn-mobile-assets-v1';
+ const VERSION='0.30.6', ASSET_CACHE='bruno-reborn-mobile-assets-v1';
  const rows=window.BRUNO_OFFLINE_ASSETS, root=new URL('./',location.href);
  const panel=document.getElementById('bruno-offline');
  const status=panel.querySelector('[data-status]'), detail=panel.querySelector('[data-detail]'), progress=panel.querySelector('progress'), download=panel.querySelector('[data-download]'), update=panel.querySelector('[data-update]'), check=panel.querySelector('[data-check]');

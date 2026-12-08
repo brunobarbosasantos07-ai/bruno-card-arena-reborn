@@ -1,6 +1,6 @@
-/* Bruno Reborn 0.30.5: shell atômico, recursos por hash, sem tocar nos saves. */
+/* Bruno Reborn 0.30.6: shell atômico, recursos por hash, sem tocar nos saves. */
 'use strict';
-const VERSION='0.30.5';
+const VERSION='0.30.6';
 const SHELL='bruno-reborn-mobile-shell-'+VERSION;
 const ASSET_CACHE='bruno-reborn-mobile-assets-v1';
 const root=new URL('./',self.location.href);

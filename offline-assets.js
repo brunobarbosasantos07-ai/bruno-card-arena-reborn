@@ -14,3 +14,5 @@ self.BRUNO_OFFLINE_ASSETS.push(...[["assets/blackclover/bc-finral-roulacase_comu
 
 /* V0.29.7 — artes Jujutsu aprovadas */
 self.BRUNO_OFFLINE_ASSETS.push(...[["assets/guild-emblems/passe-jujutsu.webp","030efd454490e1a4bab3555358797d252c7f6d56fc1d121fc5277fa5bbb7d392",4956],["assets/pass-jujutsu/emblema-santuario-v0297.webp","ccb6b57a0c9c86d7cf881470a3f5b6a39fabd9cbca3000ee72894463445a2ee6",6222]]);
+
+self.BRUNO_OFFLINE_ASSETS.push(...[["assets/pass-jujutsu/pass-art-306.webp","0c16caf02ebeee5f6299a95bce4b94b034255a632ddb6a16608d25d642e97ac4",82718],["assets/pass-jujutsu/pass-frame-306.webp","5299dbd14a016faba1b0d1d4442eee4e4f24dc823d5613b22cb186ec0d54335b",62068]]);
