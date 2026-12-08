@@ -1,7 +1,7 @@
 {
-  "version": "0.30.0",
-  "baseCode": "0.29.9",
-  "status": "Equilíbrio natural de campeonatos e bônus de materiais no passe",
+  "version": "0.30.1",
+  "baseCode": "0.30.0",
+  "status": "Materiais de evolução distribuídos em 22 níveis do passe",
   "published": false,
   "newFeatures": [
     "Picks & Bans 5x5",
@@ -208,7 +208,8 @@
     "Aventura Normal: etapa 5 Master/Paladino/Adamantite 55/30/15; etapa 10 Adamantite/Legend 80/20; artes Jujutsu aprovadas na medalha e escudo de 10 diamantes, cache atualizado.",
     "Novas campanhas: mata-mata MD3 e final Major MD5, placar de séries e simulação IA.",
     "V0.29.9: calibração por campeonato e fase após sinergias, incluindo Deck do Momento; regras MD3/MD5 preservadas.",
-    "V0.30.0: pareamento individual por nível, perfil, classe e PO; materiais reforçados, bônus retroativos e Nêmesis no nível 48."
+    "V0.30.0: pareamento individual por nível, perfil, classe e PO; materiais reforçados, bônus retroativos e Nêmesis no nível 48.",
+    "V0.30.1: mais materiais em níveis distintos, mantendo resgates anteriores e itens novos complementares."
   ],
   "knownLimits": [
     "Sem multiplayer ou ranking global",
