@@ -1,7 +1,7 @@
 {
-  "version": "0.30.2",
-  "baseCode": "0.30.1",
-  "status": "Economia por PO e duelos naturais",
+  "version": "0.30.3",
+  "baseCode": "0.30.2",
+  "status": "Economia por PO e refino de PvP",
   "published": false,
   "newFeatures": [
     "Picks & Bans 5x5",
@@ -210,7 +210,8 @@
     "V0.29.9: calibração por campeonato e fase após sinergias, incluindo Deck do Momento; regras MD3/MD5 preservadas.",
     "V0.30.0: pareamento individual por nível, perfil, classe e PO; materiais reforçados, bônus retroativos e Nêmesis no nível 48.",
     "V0.30.1: mais materiais em níveis distintos, mantendo resgates anteriores e itens novos complementares.",
-    "V0.30.2: Kiba PO 62, Neji PO 58, preços por PO, boxes com uma classe garantida e extras sorteados; níveis individuais nos duelos fora dos campeonatos."
+    "V0.30.2: Kiba PO 62, Neji PO 58, preços por PO, boxes com uma classe garantida e extras sorteados; níveis individuais nos duelos fora dos campeonatos.",
+    "V0.30.3: PvP natural com pareamento próximo do elenco e classes reais; treino preservado."
   ],
   "knownLimits": [
     "Sem multiplayer ou ranking global",
