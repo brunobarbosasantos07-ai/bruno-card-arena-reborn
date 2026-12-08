@@ -3,7 +3,7 @@
 'use strict';
 const PREFIX='bruno_cloud_v1_',bridge=window.BrunoCloudBridge,panel=document.getElementById('bruno-cloud');
 if(!panel)return;if(!bridge||!window.BrunoBootReady){const st=panel.querySelector('[data-cloud-status]'),dt=panel.querySelector('[data-cloud-detail]');if(st)st.textContent='Jogo não inicializado';if(dt)dt.textContent='Acesse a versão de recuperação sem apagar os dados locais.';return;}
-const CLIENT_VERSION='0.30.3';
+const CLIENT_VERSION='0.30.4';
 const supported=location.protocol==='https:'&&location.hostname==='bruno-card-arena-reborn.pages.dev';
 const $=s=>panel.querySelector(s),status=$('[data-cloud-status]'),detail=$('[data-cloud-detail]'),buttons=$('[data-cloud-actions]');
 let running=false,timer=null,conflict=null,lastUser='',message='',lastStatus='',queued=false,upgradeRequired=false;
@@ -96,7 +96,7 @@ const rankBadge=x=>/^[a-z0-9-]{1,50}$/.test(x.emblem||'')?'<img src="assets/guil
 const rankPlayerAvatar274=x=>{const card=bridge.rankingAvatar?.(x.avatarCard),photo=typeof x.avatarPhoto==='string'&&x.avatarPhoto.length<=120000&&/^data:image\/jpeg;base64,\/9j\/[A-Za-z0-9+/]*={0,2}$/.test(x.avatarPhoto)?x.avatarPhoto:'';const src=card||photo;return src?'<img class="rank-player-avatar274" src="'+rankEscape(src)+'" alt="Foto de perfil" loading="lazy" decoding="async">':'<span class="rank-player-avatar274 rank-player-placeholder274" aria-label="Sem foto de perfil">'+rankEscape(Array.from(String(x.name||'?'))[0].toUpperCase())+'</span>';};
 const rankNames2447=['Comum','Elite','Master','Paladino','Adamantite','Legend','Chaos','Nêmesis','Suprema'],rankBounds2447=[0,200,450,800,1200,1700,2300,3000,4500];
 const tier2447=points=>rankBounds2447.reduce((n,b,j)=>Number(points)>=b?j:n,0);
-const tierImg2447=i=>'<img class="rank-icon2447" src="assets/ranked-hd/rank-'+i+(i===8?'.webp':'.svg')+'?v=0.30.3" alt="">';
+const tierImg2447=i=>'<img class="rank-icon2447" src="assets/ranked-hd/rank-'+i+(i===8?'.webp':'.svg')+'?v=0.30.4" alt="">';
 const tierLine2447=points=>{const i=tier2447(points);return '<small class="rank-tier2447">'+tierImg2447(i)+rankNames2447[i]+' · '+rankNum(points)+' PR</small>';};
 function rankedItems2447(r){
  if(!Array.isArray(r?.ranked))return '<p>Top Ranked ainda não confirmado pelo servidor. Consulte novamente após a publicação.</p>';
