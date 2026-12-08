@@ -1424,3 +1424,5 @@ img[src*="assets/sololeveling/sl-kaisel_"][src*="_v0283.webp"]{object-fit:contai
 .jjk274-pass .pass262-card img,.jjk274-pass .pass272-prizebox img{max-width:100%;height:auto}
 .jjk274-pass .pass262-step .pass262-line>b{background:#17122c;color:#fff}
 @media(max-width:760px){.jjk274-pass .pass262-step{flex-basis:154px;padding:0 6px}.jjk274-pass .pass262-step .pass262-rewards,.jjk274-pass .pass262-step.milestone .pass262-rewards{padding:16px 9px 14px}.jjk274-pass .pass262-rewards:before{border-image-width:24px}}
+
+/* V0.30.7 — Dungeons por vitória e custos de evolução. */

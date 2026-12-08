@@ -1,7 +1,7 @@
 {
-  "version": "0.30.6",
-  "baseCode": "0.30.5",
-  "status": "Arte do passe dentro dos cartões e mercado de itens ajustado",
+  "version": "0.30.7",
+  "baseCode": "0.30.6",
+  "status": "Dungeons com material por vitória e custos de evolução atualizados",
   "published": false,
   "newFeatures": [
     "Picks & Bans 5x5",
@@ -214,7 +214,8 @@
     "V0.30.3: PvP natural com pareamento próximo do elenco e classes reais; treino preservado.",
     "V0.30.4: preços de Gold das boxes reduzidos; diamantes, raridades e demais regras preservados.",
     "V0.30.5: perda-base de vitória +3, abates e baixas individuais, PR na Suprema, fundo integral do passe.",
-    "V0.30.6: moldura e arte novas no passe, fundo geral neutro e preços do mercado revistos."
+    "V0.30.6: moldura e arte novas no passe, fundo geral neutro e preços do mercado revistos.",
+    "V0.30.7: 1 material por vitória, até 3 por ciclo de Dungeon; custos de evolução 3/3/3/4/4/5/6."
   ],
   "knownLimits": [
     "Sem multiplayer ou ranking global",
