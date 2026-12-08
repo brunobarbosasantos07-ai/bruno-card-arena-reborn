@@ -1,7 +1,7 @@
 {
-  "version": "0.30.4",
-  "baseCode": "0.30.3",
-  "status": "Boxes por Gold mais acessíveis",
+  "version": "0.30.5",
+  "baseCode": "0.30.4",
+  "status": "Ranked por desempenho e passe com fundo completo",
   "published": false,
   "newFeatures": [
     "Picks & Bans 5x5",
@@ -212,7 +212,8 @@
     "V0.30.1: mais materiais em níveis distintos, mantendo resgates anteriores e itens novos complementares.",
     "V0.30.2: Kiba PO 62, Neji PO 58, preços por PO, boxes com uma classe garantida e extras sorteados; níveis individuais nos duelos fora dos campeonatos.",
     "V0.30.3: PvP natural com pareamento próximo do elenco e classes reais; treino preservado.",
-    "V0.30.4: preços de Gold das boxes reduzidos; diamantes, raridades e demais regras preservados."
+    "V0.30.4: preços de Gold das boxes reduzidos; diamantes, raridades e demais regras preservados.",
+    "V0.30.5: perda-base de vitória +3, abates e baixas individuais, PR na Suprema, fundo integral do passe."
   ],
   "knownLimits": [
     "Sem multiplayer ou ranking global",
