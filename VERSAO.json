@@ -1,5 +1,5 @@
 {
-  "version": "0.30.10",
+  "version": "0.30.11",
   "baseCode": "0.30.7",
   "status": "Pontuação anterior da Ranked restaurada",
   "published": false,
@@ -218,7 +218,8 @@
     "V0.30.7: 1 material por vitória, até 3 por ciclo de Dungeon; custos de evolução 3/3/3/4/4/5/6.",
     "V0.30.8: tabela e fórmula de PR da V0.30.4 restauradas, preservando pontuação e progresso.",
     "V0.30.9: Ranked com dificuldade por patente e etiquetas compactas de raridade e função nos duelos.",
-    "V0.30.10: maioria dos rivais da Ranked na raridade da patente atual, sem limitar pela raridade do jogador."
+    "V0.30.10: maioria dos rivais da Ranked na raridade da patente atual, sem limitar pela raridade do jogador.",
+    "V0.30.11: aviso de atualização em jogo, verificação periódica e correção do manifesto Jujutsu."
   ],
   "knownLimits": [
     "Sem multiplayer ou ranking global",
