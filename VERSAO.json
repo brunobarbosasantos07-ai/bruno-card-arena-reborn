@@ -1,5 +1,5 @@
 {
-  "version": "0.30.8",
+  "version": "0.30.9",
   "baseCode": "0.30.7",
   "status": "Pontuação anterior da Ranked restaurada",
   "published": false,
@@ -216,7 +216,8 @@
     "V0.30.5: perda-base de vitória +3, abates e baixas individuais, PR na Suprema, fundo integral do passe.",
     "V0.30.6: moldura e arte novas no passe, fundo geral neutro e preços do mercado revistos.",
     "V0.30.7: 1 material por vitória, até 3 por ciclo de Dungeon; custos de evolução 3/3/3/4/4/5/6.",
-    "V0.30.8: tabela e fórmula de PR da V0.30.4 restauradas, preservando pontuação e progresso."
+    "V0.30.8: tabela e fórmula de PR da V0.30.4 restauradas, preservando pontuação e progresso.",
+    "V0.30.9: Ranked com dificuldade por patente e etiquetas compactas de raridade e função nos duelos."
   ],
   "knownLimits": [
     "Sem multiplayer ou ranking global",
