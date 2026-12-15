@@ -1,5 +1,5 @@
 {
-  "version": "0.30.12",
+  "version": "0.30.13",
   "baseCode": "0.30.7",
   "status": "Pontuação anterior da Ranked restaurada",
   "published": false,
@@ -219,7 +219,8 @@
     "V0.30.8: tabela e fórmula de PR da V0.30.4 restauradas, preservando pontuação e progresso.",
     "V0.30.9: Ranked com dificuldade por patente e etiquetas compactas de raridade e função nos duelos.",
     "V0.30.10: maioria dos rivais da Ranked na raridade da patente atual, sem limitar pela raridade do jogador.",
-    "V0.30.11: aviso de atualização em jogo, verificação periódica e correção do manifesto Jujutsu."
+    "V0.30.11: aviso de atualização em jogo, verificação periódica e correção do manifesto Jujutsu.",
+    "V0.30.13: treinamento automático, equilíbrio competitivo, passe por duelo, filtros de combate e Kibito PO 82."
   ],
   "knownLimits": [
     "Sem multiplayer ou ranking global",

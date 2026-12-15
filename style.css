@@ -1436,3 +1436,6 @@ img[src*="assets/sololeveling/sl-kaisel_"][src*="_v0283.webp"]{object-fit:contai
 /* V0.30.11 — atualização em jogo. */
 
 /* V0.30.12 — correção do aviso de atualização. */
+
+/* V0.30.13 — treinamento automático. */
+.hourly313-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px;margin:14px 0}.hourly313-fields label{display:grid;gap:6px;font-weight:700;color:#dce9ff}.hourly313-fields select{min-width:0;width:100%;padding:10px;background:#142039;color:#eaf1ff;border:1px solid #526887;border-radius:8px;font:inherit}
