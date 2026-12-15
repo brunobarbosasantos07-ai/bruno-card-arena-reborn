@@ -1,7 +1,7 @@
 {
-  "version": "0.30.18",
+  "version": "0.30.19",
   "baseCode": "0.30.7",
-  "status": "Pontuação anterior da Ranked restaurada",
+  "status": "Oito novas artes do Portgas D. Ace",
   "published": false,
   "newFeatures": [
     "Picks & Bans 5x5",
@@ -224,7 +224,8 @@
     "V0.30.14: campeonatos com raridade adaptativa e dificuldade crescente; seleção visual de treino.",
     "V0.30.16: Dungeons com raridade exata, peso de raridade simétrico e IA tática.",
     "V0.30.17: composição da Ranked varia entre a patente e as raridades adjacentes.",
-    "V0.30.18: sequência automática de batalhas fora dos campeonatos."
+    "V0.30.18: sequência automática de batalhas fora dos campeonatos.",
+    "V0.30.19: oito artes aprovadas de Portgas D. Ace e manifesto offline atualizado; mantém automático e balanceamento."
   ],
   "knownLimits": [
     "Sem multiplayer ou ranking global",
