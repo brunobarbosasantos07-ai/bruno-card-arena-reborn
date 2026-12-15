@@ -1,5 +1,5 @@
 {
-  "version": "0.30.16",
+  "version": "0.30.17",
   "baseCode": "0.30.7",
   "status": "Pontuação anterior da Ranked restaurada",
   "published": false,
@@ -222,7 +222,8 @@
     "V0.30.11: aviso de atualização em jogo, verificação periódica e correção do manifesto Jujutsu.",
     "V0.30.13: treinamento automático, equilíbrio competitivo, passe por duelo, filtros de combate e Kibito PO 82.",
     "V0.30.14: campeonatos com raridade adaptativa e dificuldade crescente; seleção visual de treino.",
-    "V0.30.16: Dungeons com raridade exata, peso de raridade simétrico e IA tática."
+    "V0.30.16: Dungeons com raridade exata, peso de raridade simétrico e IA tática.",
+    "V0.30.17: composição da Ranked varia entre a patente e as raridades adjacentes."
   ],
   "knownLimits": [
     "Sem multiplayer ou ranking global",
