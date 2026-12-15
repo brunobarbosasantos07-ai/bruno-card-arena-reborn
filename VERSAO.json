@@ -1,7 +1,7 @@
 {
-  "version": "0.30.19",
+  "version": "0.30.20",
   "baseCode": "0.30.7",
-  "status": "Oito novas artes do Portgas D. Ace",
+  "status": "Torre com seleção livre de andares",
   "published": false,
   "newFeatures": [
     "Picks & Bans 5x5",
@@ -225,7 +225,8 @@
     "V0.30.16: Dungeons com raridade exata, peso de raridade simétrico e IA tática.",
     "V0.30.17: composição da Ranked varia entre a patente e as raridades adjacentes.",
     "V0.30.18: sequência automática de batalhas fora dos campeonatos.",
-    "V0.30.19: oito artes aprovadas de Portgas D. Ace e manifesto offline atualizado; mantém automático e balanceamento."
+    "V0.30.19: oito artes aprovadas de Portgas D. Ace e manifesto offline atualizado; mantém automático e balanceamento.",
+    "V0.30.20: seleção e repetição de andares da Torre com recorde preservado e modo automático."
   ],
   "knownLimits": [
     "Sem multiplayer ou ranking global",

@@ -1451,3 +1451,6 @@ img[src*="assets/sololeveling/sl-kaisel_"][src*="_v0283.webp"]{object-fit:contai
 .auto318-actions{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px}.auto318-btn{white-space:nowrap}.auto318-btn.auto318-on{background:#174c3c;color:#baffd9;border:1px solid #68e9ac;box-shadow:0 0 12px #3bcf8c36}.next-battle241 small{display:block;margin-top:8px}
 
 /* V0.30.19 — oito novas artes de Portgas D. Ace. */
+
+/* V0.30.20 — seleção de andares da Torre */
+.tower320-picker{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:12px 0}.tower320-picker input{width:100px;max-width:100%;background:#111b31;color:#fff;border:1px solid #63718b;border-radius:8px;padding:10px;font:inherit}.tower320-map button{min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:72px;border:1px solid #50617e;border-radius:8px;background:#16223b;color:#e9efff;padding:8px 4px;font:inherit;cursor:pointer}.tower320-map button.done{border-color:#33886b;color:#a5f4ce}.tower320-map button.current{border-color:#f2c66c;background:#3d3021;color:#ffe8a4;box-shadow:0 0 12px #e5b65d40}.tower320-map button.unlocked{border-color:#c5a05a}.tower320-map button.locked{opacity:.45}.tower320-map button:disabled{cursor:default}.tower320-map button span{font-size:10px}.tower320-map button b{font-size:16px}
