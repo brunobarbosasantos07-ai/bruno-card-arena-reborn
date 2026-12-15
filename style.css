@@ -1442,3 +1442,5 @@ img[src*="assets/sololeveling/sl-kaisel_"][src*="_v0283.webp"]{object-fit:contai
 
 /* V0.30.14 — seletor visual de cartas */
 .hourly314-picker{grid-column:1/-1}.hourly314-list{max-height:420px;overflow:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:8px;padding:3px}.hourly313-fields .hourly314-card{display:flex;align-items:center;gap:9px;min-width:0;border:1px solid #526887;border-radius:9px;background:#142039;padding:7px;cursor:pointer}.hourly314-card:has(input:checked){border-color:#f3c96d;background:#25324a}.hourly314-card input{width:18px;flex:0 0 18px;accent-color:#edbe61}.hourly314-card img{width:44px;height:58px;object-fit:cover;border-radius:6px;flex:none}.hourly314-card span{display:grid;gap:4px;min-width:0}.hourly314-card small{font-size:11px;color:#c6d5eb}
+
+/* V0.30.15 — novas artes do Ace. */

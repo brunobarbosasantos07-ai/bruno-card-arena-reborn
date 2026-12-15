@@ -1,5 +1,5 @@
 {
-  "version": "0.30.14",
+  "version": "0.30.15",
   "baseCode": "0.30.7",
   "status": "Pontuação anterior da Ranked restaurada",
   "published": false,
@@ -221,7 +221,8 @@
     "V0.30.10: maioria dos rivais da Ranked na raridade da patente atual, sem limitar pela raridade do jogador.",
     "V0.30.11: aviso de atualização em jogo, verificação periódica e correção do manifesto Jujutsu.",
     "V0.30.13: treinamento automático, equilíbrio competitivo, passe por duelo, filtros de combate e Kibito PO 82.",
-    "V0.30.14: campeonatos com raridade adaptativa e dificuldade crescente; seleção visual de treino."
+    "V0.30.14: campeonatos com raridade adaptativa e dificuldade crescente; seleção visual de treino.",
+    "V0.30.15: oito artes novas do Portgas D. Ace."
   ],
   "knownLimits": [
     "Sem multiplayer ou ranking global",

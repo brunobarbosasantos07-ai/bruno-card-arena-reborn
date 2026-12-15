@@ -21,3 +21,6 @@ fs.mkdirSync('dist', {recursive:true});
 for (const f of ['index.html','reparar.html','VERSAO.json','404.html','app.js','security.js','cloud.js','v617-catalog.js','roster-balance.js','box-matrix.js','arena-audio24.js','arena-fx-signatures.js','style.css','manifest.webmanifest','service-worker.js','offline-assets.js','offline.js','offline.css','_headers','_routes.json','assets']) fs.cpSync(f,'dist/'+f,{recursive:true});
 
 for(const [path,hash,size] of sandbox.self.BRUNO_OFFLINE_ASSETS.filter(a=>a[0].startsWith('assets/pass-jujutsu/pass-')&&a[0].endsWith('-306.webp'))){const bytes=fs.readFileSync(path);if(bytes.length!==size||crypto.createHash('sha256').update(bytes).digest('hex')!==hash)throw Error('Arte divergente: '+path);}
+
+// Validate approved Ace assets before publishing.
+for(const [path,hash,size] of sandbox.self.BRUNO_OFFLINE_ASSETS.filter(a=>a[0].startsWith('assets/v617/v410_ace_'))){const bytes=fs.readFileSync(path);if(bytes.length!==size||crypto.createHash('sha256').update(bytes).digest('hex')!==hash)throw Error('Arte Ace divergente: '+path);}
