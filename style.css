@@ -1459,10 +1459,10 @@ img[src*="assets/sololeveling/sl-kaisel_"][src*="_v0283.webp"]{object-fit:contai
 
 /* V0.30.22 — níveis adaptativos globais. */
 
-/* V0.31.0 — loja de materiais e diamantes */
+/* V0.31.1 — loja de materiais e diamantes */
 .shop323-balance{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:10px 0 15px;color:#d8e8ff;font-weight:700}.shop323-grid .inv211-card{min-width:0;display:flex;flex-direction:column;align-items:center;gap:7px;text-align:center;padding:12px;overflow-wrap:anywhere}.shop323-grid .inv211-card h3{margin:3px 0;font-size:16px}.shop323-grid .shop323-material{border-color:var(--shop323-accent)!important}.shop323-grid .shop323-material img.item22{width:min(100%,120px);height:auto;aspect-ratio:1;object-fit:contain}.shop323-grid .shop323-gems{background:linear-gradient(160deg,#18314c,#171a33);border-color:#5977a0!important}.shop323-grid .shop323-discount{border-color:#d3a85b!important}.shop323-gem-icon{font-size:42px;line-height:1.3}.shop323-saving{color:#95e8b5;font-weight:700}.shop323-old{color:#aab5c8;text-decoration:line-through}.shop323-gems strong{color:#f3cb79}.shop323-grid .solid-btn{white-space:normal;margin-top:auto;width:100%}
 
-/* V0.31.0 — Ascensão Suprema e interface compacta. */
+/* V0.31.1 — Ascensão Suprema e interface compacta. */
 .level310-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:10px;margin-top:12px}
 .level310-card{display:flex;flex-direction:column;align-items:center;gap:8px;min-width:0;text-align:center;padding:12px 8px;border:1px solid #79663d;border-radius:12px;background:linear-gradient(160deg,#24314b,#15152d);box-shadow:inset 0 0 14px #d2af5315}
 .level310-card>span{font-size:12px;letter-spacing:.08em;font-weight:800;color:#ffe2a0}
@@ -1492,3 +1492,29 @@ img[src*="assets/sololeveling/sl-kaisel_"][src*="_v0283.webp"]{object-fit:contai
  .bottom-nav290{padding-bottom:max(5px,env(safe-area-inset-bottom))}
 }
 @media(max-width:360px){.page-squad .team281-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* V0.31.1 — coleção por personagem e classe. */
+.inventory311-search{display:flex;gap:8px;align-items:center;margin:9px 0 14px}
+.inventory311-search input{flex:1;min-width:0;background:#0c152d;border:1px solid #455779;border-radius:8px;padding:10px;color:#eef3ff;font:inherit}
+.inventory311-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(108px,1fr));gap:7px;align-items:start}
+.inventory311-card{min-width:0;display:flex;flex-direction:column;gap:4px;padding:5px;background:linear-gradient(150deg,#17223e,#0b142b);border:1px solid #40537a;border-radius:9px;overflow:hidden;color:#edf1ff}
+.inventory311-main{border-color:#dfb861;box-shadow:inset 0 0 0 1px #af854340,0 0 7px #d7ab4930}
+.inventory311-art{position:relative;width:100%;aspect-ratio:3/4;display:block;border:1px solid var(--rare,#7a91bc);border-radius:6px;overflow:hidden;padding:0;background:#070e21;cursor:pointer}
+.inventory311-art img{width:100%;height:100%;display:block;object-fit:cover}
+.inventory311-rarity,.inventory311-level,.inventory311-primary,.inventory311-count{position:absolute;z-index:1;font-size:clamp(8px,.65vw,11px);font-weight:800;line-height:1.2;padding:3px 4px;border-radius:5px;background:#071123ed;color:#fff;white-space:nowrap}
+.inventory311-rarity{left:3px;top:3px;max-width:58%;overflow:hidden;text-overflow:ellipsis;border:1px solid var(--rare);color:var(--rare)}
+.inventory311-level{right:3px;top:3px;border:1px solid #8ca1c8;max-width:47%;overflow:hidden;text-overflow:ellipsis}
+.inventory311-primary{bottom:3px;left:3px;border:1px solid #e6b952;color:#ffe193;font-size:9px}
+.inventory311-count{bottom:3px;right:3px;background:#391555;border:1px solid #bb85ff;color:#f8e8ff;font-size:12px}
+.inventory311-card>strong{font-size:12px;line-height:1.2;overflow-wrap:anywhere;min-height:2.4em}
+.inventory311-card>small{font-size:10px;color:#b7c7e1;line-height:1.2;min-height:2.4em;overflow-wrap:anywhere}
+.inventory311-link{border:0;background:none;color:#c8b3ff;text-align:left;font-weight:700;font-size:11px;padding:3px;cursor:pointer}
+.inventory311-manage{font-size:11px;color:#c4d2f1;min-width:0}
+.inventory311-manage summary{cursor:pointer;overflow-wrap:anywhere;min-height:22px}
+.inventory311-copy{border-top:1px solid #39496c;padding-top:5px;margin-top:5px;display:grid;gap:4px}
+.inventory311-copy small{font-size:10px;overflow-wrap:anywhere}
+.inventory311-copy .solid-btn{width:100%;font-size:10px;padding:5px 3px;white-space:normal;min-width:0}
+.fragment311-packs{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:9px}
+.fragment311-packs .solid-btn{white-space:normal}
+@media(max-width:760px){.inventory311-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}.inventory311-card{padding:4px}.inventory311-rarity,.inventory311-level{font-size:9px;padding:2px}.inventory311-card>strong{font-size:11px}.inventory311-card>small{font-size:9px}.inventory311-search input{font-size:16px}.inventory311-link,.inventory311-manage summary{min-height:30px}.inventory311-copy .solid-btn{min-height:40px}}
+@media(max-width:350px){.inventory311-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
