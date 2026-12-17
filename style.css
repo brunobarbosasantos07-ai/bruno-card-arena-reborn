@@ -1459,5 +1459,36 @@ img[src*="assets/sololeveling/sl-kaisel_"][src*="_v0283.webp"]{object-fit:contai
 
 /* V0.30.22 — níveis adaptativos globais. */
 
-/* V0.30.23 — loja de materiais e diamantes */
+/* V0.31.0 — loja de materiais e diamantes */
 .shop323-balance{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:10px 0 15px;color:#d8e8ff;font-weight:700}.shop323-grid .inv211-card{min-width:0;display:flex;flex-direction:column;align-items:center;gap:7px;text-align:center;padding:12px;overflow-wrap:anywhere}.shop323-grid .inv211-card h3{margin:3px 0;font-size:16px}.shop323-grid .shop323-material{border-color:var(--shop323-accent)!important}.shop323-grid .shop323-material img.item22{width:min(100%,120px);height:auto;aspect-ratio:1;object-fit:contain}.shop323-grid .shop323-gems{background:linear-gradient(160deg,#18314c,#171a33);border-color:#5977a0!important}.shop323-grid .shop323-discount{border-color:#d3a85b!important}.shop323-gem-icon{font-size:42px;line-height:1.3}.shop323-saving{color:#95e8b5;font-weight:700}.shop323-old{color:#aab5c8;text-decoration:line-through}.shop323-gems strong{color:#f3cb79}.shop323-grid .solid-btn{white-space:normal;margin-top:auto;width:100%}
+
+/* V0.31.0 — Ascensão Suprema e interface compacta. */
+.level310-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:10px;margin-top:12px}
+.level310-card{display:flex;flex-direction:column;align-items:center;gap:8px;min-width:0;text-align:center;padding:12px 8px;border:1px solid #79663d;border-radius:12px;background:linear-gradient(160deg,#24314b,#15152d);box-shadow:inset 0 0 14px #d2af5315}
+.level310-card>span{font-size:12px;letter-spacing:.08em;font-weight:800;color:#ffe2a0}
+.level310-card>img{width:82px;height:82px;object-fit:contain}
+.level310-card>strong{font-size:13px;line-height:1.35;overflow-wrap:anywhere}
+.level310-card .solid-btn{margin-top:auto;width:100%;min-height:40px;white-space:normal}
+@media(max-width:760px){
+ .level310-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+ .level310-card{padding:9px 5px}.level310-card>img{width:62px;height:62px}
+ .page-squad .team281-gallery,.page-squad .universe-lineup-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+ .page-squad .team281-gallery .universe-card{padding:3px;min-width:0;gap:3px}
+ .page-squad .team281-gallery .universe-card-art{max-height:112px;aspect-ratio:3/4;padding:2px;overflow:hidden}
+ .page-squad .team281-gallery .universe-card-art img{width:100%;height:100%;object-fit:contain}
+ .page-squad .team281-gallery .universe-card strong{font-size:11px;line-height:1.15;overflow-wrap:anywhere}
+ .page-squad .team281-gallery .universe-card small{font-size:10px;line-height:1.2}
+ .page-squad .team281-filters,.page-heroes .team281-filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+ .page-squad .team281-filters .team281-search,.page-heroes .team281-filters .team281-search{grid-column:1/-1}
+ .page-squad .team281-filters input,.page-squad .team281-filters select,.page-heroes .team281-filters input,.page-heroes .team281-filters select{min-width:0;width:100%;font-size:16px}
+ .page-squad .team281-filter-foot{grid-column:1/-1}
+ .page-squad .universe-lineup .universe-card-art{max-height:110px}
+ .page-squad .universe-lineup .position-buttons button{min-height:44px}
+ .page-squad .team-diorama{height:174px}.page-squad .diorama-roster{inset:39px 2% 10px}.page-squad .diorama-hero{height:112px}.page-squad .diorama-portrait{height:73px}
+ .page-inventory .inv211-tabs{display:flex;flex-wrap:nowrap;overflow-x:auto;max-width:100%;padding-bottom:5px}
+ .page-inventory .inv211-tab{flex:0 0 auto;min-height:44px}
+ .page-inventory .inv211-hero{min-width:0;overflow-wrap:anywhere}
+ .page-inventory .inv211-hero .solid-btn{white-space:normal;min-height:40px}
+ .bottom-nav290{padding-bottom:max(5px,env(safe-area-inset-bottom))}
+}
+@media(max-width:360px){.page-squad .team281-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
