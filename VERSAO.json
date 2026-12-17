@@ -1,7 +1,7 @@
 {
-  "version": "0.30.21",
+  "version": "0.30.22",
   "baseCode": "0.30.7",
-  "status": "Ranked com níveis variados",
+  "status": "Níveis adaptativos em todos os duelos",
   "published": false,
   "newFeatures": [
     "Picks & Bans 5x5",
@@ -227,7 +227,8 @@
     "V0.30.18: sequência automática de batalhas fora dos campeonatos.",
     "V0.30.19: oito artes aprovadas de Portgas D. Ace e manifesto offline atualizado; mantém automático e balanceamento.",
     "V0.30.20: seleção e repetição de andares da Torre com recorde preservado e modo automático.",
-    "V0.30.21: níveis dos rivais na Ranked variam de −10% a +15% por titular pareado."
+    "V0.30.21: níveis dos rivais na Ranked variam de −10% a +15% por titular pareado.",
+    "V0.30.22: margem de nível −10% a +15% em todos os duelos contra rivais gerados pela IA; decks reais preservados."
   ],
   "knownLimits": [
     "Sem multiplayer ou ranking global",
