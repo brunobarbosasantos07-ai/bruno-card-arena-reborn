@@ -1459,10 +1459,10 @@ img[src*="assets/sololeveling/sl-kaisel_"][src*="_v0283.webp"]{object-fit:contai
 
 /* V0.30.22 — níveis adaptativos globais. */
 
-/* V0.31.1 — loja de materiais e diamantes */
+/* V0.31.2 — loja de materiais e diamantes */
 .shop323-balance{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:10px 0 15px;color:#d8e8ff;font-weight:700}.shop323-grid .inv211-card{min-width:0;display:flex;flex-direction:column;align-items:center;gap:7px;text-align:center;padding:12px;overflow-wrap:anywhere}.shop323-grid .inv211-card h3{margin:3px 0;font-size:16px}.shop323-grid .shop323-material{border-color:var(--shop323-accent)!important}.shop323-grid .shop323-material img.item22{width:min(100%,120px);height:auto;aspect-ratio:1;object-fit:contain}.shop323-grid .shop323-gems{background:linear-gradient(160deg,#18314c,#171a33);border-color:#5977a0!important}.shop323-grid .shop323-discount{border-color:#d3a85b!important}.shop323-gem-icon{font-size:42px;line-height:1.3}.shop323-saving{color:#95e8b5;font-weight:700}.shop323-old{color:#aab5c8;text-decoration:line-through}.shop323-gems strong{color:#f3cb79}.shop323-grid .solid-btn{white-space:normal;margin-top:auto;width:100%}
 
-/* V0.31.1 — Ascensão Suprema e interface compacta. */
+/* V0.31.2 — Ascensão Suprema e interface compacta. */
 .level310-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:10px;margin-top:12px}
 .level310-card{display:flex;flex-direction:column;align-items:center;gap:8px;min-width:0;text-align:center;padding:12px 8px;border:1px solid #79663d;border-radius:12px;background:linear-gradient(160deg,#24314b,#15152d);box-shadow:inset 0 0 14px #d2af5315}
 .level310-card>span{font-size:12px;letter-spacing:.08em;font-weight:800;color:#ffe2a0}
@@ -1493,7 +1493,7 @@ img[src*="assets/sololeveling/sl-kaisel_"][src*="_v0283.webp"]{object-fit:contai
 }
 @media(max-width:360px){.page-squad .team281-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
-/* V0.31.1 — coleção por personagem e classe. */
+/* V0.31.2 — coleção por personagem e classe. */
 .inventory311-search{display:flex;gap:8px;align-items:center;margin:9px 0 14px}
 .inventory311-search input{flex:1;min-width:0;background:#0c152d;border:1px solid #455779;border-radius:8px;padding:10px;color:#eef3ff;font:inherit}
 .inventory311-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(108px,1fr));gap:7px;align-items:start}
@@ -1518,3 +1518,6 @@ img[src*="assets/sololeveling/sl-kaisel_"][src*="_v0283.webp"]{object-fit:contai
 .fragment311-packs .solid-btn{white-space:normal}
 @media(max-width:760px){.inventory311-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}.inventory311-card{padding:4px}.inventory311-rarity,.inventory311-level{font-size:9px;padding:2px}.inventory311-card>strong{font-size:11px}.inventory311-card>small{font-size:9px}.inventory311-search input{font-size:16px}.inventory311-link,.inventory311-manage summary{min-height:30px}.inventory311-copy .solid-btn{min-height:40px}}
 @media(max-width:350px){.inventory311-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* V0.31.2 — Potencial Supremo */
+.supreme312-tag{display:inline-block;width:fit-content;max-width:100%;padding:5px 8px;margin:4px 0;border:1px solid #ad8b45;border-radius:6px;color:#ffe3a0;background:#241b32;font-weight:700;white-space:normal;overflow-wrap:anywhere;line-height:1.35}

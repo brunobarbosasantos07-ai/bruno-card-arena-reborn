@@ -1,7 +1,7 @@
 {
-  "version": "0.31.1",
-  "baseCode": "0.31.0",
-  "status": "Coleção Suprema",
+  "version": "0.31.2",
+  "baseCode": "0.31.1",
+  "status": "Potencial Supremo",
   "published": false,
   "newFeatures": [
     "Picks & Bans 5x5",
@@ -231,7 +231,8 @@
     "V0.30.22: margem de nível −10% a +15% em todos os duelos contra rivais gerados pela IA; decks reais preservados.",
     "V0.30.23: materiais de Dungeon de 30 a 90 diamantes; pacotes de 50 a 300 diamantes por Gold com descontos até 10%.",
     "V0.31.0: balanceamento de cartas, XP proporcional ao resultado, sete Dungeons recalibradas, trilha de perfil NV100–700, chances da Aventura corrigidas, campeonatos revistos, menus e interface móvel compactos, multiplayer oculto e essências ampliadas.",
-    "V0.31.1: inventário agrupado por personagem e classe, 16 revisões de PO, 28 exclusivos PO 97+; compra de fragmentos em diamantes, 2% no título do Major, essências 80.000 Gold por 15 e XP do perfil -50%."
+    "V0.31.1: inventário agrupado por personagem e classe, 16 revisões de PO, 28 exclusivos PO 97+; compra de fragmentos em diamantes, 2% no título do Major, essências 80.000 Gold por 15 e XP do perfil -50%.",
+    "V0.31.2: bônus multiplicativo de ATK, DEF, HP e poder: PO 97 +6%, PO 98 +10%, PO 99 +15%, PO 100 +25%. Velocidade recebe efeito moderado pela fórmula existente. Todos os modos, aliados e rivais; XP, economia e níveis mantidos."
   ],
   "knownLimits": [
     "Sem multiplayer ou ranking global",
