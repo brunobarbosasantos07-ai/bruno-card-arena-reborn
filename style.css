@@ -1621,3 +1621,5 @@ img[src*="assets/sololeveling/sl-kaisel_"][src*="_v0283.webp"]{object-fit:contai
 @media(prefers-reduced-motion:reduce){.page-natal320 .natal323-stage .natal320-spinning .natal321-ring{animation:none;transform:rotate(var(--natal-rest,0deg))}}
 
 /* V0.32.4 — Balanceamento inicial de campeonatos; interface preservada. */
+
+/* V0.32.5 — Balanceamento completo dos campeonatos principais e Cups; interface preservada. */

@@ -1,9 +1,10 @@
 {
-  "version": "0.32.4",
-  "baseCode": "0.32.3",
-  "status": "Natal dos Multiversos — início competitivo",
+  "version": "0.32.5",
+  "baseCode": "0.32.4",
+  "status": "Natal dos Multiversos — desafio competitivo completo",
   "published": false,
   "newFeatures": [
+    "Campeonatos principais e Cups reforçados em todas as fases: classes equivalentes, PO competitivo, níveis individuais e escala progressiva até a final; recompensas e progresso preservados.",
     "Campeonatos principais e Cups: grupos, play-in e quartas mais disputados; semifinal, final, bronze e outros modos preservados.",
     "Moldura natalina renderizada, nove prêmios ilustrados e botão central em três imagens WebP locais; animação e regras originais preservadas.",
     "Roleta com ilustração vetorial original de nove recompensas, aro metálico iluminado, cenário nevado e decoração natalina; sem alterar sorteios, preços ou saves.",
