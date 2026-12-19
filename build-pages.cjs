@@ -30,3 +30,7 @@ for(const [path,hash,size] of ace){const bytes=fs.readFileSync(path);if(bytes.le
 const natal=sandbox.self.BRUNO_OFFLINE_ASSETS.filter(a=>a[0].startsWith('assets/event-natal/'));
 if(natal.length!==80||new Set(natal.map(a=>a[0])).size!==80)throw Error('Coleção Natal incompleta');
 for(const [path,hash,size] of natal){const bytes=fs.readFileSync(path);if(bytes.length!==size||crypto.createHash('sha256').update(bytes).digest('hex')!==hash)throw Error('Arte Natal divergente: '+path);}
+
+const natalUI=sandbox.self.BRUNO_OFFLINE_ASSETS.filter(a=>a[0].startsWith('assets/natal-ui/'));
+if(natalUI.length!==3)throw Error('Arte da roleta incompleta');
+for(const [path,hash,size] of natalUI){const bytes=fs.readFileSync(path);if(bytes.length!==size||crypto.createHash('sha256').update(bytes).digest('hex')!==hash)throw Error('Arte da roleta divergente: '+path);}
