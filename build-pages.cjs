@@ -38,3 +38,8 @@ for(const [path,hash,size] of natalUI){const bytes=fs.readFileSync(path);if(byte
 const narutoRefresh326=sandbox.self.BRUNO_OFFLINE_ASSETS.filter(a=>a[0].startsWith('assets/naruto-refresh/'));
 if(narutoRefresh326.length!==6)throw Error('Artes aprovadas de Naruto incompletas');
 for(const [path,hash,size] of narutoRefresh326){const bytes=fs.readFileSync(path);if(bytes.length!==size||crypto.createHash('sha256').update(bytes).digest('hex')!==hash)throw Error('Arte divergente: '+path);}
+
+// As artes aprovadas precisam estar no catálogo efetivamente usado pela galeria.
+const catalog327={window:{}};vm.runInNewContext(fs.readFileSync('v617-catalog.js','utf8'),catalog327);
+const approved327=[{"id":"n-tobi","stage":"comum","path":"assets/naruto-refresh/tobi-comum-v326.webp"},{"id":"n-tobi","stage":"master","path":"assets/naruto-refresh/tobi-master-v326.webp"},{"id":"n-tobi","stage":"paladino","path":"assets/naruto-refresh/tobi-paladino-v326.webp"},{"id":"n-tobi","stage":"adamantite","path":"assets/naruto-refresh/tobi-adamantite-v326.webp"},{"id":"n-tobi","stage":"legend","path":"assets/naruto-refresh/tobi-legend-v326.webp"},{"id":"n-konan","stage":"comum","path":"assets/naruto-refresh/konan-comum-v326.webp"}];
+for(const {id,stage,path} of approved327){const hero=catalog327.window.BRUNO_V617_CATALOG.characters.find(h=>h.id===id);if(hero?.arts?.[stage]!==path||!fs.existsSync(path))throw Error('Arte não vinculada no catálogo: '+id+' '+stage);}

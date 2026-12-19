@@ -1,6 +1,6 @@
-/* Bruno Reborn 0.32.6: shell atômico, recursos por hash, sem tocar nos saves. */
+/* Bruno Reborn 0.32.7: shell atômico, recursos por hash, sem tocar nos saves. */
 'use strict';
-const VERSION='0.32.6';
+const VERSION='0.32.7';
 const SHELL='bruno-reborn-mobile-shell-'+VERSION;
 const ASSET_CACHE='bruno-reborn-mobile-assets-v1';
 const root=new URL('./',self.location.href);
@@ -26,6 +26,9 @@ self.addEventListener('install',event=>event.waitUntil((async()=>{
  const bc280=BRUNO_OFFLINE_ASSETS.filter(a=>/^assets\/blackclover\/bc-.*_v0280\.webp$/.test(a[0]));if(bc280.length!==96)throw Error('Manifesto Black Clover incompleto');
  const jjk=BRUNO_OFFLINE_ASSETS.filter(a=>a[0].startsWith('assets/jjk/')||a[0].startsWith('assets/trophies273/'));if(jjk.length!==140)throw Error('Manifesto Jujutsu incompleto');
  for(const [path] of jjk.filter(a=>a[0].startsWith('assets/trophies273/')||/jjk-(gojo|sukuna)_nemesis/.test(a[0]))){const a=assets.get(new URL(path,root).pathname),response=await getAsset(new Request(abs(path)),a);if(!response.ok)throw Error('Arte de lançamento indisponível: '+path);}
+ const refreshed=BRUNO_OFFLINE_ASSETS.filter(a=>a[0].startsWith('assets/naruto-refresh/'));
+ if(refreshed.length!==6)throw Error('Manifesto Tobi/Konan incompleto');
+ for(const [path] of refreshed){const a=assets.get(new URL(path,root).pathname),response=await getAsset(new Request(abs(path)),a);if(!response.ok)throw Error('Arte Tobi/Konan indisponível: '+path);}
  if(!self.registration.active)await self.skipWaiting();
 })()));
 self.addEventListener('activate',event=>event.waitUntil((async()=>{
