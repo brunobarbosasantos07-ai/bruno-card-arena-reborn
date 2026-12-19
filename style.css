@@ -1573,3 +1573,27 @@ img[src*="assets/sololeveling/sl-kaisel_"][src*="_v0283.webp"]{object-fit:contai
 @media(max-width:900px){.natal321-cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:600px){.natal321-cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.natal321-shop,.page-natal320 .natal320-hero{padding:10px!important}.natal321-card-info{padding:7px}.page-natal320 .natal321-wheel{width:min(100%,370px)}}
 @media(prefers-reduced-motion:reduce){.page-natal320 .natal320-spinning .natal321-ring{animation:none;transform:rotate(var(--natal-rest,0deg))}}
+
+/* V0.32.2 — Arte vetorial original, com peças gráficas independentes da lógica de sorteio. */
+.page-natal320 .natal322-stage{background:none;max-width:540px;padding:14px 12px 28px;margin:10px auto 16px;isolation:isolate;border-radius:22px}
+.natal322-scene{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;border-radius:22px;filter:saturate(.95)}
+.page-natal320 .natal322-stage .natal321-wheel{width:100%;max-width:480px;margin:8px auto 0;filter:drop-shadow(0 10px 12px #050b1fbb)}
+.page-natal320 .natal322-stage .natal321-ring{border:0;background:none;box-shadow:none;overflow:visible}
+.natal322-wheel-art{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;filter:drop-shadow(0 0 7px #f7bd5255)}
+.natal322-icon{width:clamp(26px,9vw,54px);height:clamp(26px,9vw,54px);flex:none;filter:drop-shadow(0 2px 2px #000a);margin-bottom:1px;overflow:visible}
+.natal322-stage .natal321-prize{width:23%;height:25%;font-size:clamp(8px,2.5vw,14px);line-height:1.03;text-shadow:0 1px 3px #000,0 2px 4px #000;font-family:Georgia,serif;gap:1px}
+.natal322-stage .natal321-prize b{font-weight:700;font-size:1.1em}
+.natal322-stage .natal321-prize small{font-family:system-ui,sans-serif;font-size:.72em;line-height:1.1;margin-top:1px}
+.natal322-stage .natal321-jackpot .natal322-icon{filter:drop-shadow(0 0 5px #ffcc67) drop-shadow(0 2px 2px #000)}
+.page-natal320 .natal322-stage .natal321-wheel:before{top:-5px;width:clamp(21px,6vw,33px);height:clamp(28px,8vw,44px);background:linear-gradient(90deg,#d89a43 0%,#fff1b0 24%,#a24b35 26%,#eb5c51 50%,#8f283a 76%,#ffe9ad 78%,#d89a43 100%);clip-path:polygon(50% 0,100% 34%,50% 100%,0 34%);filter:drop-shadow(0 2px 2px #000)}
+.page-natal320 .natal322-stage .natal321-center{inset:35%;background:radial-gradient(ellipse at 35% 15%,#c34a49 0%,#8d2535 38%,#5c1528 83%);border:3px solid #f8db8f;box-shadow:0 0 0 3px #a76c31,0 0 0 5px #e8b964,0 5px 14px #0009,inset 0 0 0 2px #fff1bd65,inset 0 -8px 14px #460b24aa;opacity:1!important;gap:1px}
+.natal322-stage .natal321-center:disabled{color:#ffe6a5;opacity:1!important}
+.natal322-stage .natal321-center:disabled b,.natal322-stage .natal321-center:disabled small{opacity:.8}
+.natal322-stage .natal321-center b{font-size:clamp(13px,4.5vw,27px);letter-spacing:.02em}
+.natal322-stage .natal321-center small{font-size:clamp(8px,2.4vw,12px)}
+.natal322-flake{color:#ffe3a4;text-shadow:0 0 8px #ffc862;font-size:clamp(13px,4vw,24px)!important}
+.natal322-bow{position:absolute;width:43%;height:auto;left:28.5%;bottom:0;z-index:5;pointer-events:none;filter:drop-shadow(0 3px 4px #35131d99)}
+.page-natal320 .natal321-ribbon{position:relative;background:linear-gradient(180deg,#c04c4d 0%,#9c273b 32%,#681c31 100%);border:2px solid #e9ba66;border-radius:8px 8px 14px 14px;box-shadow:0 4px 0 #65351e,0 8px 15px #0008,inset 0 0 0 2px #ffdb8c40;letter-spacing:.03em}
+.page-natal320 .natal321-ribbon:before,.page-natal320 .natal321-ribbon:after{content:"";position:absolute;width:18px;height:26px;top:45%;background:linear-gradient(#b13c46,#65192d);border:1px solid #c49354;z-index:-1;clip-path:polygon(0 0,100% 15%,82% 100%,50% 72%,0 100%)}
+.page-natal320 .natal321-ribbon:before{left:-15px;transform:rotate(-14deg)}.page-natal320 .natal321-ribbon:after{right:-15px;transform:scaleX(-1) rotate(-14deg)}
+@media(max-width:600px){.page-natal320 .natal322-stage{padding:10px 7px 23px}.natal322-icon{width:clamp(24px,8.5vw,42px);height:clamp(24px,8.5vw,42px)}.natal322-stage .natal321-prize{font-size:clamp(8px,2.5vw,12px)}}

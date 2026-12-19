@@ -1,9 +1,10 @@
 {
-  "version": "0.32.1",
-  "baseCode": "0.32.0",
-  "status": "Natal dos Multiversos — roleta e loja de tokens",
+  "version": "0.32.2",
+  "baseCode": "0.32.1",
+  "status": "Natal dos Multiversos — arte da roleta",
   "published": false,
   "newFeatures": [
+    "Roleta com ilustração vetorial original de nove recompensas, aro metálico iluminado, cenário nevado e decoração natalina; sem alterar sorteios, preços ou saves.",
     "Roleta natalina com nove prêmios reais, ponteiro alinhado ao resultado e vitrine de tokens responsiva no iPhone; regras, chances e saves preservados.",
     "Picks & Bans 5x5",
     "Sinergias e contrajogo",
