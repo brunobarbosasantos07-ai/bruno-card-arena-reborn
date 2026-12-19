@@ -26,3 +26,7 @@ for(const [path,hash,size] of sandbox.self.BRUNO_OFFLINE_ASSETS.filter(a=>a[0].s
 const ace=sandbox.self.BRUNO_OFFLINE_ASSETS.filter(a=>/^assets\/v617\/v410_ace_.*\.webp$/.test(a[0]));
 if(ace.length!==8)throw Error('Manifesto do Ace incompleto');
 for(const [path,hash,size] of ace){const bytes=fs.readFileSync(path);if(bytes.length!==size||crypto.createHash('sha256').update(bytes).digest('hex')!==hash)throw Error('Arte Ace divergente: '+path);}
+
+const natal=sandbox.self.BRUNO_OFFLINE_ASSETS.filter(a=>a[0].startsWith('assets/event-natal/'));
+if(natal.length!==80||new Set(natal.map(a=>a[0])).size!==80)throw Error('Coleção Natal incompleta');
+for(const [path,hash,size] of natal){const bytes=fs.readFileSync(path);if(bytes.length!==size||crypto.createHash('sha256').update(bytes).digest('hex')!==hash)throw Error('Arte Natal divergente: '+path);}

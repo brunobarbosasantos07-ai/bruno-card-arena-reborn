@@ -1,7 +1,7 @@
 {
-  "version": "0.31.2",
-  "baseCode": "0.31.1",
-  "status": "Potencial Supremo",
+  "version": "0.32.0",
+  "baseCode": "0.31.2",
+  "status": "Natal dos Multiversos",
   "published": false,
   "newFeatures": [
     "Picks & Bans 5x5",
@@ -232,7 +232,11 @@
     "V0.30.23: materiais de Dungeon de 30 a 90 diamantes; pacotes de 50 a 300 diamantes por Gold com descontos até 10%.",
     "V0.31.0: balanceamento de cartas, XP proporcional ao resultado, sete Dungeons recalibradas, trilha de perfil NV100–700, chances da Aventura corrigidas, campeonatos revistos, menus e interface móvel compactos, multiplayer oculto e essências ampliadas.",
     "V0.31.1: inventário agrupado por personagem e classe, 16 revisões de PO, 28 exclusivos PO 97+; compra de fragmentos em diamantes, 2% no título do Major, essências 80.000 Gold por 15 e XP do perfil -50%.",
-    "V0.31.2: bônus multiplicativo de ATK, DEF, HP e poder: PO 97 +6%, PO 98 +10%, PO 99 +15%, PO 100 +25%. Velocidade recebe efeito moderado pela fórmula existente. Todos os modos, aliados e rivais; XP, economia e níveis mantidos."
+    "V0.31.2: bônus multiplicativo de ATK, DEF, HP e poder: PO 97 +6%, PO 98 +10%, PO 99 +15%, PO 100 +25%. Velocidade recebe efeito moderado pela fórmula existente. Todos os modos, aliados e rivais; XP, economia e níveis mantidos.",
+    "Evento de Natal sem encerramento automático",
+    "10 personagens e 80 artes exclusivas",
+    "Roleta, chaves, tokens, missões semanais e recompensas do passe",
+    "Curva de XP de cartas revisada acima do nível 250"
   ],
   "knownLimits": [
     "Sem multiplayer ou ranking global",
@@ -261,7 +265,7 @@
     "Simulações do motor com cartas Master NV 50 e PO médio; não garantem taxa de vitória em campeonatos completos. Banners usam artes existentes. Sem verificação em iPhone real ou acesso à base privada Cloudflare."
   ],
   "assetsPreserved": 2089,
-  "assetsAdded": 0,
+  "assetsAdded": 80,
   "limitations": [
     "Sem servidor multiplayer; convite online ainda não funcional.",
     "Boxes e recrutamento mantidos exatamente como na V0.23.42 até aprovação da lista."
