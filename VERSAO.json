@@ -1,9 +1,10 @@
 {
-  "version": "0.32.5",
-  "baseCode": "0.32.4",
-  "status": "Natal dos Multiversos — desafio competitivo completo",
+  "version": "0.32.6",
+  "baseCode": "0.32.5",
+  "status": "Natal dos Multiversos — artes, séries fixas e chaves",
   "published": false,
   "newFeatures": [
+    "Tobi recebe cinco artes aprovadas e Konan somente Comum. MD3/MD5 mantêm titulares e atributos rivais. Chave automática a cada três vitórias confirmadas durante o evento.",
     "Campeonatos principais e Cups reforçados em todas as fases: classes equivalentes, PO competitivo, níveis individuais e escala progressiva até a final; recompensas e progresso preservados.",
     "Campeonatos principais e Cups: grupos, play-in e quartas mais disputados; semifinal, final, bronze e outros modos preservados.",
     "Moldura natalina renderizada, nove prêmios ilustrados e botão central em três imagens WebP locais; animação e regras originais preservadas.",

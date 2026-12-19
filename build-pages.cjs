@@ -34,3 +34,7 @@ for(const [path,hash,size] of natal){const bytes=fs.readFileSync(path);if(bytes.
 const natalUI=sandbox.self.BRUNO_OFFLINE_ASSETS.filter(a=>a[0].startsWith('assets/natal-ui/'));
 if(natalUI.length!==3)throw Error('Arte da roleta incompleta');
 for(const [path,hash,size] of natalUI){const bytes=fs.readFileSync(path);if(bytes.length!==size||crypto.createHash('sha256').update(bytes).digest('hex')!==hash)throw Error('Arte da roleta divergente: '+path);}
+
+const narutoRefresh326=sandbox.self.BRUNO_OFFLINE_ASSETS.filter(a=>a[0].startsWith('assets/naruto-refresh/'));
+if(narutoRefresh326.length!==6)throw Error('Artes aprovadas de Naruto incompletas');
+for(const [path,hash,size] of narutoRefresh326){const bytes=fs.readFileSync(path);if(bytes.length!==size||crypto.createHash('sha256').update(bytes).digest('hex')!==hash)throw Error('Arte divergente: '+path);}
