@@ -1,9 +1,10 @@
 {
-  "version": "0.32.3",
-  "baseCode": "0.32.2",
-  "status": "Natal dos Multiversos — arte renderizada",
+  "version": "0.32.4",
+  "baseCode": "0.32.3",
+  "status": "Natal dos Multiversos — início competitivo",
   "published": false,
   "newFeatures": [
+    "Campeonatos principais e Cups: grupos, play-in e quartas mais disputados; semifinal, final, bronze e outros modos preservados.",
     "Moldura natalina renderizada, nove prêmios ilustrados e botão central em três imagens WebP locais; animação e regras originais preservadas.",
     "Roleta com ilustração vetorial original de nove recompensas, aro metálico iluminado, cenário nevado e decoração natalina; sem alterar sorteios, preços ou saves.",
     "Roleta natalina com nove prêmios reais, ponteiro alinhado ao resultado e vitrine de tokens responsiva no iPhone; regras, chances e saves preservados.",
