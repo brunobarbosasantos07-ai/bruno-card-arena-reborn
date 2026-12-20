@@ -1,0 +1,218 @@
+{
+  "version": "0.32.10",
+  "method": "Motor de combate real em ambiente isolado; 4 decks × 7 modos × 2 fases × 3 rivais × 12 sementes de validação distintas das 16 sementes de calibração. Rival gerado por champRoster325, sem simular escolhas de draft, interface, timers, saves ou recompensas.",
+  "battles": 2016,
+  "calibrationDuels": 18816,
+  "result": {
+    "laliga:group": {
+      "games": 144,
+      "winPct": 58,
+      "rounds": 13,
+      "scale": [
+        0.955,
+        1.1800000000000002
+      ],
+      "decks": {
+        "Comum NV 5": 61,
+        "Misto NV 20–100": 56,
+        "Nêmesis NV 200": 56,
+        "Veterano NV 700": 58
+      }
+    },
+    "laliga:final": {
+      "games": 144,
+      "winPct": 52,
+      "rounds": 12,
+      "scale": [
+        0.97,
+        1.195
+      ],
+      "decks": {
+        "Comum NV 5": 53,
+        "Misto NV 20–100": 44,
+        "Nêmesis NV 200": 72,
+        "Veterano NV 700": 39
+      }
+    },
+    "cup23:group": {
+      "games": 144,
+      "winPct": 45,
+      "rounds": 13,
+      "scale": [
+        0.955,
+        1.195
+      ],
+      "decks": {
+        "Comum NV 5": 31,
+        "Misto NV 20–100": 47,
+        "Nêmesis NV 200": 56,
+        "Veterano NV 700": 47
+      }
+    },
+    "cup23:final": {
+      "games": 144,
+      "winPct": 53,
+      "rounds": 13,
+      "scale": [
+        0.955,
+        1.1800000000000002
+      ],
+      "decks": {
+        "Comum NV 5": 58,
+        "Misto NV 20–100": 33,
+        "Nêmesis NV 200": 61,
+        "Veterano NV 700": 58
+      }
+    },
+    "major:group": {
+      "games": 144,
+      "winPct": 51,
+      "rounds": 13,
+      "scale": [
+        0.97,
+        1.195
+      ],
+      "decks": {
+        "Comum NV 5": 47,
+        "Misto NV 20–100": 33,
+        "Nêmesis NV 200": 61,
+        "Veterano NV 700": 61
+      }
+    },
+    "major:final": {
+      "games": 144,
+      "winPct": 38,
+      "rounds": 13,
+      "scale": [
+        1.0150000000000001,
+        1.165
+      ],
+      "decks": {
+        "Comum NV 5": 42,
+        "Misto NV 20–100": 28,
+        "Nêmesis NV 200": 39,
+        "Veterano NV 700": 44
+      }
+    },
+    "blast:group": {
+      "games": 144,
+      "winPct": 59,
+      "rounds": 12,
+      "scale": [
+        0.955,
+        1.225
+      ],
+      "decks": {
+        "Comum NV 5": 61,
+        "Misto NV 20–100": 50,
+        "Nêmesis NV 200": 69,
+        "Veterano NV 700": 56
+      }
+    },
+    "blast:final": {
+      "games": 144,
+      "winPct": 56,
+      "rounds": 13,
+      "scale": [
+        0.985,
+        1.21
+      ],
+      "decks": {
+        "Comum NV 5": 42,
+        "Misto NV 20–100": 53,
+        "Nêmesis NV 200": 67,
+        "Veterano NV 700": 64
+      }
+    },
+    "beat:group": {
+      "games": 144,
+      "winPct": 51,
+      "rounds": 13,
+      "scale": [
+        0.985,
+        1.24
+      ],
+      "decks": {
+        "Comum NV 5": 42,
+        "Misto NV 20–100": 33,
+        "Nêmesis NV 200": 72,
+        "Veterano NV 700": 56
+      }
+    },
+    "beat:final": {
+      "games": 144,
+      "winPct": 35,
+      "rounds": 13,
+      "scale": [
+        0.97,
+        1.21
+      ],
+      "decks": {
+        "Comum NV 5": 36,
+        "Misto NV 20–100": 22,
+        "Nêmesis NV 200": 42,
+        "Veterano NV 700": 39
+      }
+    },
+    "seletiva:group": {
+      "games": 144,
+      "winPct": 55,
+      "rounds": 13,
+      "scale": [
+        0.9099999999999999,
+        1.1800000000000002
+      ],
+      "decks": {
+        "Comum NV 5": 56,
+        "Misto NV 20–100": 53,
+        "Nêmesis NV 200": 53,
+        "Veterano NV 700": 58
+      }
+    },
+    "seletiva:final": {
+      "games": 144,
+      "winPct": 45,
+      "rounds": 13,
+      "scale": [
+        0.94,
+        1.1800000000000002
+      ],
+      "decks": {
+        "Comum NV 5": 36,
+        "Misto NV 20–100": 42,
+        "Nêmesis NV 200": 47,
+        "Veterano NV 700": 56
+      }
+    },
+    "shenlong22:group": {
+      "games": 144,
+      "winPct": 54,
+      "rounds": 13,
+      "scale": [
+        0.865,
+        1.24
+      ],
+      "decks": {
+        "Comum NV 5": 61,
+        "Misto NV 20–100": 58,
+        "Nêmesis NV 200": 61,
+        "Veterano NV 700": 36
+      }
+    },
+    "shenlong22:final": {
+      "games": 144,
+      "winPct": 46,
+      "rounds": 12,
+      "scale": [
+        1,
+        1.1800000000000002
+      ],
+      "decks": {
+        "Comum NV 5": 39,
+        "Misto NV 20–100": 39,
+        "Nêmesis NV 200": 64,
+        "Veterano NV 700": 42
+      }
+    }
+  }
+}
