@@ -1,9 +1,10 @@
 {
-  "version": "0.32.10",
-  "baseCode": "0.32.9",
-  "status": "Campeonatos e Cups — calibração refinada",
+  "version": "0.32.11",
+  "baseCode": "0.32.10",
+  "status": "Campeonatos e Cups — variedade e equilíbrio",
   "published": false,
   "newFeatures": [
+    "Rivais com classes variadas em até duas cartas, objetivos de vitória cinco pontos percentuais mais acessíveis, séries fixas e demais modos preservados.",
     "Calibração ampliada e verificada nos sete modos, com quatro perfis de equipe e 2.016 duelos independentes.",
     "Dificuldade calibrada por simulações do motor real antes de cada confronto, sem alterar a partida em andamento. Classes equivalentes e níveis variados; MD3/MD5 preservados.",
     "18 novas artes: Nagato e Nami com oito evoluções cada, Tobi Chaos e Sasori Nêmesis. Obito, Pain e outras artes preservados.",

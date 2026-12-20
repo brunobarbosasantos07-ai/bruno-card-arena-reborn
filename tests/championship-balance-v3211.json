@@ -1,0 +1,359 @@
+{
+  "version": "0.32.11",
+  "method": "Actual isolated combat engine, paired old/new with same heroes, levels and held-out seeds. 4 decks, 7 modes, group/final, 3 opponents per cell and 16 independent validation seeds per matchup. No UI/draft/save/real-time simulation. Calibration 112 simulations per matchup per version.",
+  "battles": 5376,
+  "calibrationDuels": 37632,
+  "matchups": 168,
+  "changedRivals": 120,
+  "above": 75,
+  "below": 99,
+  "invariantChecks": 2000,
+  "patterns": {
+    "equal": 121,
+    "lower": 104,
+    "upper": 52,
+    "mixed": 223
+  },
+  "overall": {
+    "before": 55.5,
+    "after": 62.4
+  },
+  "result": {
+    "laliga:group": {
+      "games": 192,
+      "before": 61.5,
+      "after": 72.4,
+      "rounds": 12,
+      "decks": {
+        "Comum NV 5": {
+          "before": 52.1,
+          "after": 66.7
+        },
+        "Misto NV 20–100": {
+          "before": 43.8,
+          "after": 64.6
+        },
+        "Nêmesis NV 200": {
+          "before": 72.9,
+          "after": 79.2
+        },
+        "Veterano NV 700": {
+          "before": 77.1,
+          "after": 79.2
+        }
+      }
+    },
+    "laliga:final": {
+      "games": 192,
+      "before": 50.5,
+      "after": 59.9,
+      "rounds": 12,
+      "decks": {
+        "Comum NV 5": {
+          "before": 43.8,
+          "after": 50
+        },
+        "Misto NV 20–100": {
+          "before": 41.7,
+          "after": 60.4
+        },
+        "Nêmesis NV 200": {
+          "before": 47.9,
+          "after": 58.3
+        },
+        "Veterano NV 700": {
+          "before": 68.8,
+          "after": 70.8
+        }
+      }
+    },
+    "cup23:group": {
+      "games": 192,
+      "before": 63.5,
+      "after": 66.7,
+      "rounds": 12,
+      "decks": {
+        "Comum NV 5": {
+          "before": 52.1,
+          "after": 54.2
+        },
+        "Misto NV 20–100": {
+          "before": 60.4,
+          "after": 70.8
+        },
+        "Nêmesis NV 200": {
+          "before": 66.7,
+          "after": 68.8
+        },
+        "Veterano NV 700": {
+          "before": 75,
+          "after": 72.9
+        }
+      }
+    },
+    "cup23:final": {
+      "games": 192,
+      "before": 49,
+      "after": 51.6,
+      "rounds": 13,
+      "decks": {
+        "Comum NV 5": {
+          "before": 50,
+          "after": 52.1
+        },
+        "Misto NV 20–100": {
+          "before": 52.1,
+          "after": 54.2
+        },
+        "Nêmesis NV 200": {
+          "before": 41.7,
+          "after": 50
+        },
+        "Veterano NV 700": {
+          "before": 52.1,
+          "after": 50
+        }
+      }
+    },
+    "major:group": {
+      "games": 192,
+      "before": 56.3,
+      "after": 61.5,
+      "rounds": 13,
+      "decks": {
+        "Comum NV 5": {
+          "before": 47.9,
+          "after": 66.7
+        },
+        "Misto NV 20–100": {
+          "before": 52.1,
+          "after": 60.4
+        },
+        "Nêmesis NV 200": {
+          "before": 64.6,
+          "after": 56.3
+        },
+        "Veterano NV 700": {
+          "before": 60.4,
+          "after": 62.5
+        }
+      }
+    },
+    "major:final": {
+      "games": 192,
+      "before": 46.9,
+      "after": 62.5,
+      "rounds": 13,
+      "decks": {
+        "Comum NV 5": {
+          "before": 62.5,
+          "after": 62.5
+        },
+        "Misto NV 20–100": {
+          "before": 33.3,
+          "after": 70.8
+        },
+        "Nêmesis NV 200": {
+          "before": 47.9,
+          "after": 62.5
+        },
+        "Veterano NV 700": {
+          "before": 43.8,
+          "after": 54.2
+        }
+      }
+    },
+    "blast:group": {
+      "games": 192,
+      "before": 58.9,
+      "after": 70.3,
+      "rounds": 12,
+      "decks": {
+        "Comum NV 5": {
+          "before": 56.3,
+          "after": 70.8
+        },
+        "Misto NV 20–100": {
+          "before": 56.3,
+          "after": 54.2
+        },
+        "Nêmesis NV 200": {
+          "before": 62.5,
+          "after": 81.3
+        },
+        "Veterano NV 700": {
+          "before": 60.4,
+          "after": 75
+        }
+      }
+    },
+    "blast:final": {
+      "games": 192,
+      "before": 58.3,
+      "after": 65.6,
+      "rounds": 13,
+      "decks": {
+        "Comum NV 5": {
+          "before": 56.3,
+          "after": 68.8
+        },
+        "Misto NV 20–100": {
+          "before": 35.4,
+          "after": 52.1
+        },
+        "Nêmesis NV 200": {
+          "before": 72.9,
+          "after": 70.8
+        },
+        "Veterano NV 700": {
+          "before": 68.8,
+          "after": 70.8
+        }
+      }
+    },
+    "beat:group": {
+      "games": 192,
+      "before": 59.9,
+      "after": 64.1,
+      "rounds": 12,
+      "decks": {
+        "Comum NV 5": {
+          "before": 68.8,
+          "after": 68.8
+        },
+        "Misto NV 20–100": {
+          "before": 56.3,
+          "after": 64.6
+        },
+        "Nêmesis NV 200": {
+          "before": 56.3,
+          "after": 64.6
+        },
+        "Veterano NV 700": {
+          "before": 58.3,
+          "after": 58.3
+        }
+      }
+    },
+    "beat:final": {
+      "games": 192,
+      "before": 57.8,
+      "after": 60.4,
+      "rounds": 14,
+      "decks": {
+        "Comum NV 5": {
+          "before": 66.7,
+          "after": 70.8
+        },
+        "Misto NV 20–100": {
+          "before": 35.4,
+          "after": 47.9
+        },
+        "Nêmesis NV 200": {
+          "before": 70.8,
+          "after": 77.1
+        },
+        "Veterano NV 700": {
+          "before": 58.3,
+          "after": 45.8
+        }
+      }
+    },
+    "seletiva:group": {
+      "games": 192,
+      "before": 54.2,
+      "after": 62,
+      "rounds": 13,
+      "decks": {
+        "Comum NV 5": {
+          "before": 41.7,
+          "after": 47.9
+        },
+        "Misto NV 20–100": {
+          "before": 72.9,
+          "after": 77.1
+        },
+        "Nêmesis NV 200": {
+          "before": 47.9,
+          "after": 62.5
+        },
+        "Veterano NV 700": {
+          "before": 54.2,
+          "after": 60.4
+        }
+      }
+    },
+    "seletiva:final": {
+      "games": 192,
+      "before": 51.6,
+      "after": 49.5,
+      "rounds": 13,
+      "decks": {
+        "Comum NV 5": {
+          "before": 50,
+          "after": 47.9
+        },
+        "Misto NV 20–100": {
+          "before": 39.6,
+          "after": 35.4
+        },
+        "Nêmesis NV 200": {
+          "before": 58.3,
+          "after": 50
+        },
+        "Veterano NV 700": {
+          "before": 58.3,
+          "after": 64.6
+        }
+      }
+    },
+    "shenlong22:group": {
+      "games": 192,
+      "before": 64.1,
+      "after": 74.5,
+      "rounds": 13,
+      "decks": {
+        "Comum NV 5": {
+          "before": 56.3,
+          "after": 66.7
+        },
+        "Misto NV 20–100": {
+          "before": 56.3,
+          "after": 75
+        },
+        "Nêmesis NV 200": {
+          "before": 79.2,
+          "after": 85.4
+        },
+        "Veterano NV 700": {
+          "before": 64.6,
+          "after": 70.8
+        }
+      }
+    },
+    "shenlong22:final": {
+      "games": 192,
+      "before": 44.3,
+      "after": 53.1,
+      "rounds": 12,
+      "decks": {
+        "Comum NV 5": {
+          "before": 60.4,
+          "after": 60.4
+        },
+        "Misto NV 20–100": {
+          "before": 35.4,
+          "after": 62.5
+        },
+        "Nêmesis NV 200": {
+          "before": 33.3,
+          "after": 37.5
+        },
+        "Veterano NV 700": {
+          "before": 47.9,
+          "after": 52.1
+        }
+      }
+    }
+  }
+}
