@@ -1,9 +1,10 @@
 {
-  "version": "0.32.11",
-  "baseCode": "0.32.10",
-  "status": "Campeonatos e Cups — variedade e equilíbrio",
+  "version": "0.32.12",
+  "baseCode": "0.32.11",
+  "status": "IA competitiva — composição livre de decks",
   "published": false,
   "newFeatures": [
+    "Ranked, campeonatos e Cups com formações livres e funções repetidas; draft estratégico e séries fixas; calibração anterior preservada.",
     "Rivais com classes variadas em até duas cartas, objetivos de vitória cinco pontos percentuais mais acessíveis, séries fixas e demais modos preservados.",
     "Calibração ampliada e verificada nos sete modos, com quatro perfis de equipe e 2.016 duelos independentes.",
     "Dificuldade calibrada por simulações do motor real antes de cada confronto, sem alterar a partida em andamento. Classes equivalentes e níveis variados; MD3/MD5 preservados.",

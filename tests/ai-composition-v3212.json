@@ -1,0 +1,111 @@
+{
+  "version": "0.32.12",
+  "method": "Motor real isolado, 4 decks, 7 modalidades de campeonato em grupos/final e Ranked com patentes 0/3/7, 2 rivais e 12 sementes por caso para cada versão. Shenlong restrito a Dragon Ball. 500 gerações de deck e 500 seleções de draft com quatro banimentos simulados; sem interface, saves, recompensas, séries completas ou timers reais.",
+  "diversity": {
+    "total": 500,
+    "repeated": 400,
+    "mono": 27,
+    "fullTank": 5,
+    "twoHealers": 107,
+    "uniquePatterns": 105
+  },
+  "draftChecks": 500,
+  "battles": 2880,
+  "matchups": 120,
+  "overall": {
+    "before": 59.1,
+    "after": 66.4
+  },
+  "result": {
+    "laliga:group": {
+      "games": 96,
+      "before": 68.8,
+      "after": 78.1,
+      "rounds": 12
+    },
+    "laliga:final": {
+      "games": 96,
+      "before": 62.5,
+      "after": 70.8,
+      "rounds": 14
+    },
+    "cup23:group": {
+      "games": 96,
+      "before": 67.7,
+      "after": 67.7,
+      "rounds": 12
+    },
+    "cup23:final": {
+      "games": 96,
+      "before": 64.6,
+      "after": 68.8,
+      "rounds": 12
+    },
+    "major:group": {
+      "games": 96,
+      "before": 57.3,
+      "after": 76,
+      "rounds": 13
+    },
+    "major:final": {
+      "games": 96,
+      "before": 49,
+      "after": 51,
+      "rounds": 13
+    },
+    "blast:group": {
+      "games": 96,
+      "before": 65.6,
+      "after": 66.7,
+      "rounds": 13
+    },
+    "blast:final": {
+      "games": 96,
+      "before": 56.3,
+      "after": 68.8,
+      "rounds": 13
+    },
+    "beat:group": {
+      "games": 96,
+      "before": 62.5,
+      "after": 67.7,
+      "rounds": 13
+    },
+    "beat:final": {
+      "games": 96,
+      "before": 54.2,
+      "after": 63.5,
+      "rounds": 14
+    },
+    "seletiva:group": {
+      "games": 96,
+      "before": 57.3,
+      "after": 70.8,
+      "rounds": 12
+    },
+    "seletiva:final": {
+      "games": 96,
+      "before": 47.9,
+      "after": 42.7,
+      "rounds": 12
+    },
+    "shenlong22:group": {
+      "games": 96,
+      "before": 60.4,
+      "after": 77.1,
+      "rounds": 15
+    },
+    "shenlong22:final": {
+      "games": 96,
+      "before": 53.1,
+      "after": 59.4,
+      "rounds": 14
+    },
+    "ranked:rank": {
+      "games": 96,
+      "before": 79.2,
+      "after": 79.2,
+      "rounds": 9
+    }
+  }
+}
