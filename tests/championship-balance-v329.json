@@ -1,0 +1,104 @@
+{
+  "version": "0.32.9",
+  "method": "Actual combat functions; 4 decks; 3 modes; group and final; 3 rival rosters per cell; 12 independent held-out seeds per roster. Old engine sequential RNG; new engine fixed held-out seeds. Calibration 72 trial duels per roster. No UI, real timers, save, rewards or draft tests.",
+  "battles": 1728,
+  "calibrationDuels": 5184,
+  "result": {
+    "laliga:group": {
+      "games": 144,
+      "oldPct": 90,
+      "newPct": 66,
+      "rounds": 12,
+      "scale": [
+        0.9175,
+        1.12
+      ],
+      "decks": {
+        "Comum NV 5": 58,
+        "Misto NV 20–100": 42,
+        "Elite NV 200": 97,
+        "Veterano NV 700": 67
+      }
+    },
+    "laliga:final": {
+      "games": 144,
+      "oldPct": 56,
+      "newPct": 55,
+      "rounds": 12,
+      "scale": [
+        0.9850000000000001,
+        1.12
+      ],
+      "decks": {
+        "Comum NV 5": 39,
+        "Misto NV 20–100": 47,
+        "Elite NV 200": 83,
+        "Veterano NV 700": 50
+      }
+    },
+    "cup23:group": {
+      "games": 144,
+      "oldPct": 86,
+      "newPct": 54,
+      "rounds": 13,
+      "scale": [
+        0.9625000000000001,
+        1.12
+      ],
+      "decks": {
+        "Comum NV 5": 36,
+        "Misto NV 20–100": 56,
+        "Elite NV 200": 81,
+        "Veterano NV 700": 44
+      }
+    },
+    "cup23:final": {
+      "games": 144,
+      "oldPct": 24,
+      "newPct": 55,
+      "rounds": 13,
+      "scale": [
+        0.895,
+        1.12
+      ],
+      "decks": {
+        "Comum NV 5": 53,
+        "Misto NV 20–100": 39,
+        "Elite NV 200": 78,
+        "Veterano NV 700": 50
+      }
+    },
+    "major:group": {
+      "games": 144,
+      "oldPct": 80,
+      "newPct": 57,
+      "rounds": 13,
+      "scale": [
+        1.0075,
+        1.12
+      ],
+      "decks": {
+        "Comum NV 5": 61,
+        "Misto NV 20–100": 39,
+        "Elite NV 200": 78,
+        "Veterano NV 700": 50
+      }
+    },
+    "major:final": {
+      "games": 144,
+      "oldPct": 15,
+      "newPct": 53,
+      "rounds": 12,
+      "scale": [
+        0.8725,
+        1.12
+      ],
+      "decks": {
+        "Comum NV 5": 47,
+        "Misto NV 20–100": 39,
+        "Elite NV 200": 78,
+        "Veterano NV 700": 50
+      }
+    }
+  }
+}

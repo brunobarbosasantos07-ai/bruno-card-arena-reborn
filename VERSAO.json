@@ -1,9 +1,10 @@
 {
-  "version": "0.32.8",
-  "baseCode": "0.32.7",
-  "status": "Novas artes aprovadas — Nagato, Nami, Tobi e Sasori",
+  "version": "0.32.9",
+  "baseCode": "0.32.8",
+  "status": "Campeonatos e Cups — calibração pré-partida testada",
   "published": false,
   "newFeatures": [
+    "Dificuldade calibrada por simulações do motor real antes de cada confronto, sem alterar a partida em andamento. Classes equivalentes e níveis variados; MD3/MD5 preservados.",
     "18 novas artes: Nagato e Nami com oito evoluções cada, Tobi Chaos e Sasori Nêmesis. Obito, Pain e outras artes preservados.",
     "Seis artes aprovadas vinculadas diretamente ao catálogo e verificadas antes da atualização; Obito e outras evoluções preservados.",
     "Tobi recebe cinco artes aprovadas e Konan somente Comum. MD3/MD5 mantêm titulares e atributos rivais. Chave automática a cada três vitórias confirmadas durante o evento.",
