@@ -1,9 +1,10 @@
 {
-  "version": "0.32.14",
-  "baseCode": "0.32.13",
-  "status": "Balanceamento Natalino e Nazarick",
+  "version": "0.32.15",
+  "baseCode": "0.32.14",
+  "status": "Recompensa final do passe",
   "published": false,
   "newFeatures": [
+    "Nível 50 do passe: 50 chaves de evento e 500 tokens, com complemento único de 35 chaves e 500 tokens para resgates anteriores.",
     "Natalino 60%–45%, Nazarick 65%–45%; calibração de 32 simulações por escala nos eventos; demais modos e séries existentes preservados.",
     "Campeonato Natalino, Nazarick (10 andares), 15 personagens Overlord, 120 artes, loja de tokens e níveis aleatórios.",
     "Ranked, campeonatos e Cups com formações livres e funções repetidas; draft estratégico e séries fixas; calibração anterior preservada.",
