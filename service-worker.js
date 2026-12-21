@@ -1,6 +1,6 @@
-/* Bruno Reborn 0.32.12: shell atômico, recursos por hash, sem tocar nos saves. */
+/* Bruno Reborn 0.32.13: shell atômico, recursos por hash, sem tocar nos saves. */
 'use strict';
-const VERSION='0.32.12';
+const VERSION='0.32.13';
 const SHELL='bruno-reborn-mobile-shell-'+VERSION;
 const ASSET_CACHE='bruno-reborn-mobile-assets-v1';
 const root=new URL('./',self.location.href);
@@ -29,6 +29,7 @@ self.addEventListener('install',event=>event.waitUntil((async()=>{
  const refreshed=BRUNO_OFFLINE_ASSETS.filter(a=>a[0].startsWith('assets/naruto-refresh/'));
  if(refreshed.length!==6)throw Error('Manifesto Tobi/Konan incompleto');
  for(const [path] of refreshed){const a=assets.get(new URL(path,root).pathname),response=await getAsset(new Request(abs(path)),a);if(!response.ok)throw Error('Arte Tobi/Konan indisponível: '+path);}
+ const exp3213=BRUNO_OFFLINE_ASSETS.filter(a=>a[0].startsWith('assets/expansion3213/'));if(exp3213.length!==124||new Set(exp3213.map(a=>a[0])).size!==124)throw Error('Manifesto de expansão incompleto');for(const [path] of exp3213.filter(a=>/cover\.webp$|trophy\.png$/.test(a[0]))){const a=assets.get(new URL(path,root).pathname),response=await getAsset(new Request(abs(path)),a);if(!response.ok)throw Error('Arte sazonal indisponível: '+path);}
  const approved328=BRUNO_OFFLINE_ASSETS.filter(a=>a[0].startsWith('assets/approved328/'));
  if(approved328.length!==18||new Set(approved328.map(a=>a[0])).size!==18)throw Error('Manifesto V32.8 incompleto');
  for(const [path] of approved328){const a=assets.get(new URL(path,root).pathname),response=await getAsset(new Request(abs(path)),a);if(!response.ok)throw Error('Arte V32.8 indisponível: '+path);}

@@ -1,0 +1,12 @@
+{
+  "version": "0.32.13",
+  "pureTests": {
+    "tournaments": 300,
+    "rewardPaths": 0,
+    "levels": 30000,
+    "choices": 9000
+  },
+  "assets": 124,
+  "syntax": "pass",
+  "limitations": "No browser end-to-end verification in this test."
+}

@@ -1,0 +1,88 @@
+{
+  "tests": {
+    "heroes": 213,
+    "catalog": 15,
+    "artMappings": 120,
+    "tournamentBattles": 12,
+    "nazarickBattles": 17,
+    "claims": 10,
+    "shop": "pass",
+    "saved": "pass",
+    "duplicateProtection": "pass",
+    "help": "pass",
+    "combat": [
+      {
+        "mode": "natal3213",
+        "phase": "group",
+        "target": 0.7,
+        "wins": 17,
+        "duels": 20
+      },
+      {
+        "mode": "natal3213",
+        "phase": "round16",
+        "target": 0.64,
+        "wins": 18,
+        "duels": 20
+      },
+      {
+        "mode": "natal3213",
+        "phase": "quarter",
+        "target": 0.58,
+        "wins": 10,
+        "duels": 20
+      },
+      {
+        "mode": "natal3213",
+        "phase": "semi",
+        "target": 0.53,
+        "wins": 13,
+        "duels": 20
+      },
+      {
+        "mode": "natal3213",
+        "phase": "final",
+        "target": 0.49,
+        "wins": 7,
+        "duels": 20
+      },
+      {
+        "mode": "nazarick3213",
+        "phase": "floor1",
+        "target": 0.75,
+        "wins": 16,
+        "duels": 20
+      },
+      {
+        "mode": "nazarick3213",
+        "phase": "floor3",
+        "target": 0.69,
+        "wins": 19,
+        "duels": 20
+      },
+      {
+        "mode": "nazarick3213",
+        "phase": "floor5",
+        "target": 0.63,
+        "wins": 8,
+        "duels": 20
+      },
+      {
+        "mode": "nazarick3213",
+        "phase": "floor8",
+        "target": 0.54,
+        "wins": 18,
+        "duels": 20
+      },
+      {
+        "mode": "nazarick3213",
+        "phase": "floor10",
+        "target": 0.47,
+        "wins": 13,
+        "duels": 20
+      }
+    ],
+    "originalSquadPreserved": true
+  },
+  "method": "Actual game engine and storage with mock DOM, no real browser; 300 tournaments, 9000 floor choices, 30000 levels in separate pure test."
+}
