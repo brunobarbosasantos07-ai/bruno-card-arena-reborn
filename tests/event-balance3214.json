@@ -1,0 +1,122 @@
+{
+  "version": "0.32.14",
+  "method": "Paired engine previews with independent seeds (3 fixed teams, 6 rival lineups per team per phase, 20 duels per lineup), not browser end-to-end. Same heroes/stage/level; each calibration uses original vs new target and sample size.",
+  "duels": 11520,
+  "rows": [
+    {
+      "phase": "group",
+      "target": 60,
+      "oldWins": 249,
+      "newWins": 222,
+      "duelsPerVersion": 360
+    },
+    {
+      "phase": "round16",
+      "target": 57,
+      "oldWins": 213,
+      "newWins": 203,
+      "duelsPerVersion": 360
+    },
+    {
+      "phase": "quarter",
+      "target": 53,
+      "oldWins": 211,
+      "newWins": 186,
+      "duelsPerVersion": 360
+    },
+    {
+      "phase": "semi",
+      "target": 49,
+      "oldWins": 199,
+      "newWins": 192,
+      "duelsPerVersion": 360
+    },
+    {
+      "phase": "bronze",
+      "target": 49,
+      "oldWins": 183,
+      "newWins": 196,
+      "duelsPerVersion": 360
+    },
+    {
+      "phase": "final",
+      "target": 45,
+      "oldWins": 159,
+      "newWins": 152,
+      "duelsPerVersion": 360
+    },
+    {
+      "phase": "floor1",
+      "target": 65,
+      "oldWins": 272,
+      "newWins": 233,
+      "duelsPerVersion": 360
+    },
+    {
+      "phase": "floor2",
+      "target": 63,
+      "oldWins": 275,
+      "newWins": 255,
+      "duelsPerVersion": 360
+    },
+    {
+      "phase": "floor3",
+      "target": 61,
+      "oldWins": 224,
+      "newWins": 190,
+      "duelsPerVersion": 360
+    },
+    {
+      "phase": "floor4",
+      "target": 59,
+      "oldWins": 249,
+      "newWins": 228,
+      "duelsPerVersion": 360
+    },
+    {
+      "phase": "floor5",
+      "target": 57,
+      "oldWins": 206,
+      "newWins": 181,
+      "duelsPerVersion": 360
+    },
+    {
+      "phase": "floor6",
+      "target": 55,
+      "oldWins": 212,
+      "newWins": 195,
+      "duelsPerVersion": 360
+    },
+    {
+      "phase": "floor7",
+      "target": 53,
+      "oldWins": 212,
+      "newWins": 183,
+      "duelsPerVersion": 360
+    },
+    {
+      "phase": "floor8",
+      "target": 51,
+      "oldWins": 174,
+      "newWins": 160,
+      "duelsPerVersion": 360
+    },
+    {
+      "phase": "floor9",
+      "target": 49,
+      "oldWins": 189,
+      "newWins": 166,
+      "duelsPerVersion": 360
+    },
+    {
+      "phase": "floor10",
+      "target": 45,
+      "oldWins": 173,
+      "newWins": 156,
+      "duelsPerVersion": 360
+    }
+  ],
+  "oldWins": 3400,
+  "newWins": 3098,
+  "existingRivalLocksPreserved": true
+}
