@@ -1,9 +1,10 @@
 {
-  "version": "0.32.16",
-  "baseCode": "0.32.15",
-  "status": "Chaveamento Natalino e inscrições ilimitadas",
+  "version": "0.32.17",
+  "baseCode": "0.32.16",
+  "status": "Desempates do Campeonato Natalino",
   "published": false,
   "newFeatures": [
+    "Campeonato Natalino: duelos MD1 extras nos empates que afetam vagas dentro dos grupos e entre melhores terceiros; resultados salvos, campanhas já no mata-mata preservadas.",
     "Campeonato Natalino: escudos de guilda, grupos e resultados reais, chaveamento de oitavas até final e pódio; inscrições gratuitas e ilimitadas após cada campanha, títulos anteriores preservados.",
     "Nível 50 do passe: 50 chaves de evento e 500 tokens, com complemento único de 35 chaves e 500 tokens para resgates anteriores.",
     "Natalino 60%–45%, Nazarick 65%–45%; calibração de 32 simulações por escala nos eventos; demais modos e séries existentes preservados.",
