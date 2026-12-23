@@ -1,9 +1,10 @@
 {
-  "version": "0.32.21",
-  "baseCode": "0.32.20",
-  "status": "Arcanjo — Artes oficiais",
+  "version": "0.32.22",
+  "baseCode": "0.32.21",
+  "status": "Guildas com identidade",
   "published": false,
   "newFeatures": [
+    "87 nomes de guildas IA distintos: prioridade a animes e equipes de esports. Arcanjo e Natalino sem nomes numerados; campanhas existentes migradas mantendo grupos, placares, chaves e recompensas.",
     "Campeonato Arcanjo no Circuito Principal após Cologne Major, com banner anime aprovado e troféu PNG transparente aprovado no perfil, inventário e premiação. Artes locais com verificação de hash e cache offline; regras e saves mantidos.",
     "Natalino: Chaos adicional para o segundo lugar e Legend adicional para o terceiro.",
     "Campeonato Arcanjo: 48 guildas, oito grupos de seis, cinco rodadas e mínimo de três vitórias, com desempates extras; mesma dificuldade e chaveamento do Natalino.",
