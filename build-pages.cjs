@@ -61,3 +61,6 @@ for(const id of ['n-boruto','n-killer-bee','n-raikage','n-madara-jinchuriki']){c
 
 // V0.32.21 — approved Arcanjo assets must match their offline hashes.
 const arcanjo3221=sandbox.self.BRUNO_OFFLINE_ASSETS.filter(([p])=>p.startsWith('assets/arcanjo/'));if(arcanjo3221.length!==2||new Set(arcanjo3221.map(x=>x[0])).size!==2)throw Error('Artes Arcanjo incompletas');for(const [p,h,n] of arcanjo3221){const b=fs.readFileSync(p);if(b.length!==n||crypto.createHash('sha256').update(b).digest('hex')!==h)throw Error('Arte Arcanjo divergente: '+p);}
+
+// V0.32.24 — integridade dos novos escudos.
+{const rows=sandbox.self.BRUNO_OFFLINE_ASSETS.filter(([p])=>p.startsWith('assets/guild-emblems/'));if(rows.length!==30||new Set(rows.map(x=>x[0])).size!==30)throw Error('Coleção de escudos incompleta');const fresh=["assets/guild-emblems/arlequina-rubi.webp","assets/guild-emblems/akatsuki.webp","assets/guild-emblems/super-saiyajins.webp","assets/guild-emblems/nazarick.webp","assets/guild-emblems/chapeus-de-palha.webp","assets/guild-emblems/gotei-13.webp","assets/guild-emblems/konoha.webp","assets/guild-emblems/pleiades.webp"];for(const p of fresh){const row=rows.find(x=>x[0]===p);if(!row)throw Error('Escudo ausente: '+p);const b=fs.readFileSync(p);if(b.length!==row[2]||crypto.createHash('sha256').update(b).digest('hex')!==row[1])throw Error('Escudo divergente: '+p);}}

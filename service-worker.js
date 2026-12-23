@@ -1,6 +1,6 @@
-/* Bruno Reborn 0.32.23: shell atômico, recursos por hash, sem tocar nos saves. */
+/* Bruno Reborn 0.32.24: shell atômico, recursos por hash, sem tocar nos saves. */
 'use strict';
-const VERSION='0.32.23';
+const VERSION='0.32.24';
 const SHELL='bruno-reborn-mobile-shell-'+VERSION;
 const ASSET_CACHE='bruno-reborn-mobile-assets-v1';
 const root=new URL('./',self.location.href);
@@ -19,10 +19,10 @@ self.addEventListener('install',event=>event.waitUntil((async()=>{
  const game=await cache.match(abs('app.js?v='+VERSION));if(!game||!(await game.text()).includes("const VERSION='"+VERSION+"';"))throw Error('Código do jogo ainda não atualizado');
  for(const path of core.filter(p=>/\.(js|css)\?/.test(p))){const response=await cache.match(abs(path));if(!response||!(await response.text()).includes('BRUNO_RELEASE_0263'))throw Error('Arquivo divergente: '+path);}
  for(const path of ['cloud.js','offline.js','style.css']){const res=await cache.match(abs(path+'?v='+VERSION));if(!res||!(await res.text()).includes(VERSION))throw Error('Versão divergente: '+path);}
- const emblems=BRUNO_OFFLINE_ASSETS.filter(a=>a[0].startsWith('assets/guild-emblems/'));if(emblems.length!==22)throw Error('Manifesto de emblemas ainda incompleto');
+ const emblems=BRUNO_OFFLINE_ASSETS.filter(a=>a[0].startsWith('assets/guild-emblems/'));if(emblems.length!==30)throw Error('Manifesto de emblemas ainda incompleto');
  const pass=BRUNO_OFFLINE_ASSETS.filter(a=>a[0].startsWith('assets/pass266/'));if(pass.length!==12)throw Error('Manifesto do passe incompleto');
  const jjkPass=BRUNO_OFFLINE_ASSETS.filter(a=>a[0].startsWith('assets/pass-jujutsu/'));if(jjkPass.length!==6)throw Error('Artes do passe Jujutsu incompletas');
- for(const [path] of [...pass,...jjkPass,...emblems.filter(a=>a[0]==='assets/guild-emblems/passe-jujutsu.webp')]){const a=assets.get(new URL(path,root).pathname),response=await getAsset(new Request(abs(path)),a);if(!response.ok)throw Error('Arte do passe indisponível: '+path);}
+ for(const [path] of [...pass,...jjkPass,...emblems.filter(a=>a[0]==='assets/guild-emblems/passe-jujutsu.webp'||["assets/guild-emblems/arlequina-rubi.webp","assets/guild-emblems/akatsuki.webp","assets/guild-emblems/super-saiyajins.webp","assets/guild-emblems/nazarick.webp","assets/guild-emblems/chapeus-de-palha.webp","assets/guild-emblems/gotei-13.webp","assets/guild-emblems/konoha.webp","assets/guild-emblems/pleiades.webp"].includes(a[0]))]){const a=assets.get(new URL(path,root).pathname),response=await getAsset(new Request(abs(path)),a);if(!response.ok)throw Error('Arte do passe indisponível: '+path);}
  const bc280=BRUNO_OFFLINE_ASSETS.filter(a=>/^assets\/blackclover\/bc-.*_v0280\.webp$/.test(a[0]));if(bc280.length!==96)throw Error('Manifesto Black Clover incompleto');
  const jjk=BRUNO_OFFLINE_ASSETS.filter(a=>a[0].startsWith('assets/jjk/')||a[0].startsWith('assets/trophies273/'));if(jjk.length!==140)throw Error('Manifesto Jujutsu incompleto');
  for(const [path] of jjk.filter(a=>a[0].startsWith('assets/trophies273/')||/jjk-(gojo|sukuna)_nemesis/.test(a[0]))){const a=assets.get(new URL(path,root).pathname),response=await getAsset(new Request(abs(path)),a);if(!response.ok)throw Error('Arte de lançamento indisponível: '+path);}

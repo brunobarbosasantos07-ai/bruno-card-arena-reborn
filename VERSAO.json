@@ -1,9 +1,10 @@
 {
-  "version": "0.32.23",
-  "baseCode": "0.32.22",
-  "status": "Rodízio de guildas",
+  "version": "0.32.24",
+  "baseCode": "0.32.23",
+  "status": "Novos brasões de guilda",
   "published": false,
   "newFeatures": [
+    "Oito escudos HD 1254×1254, 30 opções no catálogo de jogadores e IAs. Todos os escudos custam 25 diamantes na primeira compra; equipar os adquiridos continua grátis. Cache offline.",
     "Sorteio sem repetição entre 87 guildas IA a cada nova inscrição em La-Liga, circuito principal, Cups, Arcanjo, Natalino e Arenas de Ascensão. Campanhas iniciadas preservadas.",
     "87 nomes de guildas IA distintos: prioridade a animes e equipes de esports. Arcanjo e Natalino sem nomes numerados; campanhas existentes migradas mantendo grupos, placares, chaves e recompensas.",
     "Campeonato Arcanjo no Circuito Principal após Cologne Major, com banner anime aprovado e troféu PNG transparente aprovado no perfil, inventário e premiação. Artes locais com verificação de hash e cache offline; regras e saves mantidos.",

@@ -33,3 +33,6 @@ self.BRUNO_OFFLINE_ASSETS=self.BRUNO_OFFLINE_ASSETS.concat([["assets/expansion32
 
 /* V0.32.21 — Artes Arcanjo */
 self.BRUNO_OFFLINE_ASSETS.push(...[["assets/arcanjo/arcanjo-trophy.png","a8b6d922dd513274832ee8aa35e3aab5d20fedb6c8ef45b5b082a0e8e3b5f8a3",625344],["assets/arcanjo/arcanjo-banner.webp","a449a9cb5f3108b839c30727a6edcb6a36d48d69ad1346cf73e8833714462733",290194]]);
+
+/* V0.32.24 — escudos HD */
+self.BRUNO_OFFLINE_ASSETS.push(...[["assets/guild-emblems/arlequina-rubi.webp","57f8e7548384c1797c342a21c41560b565f1b408928e95d030e8c97645eddd20",1064666],["assets/guild-emblems/akatsuki.webp","a495e30d1a3d29df1cdecff83e02d24a1acfb94f90ea937d51fa04accc931cf5",1140318],["assets/guild-emblems/super-saiyajins.webp","1dd572d45a175e616d11a3626e1473ced902d50d02e81295607d0317ac929a01",1497194],["assets/guild-emblems/nazarick.webp","bac244c3013fccd0715574619283190c09a75bb702b4a7522cc57bff0115ffd3",1132438],["assets/guild-emblems/chapeus-de-palha.webp","a8e81795ce4fe8abb871b27484e85285fbc960580e67fdc5feb097445f6b7e2e",1271722],["assets/guild-emblems/gotei-13.webp","cb5e4d87f6c3d4537a7e8685712ea5386deea95009471b251bfe81eeea0f1390",1064192],["assets/guild-emblems/konoha.webp","ea5d76878b8e1f594e394103f089176769802393853216f352f1945ce795d824",1221494],["assets/guild-emblems/pleiades.webp","a3e4631b314d4a5fe3c14f5ce2ef9d86ced448466b1685f671f6655d1772af29",1159306]]);
