@@ -52,3 +52,9 @@ for(const {id,stage,path} of expected328){const hero=catalog327.window.BRUNO_V61
 
 // Validate expansion assets before publishing.
 const exp3213=sandbox.self.BRUNO_OFFLINE_ASSETS.filter(([p])=>p.startsWith('assets/expansion3213/'));if(exp3213.length!==124)throw Error('Expansion incompleta');for(const [p,h,n] of exp3213){const b=fs.readFileSync(p);if(b.length!==n||crypto.createHash('sha256').update(b).digest('hex')!==h)throw Error('Arte inválida: '+p);}
+
+// V0.32.19: valida os 32 retratos e seus vínculos ao catálogo, antes de publicar.
+const ferias3219=sandbox.self.BRUNO_OFFLINE_ASSETS.filter(([p])=>p.startsWith('assets/expansion3219/'));
+if(ferias3219.length!==32||new Set(ferias3219.map(a=>a[0])).size!==32||new Set(ferias3219.map(a=>a[1])).size!==32)throw Error('Coleção de férias incompleta ou duplicada');
+for(const [p,h,n] of ferias3219){const b=fs.readFileSync(p);if(b.length!==n||crypto.createHash('sha256').update(b).digest('hex')!==h)throw Error('Arte de férias inválida: '+p);}
+for(const id of ['n-boruto','n-killer-bee','n-raikage','n-madara-jinchuriki']){const h=catalog327.window.BRUNO_V617_CATALOG.characters.find(h=>h.id===id);const stages=['comum','elite','master','paladino','adamantite','legend','chaos','nemesis'];if(!h||h.artCount!==8||stages.some((s,i)=>h.arts[s]!=='assets/expansion3219/'+id+'-'+i+'.webp'))throw Error('Artes de férias não vinculadas: '+id);}

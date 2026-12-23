@@ -1,9 +1,11 @@
 {
-  "version": "0.32.18",
-  "baseCode": "0.32.17",
-  "status": "Visual unificado dos campeonatos",
+  "version": "0.32.19",
+  "baseCode": "0.32.18",
+  "status": "Atualização de Férias",
   "published": false,
   "newFeatures": [
+    "Killer Bee (Atacante PO 82), Raikage (Tanque PO 98), Boruto (Suporte PO 75), Madara Transformado (Tanque PO 100); 32 artes aprovadas. Shisui PO 85; PO 97+ exclusivo por fragmentos e título do Major, preservadas as coleções especiais de evento.",
+    "Picks & Bans: 2 escolhas iniciais por lado, 4 banimentos por lado em duas rodadas e 3 escolhas finais por lado. Botão automático, proteção de picks e titulares fixos em séries.",
     "Visual Natalino aplicado aos campeonatos suíços, grupos antigos e mata-mata; escudos originais com cor alternativa somente em caso de repetição.",
     "Campeonato Natalino: duelos MD1 extras nos empates que afetam vagas dentro dos grupos e entre melhores terceiros; resultados salvos, campanhas já no mata-mata preservadas.",
     "Campeonato Natalino: escudos de guilda, grupos e resultados reais, chaveamento de oitavas até final e pódio; inscrições gratuitas e ilimitadas após cada campanha, títulos anteriores preservados.",
