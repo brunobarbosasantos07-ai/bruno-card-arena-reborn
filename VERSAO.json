@@ -1,9 +1,10 @@
 {
-  "version": "0.32.24",
-  "baseCode": "0.32.23",
-  "status": "Novos brasões de guilda",
+  "version": "0.32.25",
+  "baseCode": "0.32.24",
+  "status": "Rebalanceamento de personagens",
   "published": false,
   "newFeatures": [
+    "Rubedo, Cha Hae-In, Yoruichi, Solution, Nezuko, Zorc, Tengen, Kaguya e Madara como Atacantes; Maki Tanque; Tenten e Noelle Suporte. Maga Negra PO 95, Zorc 93, Ulquiorra 96, Tengen 75, Valquíria do Mago 100, Renji 92. Madara Transformado preservado como Tanque. Valquíria exclusiva PO 97+.",
     "Oito escudos HD 1254×1254, 30 opções no catálogo de jogadores e IAs. Todos os escudos custam 25 diamantes na primeira compra; equipar os adquiridos continua grátis. Cache offline.",
     "Sorteio sem repetição entre 87 guildas IA a cada nova inscrição em La-Liga, circuito principal, Cups, Arcanjo, Natalino e Arenas de Ascensão. Campanhas iniciadas preservadas.",
     "87 nomes de guildas IA distintos: prioridade a animes e equipes de esports. Arcanjo e Natalino sem nomes numerados; campanhas existentes migradas mantendo grupos, placares, chaves e recompensas.",
