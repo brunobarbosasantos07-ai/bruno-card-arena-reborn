@@ -1,9 +1,12 @@
 {
-  "version": "0.32.19",
-  "baseCode": "0.32.18",
-  "status": "Atualização de Férias",
+  "version": "0.32.20",
+  "baseCode": "0.32.19",
+  "status": "Ascensão do Arcanjo",
   "published": false,
   "newFeatures": [
+    "Natalino: Chaos adicional para o segundo lugar e Legend adicional para o terceiro.",
+    "Campeonato Arcanjo: 48 guildas, oito grupos de seis, cinco rodadas e mínimo de três vitórias, com desempates extras; mesma dificuldade e chaveamento do Natalino.",
+    "Arcanjo: todos recebem recursos; apenas o top 3 recebe cartas de fragmentos e evento, inclusive PO 97–100. Troféu original e nomes dos campeonatos no inventário. Guerra legada preservada nos saves.",
     "Killer Bee (Atacante PO 82), Raikage (Tanque PO 98), Boruto (Suporte PO 75), Madara Transformado (Tanque PO 100); 32 artes aprovadas. Shisui PO 85; PO 97+ exclusivo por fragmentos e título do Major, preservadas as coleções especiais de evento.",
     "Picks & Bans: 2 escolhas iniciais por lado, 4 banimentos por lado em duas rodadas e 3 escolhas finais por lado. Botão automático, proteção de picks e titulares fixos em séries.",
     "Visual Natalino aplicado aos campeonatos suíços, grupos antigos e mata-mata; escudos originais com cor alternativa somente em caso de repetição.",
