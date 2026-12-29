@@ -1,9 +1,10 @@
 {
-  "version": "0.33.0",
-  "baseCode": "0.32.25",
-  "status": "Cartas 3D e combate visual",
+  "version": "0.33.1",
+  "baseCode": "0.33.0",
+  "status": "Pódios e evolução",
   "published": false,
   "newFeatures": [
+    "Top 4 do circuito principal e Cups: materiais extras sorteados conforme raridade mediana dos titulares; chance de chaves ao campeão. Major, Natalino e Arcanjo: chance de carta Nêmesis extra 1–3%; em cada evento, primeiro título diário elegível. Prêmios anteriores preservados; chances e recibos exibidos.",
     "Cartas híbridas 3D em duelos, 22 técnicas e 43 perfis de aura, qualidade Leve/Alta/Ultra. Canvas com projeção e malhas tridimensionais; sem alterar artes, atributos, regras ou saves. Pokémon adiado.",
     "Rubedo, Cha Hae-In, Yoruichi, Solution, Nezuko, Zorc, Tengen, Kaguya e Madara como Atacantes; Maki Tanque; Tenten e Noelle Suporte. Maga Negra PO 95, Zorc 93, Ulquiorra 96, Tengen 75, Valquíria do Mago 100, Renji 92. Madara Transformado preservado como Tanque. Valquíria exclusiva PO 97+.",
     "Oito escudos HD 1254×1254, 30 opções no catálogo de jogadores e IAs. Todos os escudos custam 25 diamantes na primeira compra; equipar os adquiridos continua grátis. Cache offline.",
