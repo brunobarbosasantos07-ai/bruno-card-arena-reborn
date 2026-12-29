@@ -1,9 +1,10 @@
 {
-  "version": "0.33.4",
-  "baseCode": "0.33.3",
-  "status": "Susanoo Azul do Madara — Ultra",
+  "version": "0.33.5",
+  "baseCode": "0.33.4",
+  "status": "Mestre Kame — IA online",
   "published": false,
   "newFeatures": [
+    "Mestre Kame integrado a Workers AI por /api/kame, base de regras revisada e histórico curto. Requer binding AI; sem fallback offline. Limites de consulta, nenhum envio de save.",
     "Susanoo Azul dedicado a Madara e Madara Transformado em todas as raridades, modo Alta/Ultra. Geometria do laboratório adaptada à carta com iluminação por faces e ordenação global de profundidade; canvas persistente entre turnos. Poderes, XP, atributos e saves preservados.",
     "Bônus permanente +20% de XP base de cartas em todos os duelos da Central de Aventuras: Jornada, Multiversos, Torre, Dungeons e Campo de Treinamento. XP de perfil e demais recompensas inalterados. Aplicado a todos os resultados e repetições permitidas.",
     "Auras persistentes de geometria 3D projetada, adaptadas do laboratório Ultra, independentes dos ataques. Compras por fragmentos/tokens: raridade aleatória Comum a Nêmesis, NV 30–200; prêmios com níveis mais altos e raridade original. Box inicial, recrutamento rotativo e saves preservados.",

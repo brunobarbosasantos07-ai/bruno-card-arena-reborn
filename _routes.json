@@ -1,1 +1,9 @@
-{"version":1,"include":["/api/cloud","/api/ranking"],"exclude":[]}
+{
+  "version": 1,
+  "include": [
+    "/api/cloud",
+    "/api/ranking",
+    "/api/kame"
+  ],
+  "exclude": []
+}
