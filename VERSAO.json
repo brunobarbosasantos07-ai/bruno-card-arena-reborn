@@ -1,9 +1,10 @@
 {
-  "version": "0.33.1",
-  "baseCode": "0.33.0",
-  "status": "Pódios e evolução",
+  "version": "0.33.2",
+  "baseCode": "0.33.1",
+  "status": "Auras Ultra persistentes e cartas premiadas",
   "published": false,
   "newFeatures": [
+    "Auras persistentes de geometria 3D projetada, adaptadas do laboratório Ultra, independentes dos ataques. Compras por fragmentos/tokens: raridade aleatória Comum a Nêmesis, NV 30–200; prêmios com níveis mais altos e raridade original. Box inicial, recrutamento rotativo e saves preservados.",
     "Top 4 do circuito principal e Cups: materiais extras sorteados conforme raridade mediana dos titulares; chance de chaves ao campeão. Major, Natalino e Arcanjo: chance de carta Nêmesis extra 1–3%; em cada evento, primeiro título diário elegível. Prêmios anteriores preservados; chances e recibos exibidos.",
     "Cartas híbridas 3D em duelos, 22 técnicas e 43 perfis de aura, qualidade Leve/Alta/Ultra. Canvas com projeção e malhas tridimensionais; sem alterar artes, atributos, regras ou saves. Pokémon adiado.",
     "Rubedo, Cha Hae-In, Yoruichi, Solution, Nezuko, Zorc, Tengen, Kaguya e Madara como Atacantes; Maki Tanque; Tenten e Noelle Suporte. Maga Negra PO 95, Zorc 93, Ulquiorra 96, Tengen 75, Valquíria do Mago 100, Renji 92. Madara Transformado preservado como Tanque. Valquíria exclusiva PO 97+.",
