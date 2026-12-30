@@ -1,9 +1,10 @@
 {
-  "version": "0.33.8",
-  "baseCode": "0.33.7",
-  "status": "Ranked e duelos 5×5 recalibrados",
+  "version": "0.33.9",
+  "baseCode": "0.33.8",
+  "status": "Essências na Ranked e níveis restaurados",
   "published": false,
   "newFeatures": [
+    "Ranked e PvP gerado: níveis anteriores −10% a +15%; força e raridade calibradas mantidas. Ranked: essências universais 10/5 na Comum, +2/+1 por patente até Suprema 26/13, sem limite diário específico, empate 0. Patente inicial determina prêmio; recibo e histórico atualizados.",
     "Ranked: atributos naturais da IA 80–90%, níveis −12%/+5%, cap de raridade individual. PvP livre 86% e guilda 90%, níveis −12%/+3%. Pontos, prêmios, cartas do jogador e outros modos preservados.",
     "Natalino sem expiração, limite de inscrições ou espera; recuperação de premiação pendente e reinício de campanha travada. Últimos cinco campeões reais por competição, incluindo IA; histórico local no save, com dados anteriores identificáveis.",
     "46 POs revisados: Freeza 98 · Goku Black 97 · Jiren 100 · Kaisel 95 · Tobirama 97 · Dragão Branco de Olhos Azuis 95 · Mago Paladino Negro 98 · Sasuke Uchiha 75 · Naruto Uzumaki 76 · Goku 76 · Vegeta 76 · Asta 75 · Itachi 95 · Majin Boo 90 · Esdeath 90 · Tobi 80 · Bardock 77 · Mago Negro 80 · Tanjiro Kamado 75 · Pain 94 · Yami 92 · Zoro 88 · Cell 92 · Orochimaru 86 · Jiraiya 86 · Tsunade 86 · Kakashi 82 · Grimmjow 85 · Gaara 72 · Shikamaru 70 · Deidara 74 · Giyu 77 · Hinata 69 · Sasori 65 · Konan 68 · Neji 63 · Goten 60 · Kakuzu 60 · Aoi Todo 74 · William Vangeance 76 · Rubedo 90 · Hashirama 100 · Alucard 98 · Dragão Negro de Olhos Vermelhos 100 · Fada Lily 99 · Dragão Supremo de Olhos Azuis 99. Origens de evento preservadas; regra de fragmentos PO97+ aplicada aos demais. Nenhuma migração de cartas possuídas.",
