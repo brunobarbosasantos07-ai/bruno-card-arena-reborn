@@ -1,9 +1,10 @@
 {
-  "version": "0.33.6",
-  "baseCode": "0.33.5",
-  "status": "Balanceamento de Potencial Original",
+  "version": "0.33.7",
+  "baseCode": "0.33.6",
+  "status": "Natal aberto e histórico de campeões",
   "published": false,
   "newFeatures": [
+    "Natalino sem expiração, limite de inscrições ou espera; recuperação de premiação pendente e reinício de campanha travada. Últimos cinco campeões reais por competição, incluindo IA; histórico local no save, com dados anteriores identificáveis.",
     "46 POs revisados: Freeza 98 · Goku Black 97 · Jiren 100 · Kaisel 95 · Tobirama 97 · Dragão Branco de Olhos Azuis 95 · Mago Paladino Negro 98 · Sasuke Uchiha 75 · Naruto Uzumaki 76 · Goku 76 · Vegeta 76 · Asta 75 · Itachi 95 · Majin Boo 90 · Esdeath 90 · Tobi 80 · Bardock 77 · Mago Negro 80 · Tanjiro Kamado 75 · Pain 94 · Yami 92 · Zoro 88 · Cell 92 · Orochimaru 86 · Jiraiya 86 · Tsunade 86 · Kakashi 82 · Grimmjow 85 · Gaara 72 · Shikamaru 70 · Deidara 74 · Giyu 77 · Hinata 69 · Sasori 65 · Konan 68 · Neji 63 · Goten 60 · Kakuzu 60 · Aoi Todo 74 · William Vangeance 76 · Rubedo 90 · Hashirama 100 · Alucard 98 · Dragão Negro de Olhos Vermelhos 100 · Fada Lily 99 · Dragão Supremo de Olhos Azuis 99. Origens de evento preservadas; regra de fragmentos PO97+ aplicada aos demais. Nenhuma migração de cartas possuídas.",
     "Mestre Kame integrado a Workers AI por /api/kame, base de regras revisada e histórico curto. Requer binding AI; sem fallback offline. Limites de consulta, nenhum envio de save.",
     "Susanoo Azul dedicado a Madara e Madara Transformado em todas as raridades, modo Alta/Ultra. Geometria do laboratório adaptada à carta com iluminação por faces e ordenação global de profundidade; canvas persistente entre turnos. Poderes, XP, atributos e saves preservados.",
