@@ -1,9 +1,10 @@
 {
-  "version": "0.33.9",
-  "baseCode": "0.33.8",
-  "status": "Essências na Ranked e níveis restaurados",
+  "version": "0.34.0",
+  "baseCode": "0.33.9",
+  "status": "Pódios de ouro — grandes recompensas",
   "published": false,
   "newFeatures": [
+    "Pacote extra garantido de Gold, diamantes, tokens e chaves ao Top 4 de campeonatos; 60/35/20% do campeão para vice/terceiro/quarto. Dificuldade e prêmios originais preservados. Não retroativo.",
     "Ranked e PvP gerado: níveis anteriores −10% a +15%; força e raridade calibradas mantidas. Ranked: essências universais 10/5 na Comum, +2/+1 por patente até Suprema 26/13, sem limite diário específico, empate 0. Patente inicial determina prêmio; recibo e histórico atualizados.",
     "Ranked: atributos naturais da IA 80–90%, níveis −12%/+5%, cap de raridade individual. PvP livre 86% e guilda 90%, níveis −12%/+3%. Pontos, prêmios, cartas do jogador e outros modos preservados.",
     "Natalino sem expiração, limite de inscrições ou espera; recuperação de premiação pendente e reinício de campanha travada. Últimos cinco campeões reais por competição, incluindo IA; histórico local no save, com dados anteriores identificáveis.",
