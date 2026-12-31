@@ -1,9 +1,10 @@
 {
-  "version": "0.34.1",
-  "baseCode": "0.34.0",
-  "status": "Pódios milionários",
+  "version": "0.34.2",
+  "baseCode": "0.34.1",
+  "status": "Campeonatos livres e novas guildas IA",
   "published": false,
   "newFeatures": [
+    "Inscrições e campanhas premiadas ilimitadas nos campeonatos, sem cooldown; taxas e bônus especiais diários preservados. 22 nomes de guilda IA solicitados; três aliases atualizados sem alterar campanhas antigas.",
     "Gold extra por posição (1º/2º/3º/4º): laliga 300000/180000/105000/60000; blast 400000/240000/140000/80000; beat 450000/270000/160000/90000; seletiva 500000/300000/175000/100000; major 1800000/1300000/900000/500000; theme 400000/240000/140000/80000; war 450000/270000/160000/90000; ascension 350000/210000/125000/70000; natal3213 800000/480000/280000/160000; arcanjo3213 1200000/720000/420000/240000. Diamantes, tokens, chaves e todos os demais prêmios mantidos.",
     "Pacote extra garantido de Gold, diamantes, tokens e chaves ao Top 4 de campeonatos; 60/35/20% do campeão para vice/terceiro/quarto. Dificuldade e prêmios originais preservados. Não retroativo.",
     "Ranked e PvP gerado: níveis anteriores −10% a +15%; força e raridade calibradas mantidas. Ranked: essências universais 10/5 na Comum, +2/+1 por patente até Suprema 26/13, sem limite diário específico, empate 0. Patente inicial determina prêmio; recibo e histórico atualizados.",
